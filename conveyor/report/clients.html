@@ -1,0 +1,174 @@
+<title>Клиенты на сайты</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work: a morning report read on a phone
+   IDEA a mail-room ledger: each business is a card with its concept and where the postcard is
+   PICTURE the concept thumbnails on every card, the postcard opens large on tap
+   COLOUR warm paper ground, near-black ink, green for done, orange for "needs you"
+   TYPE system sans, heavy for names and figures
+   LAYOUT one column on a phone; two columns of cards from 900px */
+:root{color-scheme:light dark;--bg:light-dark(#F4F2EE,#141210);--card:light-dark(#FFFFFF,#1F1C19);--ink:light-dark(#16130F,#F2EEE8);--muted:light-dark(#6F675E,#A79F95);--line:light-dark(#E4DED5,#34302B);--ok:light-dark(#2F7D4F,#6CC793);--okbg:light-dark(#EAF3EC,#1D2B22);--hot:light-dark(#D9480F,#FF7A3D);--hotbg:light-dark(#FFF1E8,#33211A);--wait:light-dark(#F1EFEA,#2A2622)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,"SF Pro Text","Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:18px max(4vw,16px,env(safe-area-inset-right,0px)) 40px max(4vw,16px,env(safe-area-inset-left,0px))}
+h1{font-size:clamp(26px,6vw,34px);margin:0;letter-spacing:-.02em;line-height:1.05}
+.date{color:var(--muted);font-size:14px;margin:4px 0 12px}
+.note{background:var(--hotbg);color:var(--hot);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;margin-bottom:12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 4px;text-align:center}
+.stat b{display:block;font-size:24px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{font-size:11.5px;color:var(--muted);line-height:1.15;display:block}
+.stat.hot b{color:var(--hot)}
+.sec{font-size:13px;font-weight:700;color:var(--muted);margin:22px 2px 8px;display:flex;justify-content:space-between;gap:8px}
+.grid{display:grid;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px}
+.card.reply{border:2px solid var(--hot)}
+.row{display:flex;gap:11px}
+.shots{display:flex;gap:5px;flex:none}
+.shot{width:54px;height:72px;border-radius:7px;overflow:hidden;position:relative;border:1px solid var(--line);background:var(--wait)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot i{position:absolute;bottom:3px;left:3px;font-style:normal;font-size:9px;font-weight:700;background:rgba(0,0,0,.66);color:#fff;border-radius:4px;padding:1px 4px}
+.shot.none{border-style:dashed;display:grid;place-items:center;text-align:center;font-size:10px;color:var(--muted);line-height:1.1;padding:4px}
+.name{font-weight:700;font-size:15.5px;line-height:1.2}
+.where{color:var(--muted);font-size:13px;margin-top:1px}
+.why{font-size:12.5px;color:var(--hot);background:var(--hotbg);border-radius:7px;padding:3px 7px;margin-top:6px;display:inline-block}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.chip{font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;background:var(--okbg);color:var(--ok);white-space:nowrap}
+.chip.wait{background:var(--wait);color:var(--muted)}
+.chip.hot{background:var(--hot);color:#fff}
+.btns{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.btn{flex:1 1 0;min-width:90px;text-align:center;font-family:inherit;font-weight:700;font-size:13.5px;line-height:1;border-radius:10px;padding:10px 6px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;text-decoration:none;cursor:pointer}
+.btn.dark{background:var(--ink);color:var(--bg)}
+.btn.go[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.go{border-color:var(--ok);color:var(--ok)}
+.btn.no{border-color:var(--line);color:var(--muted)}
+.btn.no[aria-pressed=true]{background:var(--muted);border-color:var(--muted);color:var(--bg)}
+.btn:disabled{opacity:.5;cursor:default}
+.pc{margin-top:10px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.pc img{width:100%;display:block}
+.quote{margin-top:9px;background:var(--hotbg);border-left:3px solid var(--hot);border-radius:6px;padding:8px 10px;font-size:13.5px}
+.quote small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.answer{margin-top:8px;background:var(--wait);border-radius:8px;padding:8px 10px;font-size:13.5px;white-space:pre-wrap}
+.runs{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.run{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;padding:10px 12px;border-top:1px solid var(--line);font-size:13.5px}
+.run:first-child{border-top:0}
+.run b{white-space:nowrap}
+.run span{color:var(--muted)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted)}
+.foot{color:var(--muted);font-size:12.5px;text-align:center;margin-top:18px}
+.err{color:var(--hot);font-size:13px;margin-top:6px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(6,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<div class="wrap">
+  <h1>Клиенты на сайты</h1>
+  <div class="date" id="date">Загружаю…</div>
+  <div class="note" id="note" hidden></div>
+  <div class="stats" id="stats"></div>
+
+  <div id="replied"></div>
+  <div class="sec"><span>Ждут твоего решения</span><span id="readyN"></span></div>
+  <div class="grid" id="ready"></div>
+  <div id="mailed"></div>
+  <div id="skipped"></div>
+
+  <div class="sec"><span>Как шёл поиск</span></div>
+  <div class="runs" id="runs"></div>
+  <div class="foot" id="foot">Цена в предложении: $800 разово + $29 в месяц</div>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => (typeof u === 'string' && (u.startsWith('https://') || u.startsWith('/_blob/'))) ? u : '';
+const MONTHS = ['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+const DAYS = ['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const d = s => { if (!s) return ''; const t = new Date(s.length === 10 ? s + 'T12:00:00' : s); return isNaN(t) ? esc(s) : t.getDate() + ' ' + MONTHS[t.getMonth()]; };
+const time = s => { const t = new Date(s); if (isNaN(t)) return ''; let h = t.getHours(), m = String(t.getMinutes()).padStart(2, '0'); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + ':' + m + ' ' + ap; };
+let leads = [], runs = [], meta = {}, open = new Set(), db = null, errs = {};
+
+function shots(l) {
+  const old = l.oldThumb ? `<div class="shot"><img src="${esc(safeUrl(l.oldThumb))}" alt=""><i>было</i></div>`
+                         : `<div class="shot none">${l.fb ? 'только Facebook' : 'нет сайта'}</div>`;
+  const neu = safeUrl(l.thumb) ? `<div class="shot"><img src="${esc(safeUrl(l.thumb))}" alt=""><i>наш</i></div>` : '';
+  return `<div class="shots">${old}${neu}</div>`;
+}
+function head(l, chips) {
+  return `<div class="row">${shots(l)}<div><div class="name">${esc(l.name)}</div>
+    <div class="where">${esc(l.city)}, ${esc(l.state)}${l.rating ? ' · ' + esc(Number(l.rating).toFixed(1)) + ' ★ ' + esc(l.reviews) + ' отзывов' : ''}</div>
+    ${l.why ? `<div class="why">${esc(l.why)}</div>` : ''}
+    <div class="chips">${chips}</div></div></div>`;
+}
+function pcBlock(l) { return open.has(l.id) && safeUrl(l.card) ? `<div class="pc"><img src="${esc(safeUrl(l.card))}" alt="Открытка для ${esc(l.name)}"></div>` : ''; }
+const demoBtn = (l, cls) => safeUrl(l.demo) ? `<a class="btn ${cls || ''}" href="${esc(safeUrl(l.demo))}" target="_blank" rel="noopener">Наш сайт</a>` : '';
+const pcBtn = l => safeUrl(l.card) ? `<button class="btn" data-pc="${esc(l.id)}">${open.has(l.id) ? 'Скрыть открытку' : 'Открытка'}</button>` : '';
+
+function readyCard(l) {
+  const dec = l.decision;
+  const chips = dec === 'send' ? '<span class="chip">Отправить ✓</span>' : dec === 'skip' ? '<span class="chip wait">Не отправлять</span>' : '<span class="chip wait">Открытка готова</span>';
+  return `<div class="card">${head(l, chips)}
+    <div class="btns">${demoBtn(l, 'dark')}${pcBtn(l)}</div>${pcBlock(l)}
+    <div class="btns"><button class="btn go" data-dec="send" data-id="${esc(l.id)}" aria-pressed="${dec === 'send'}" ${db ? '' : 'disabled'}>Отправить</button>
+    <button class="btn no" data-dec="skip" data-id="${esc(l.id)}" aria-pressed="${dec === 'skip'}" ${db ? '' : 'disabled'}>Не надо</button></div>
+    ${errs[l.id] ? `<div class="err">${esc(errs[l.id])}</div>` : ''}</div>`;
+}
+function mailedCard(l) {
+  let chips = `<span class="chip">Открытка ушла ${d(l.mailed)}</span>`;
+  if (l.arrives) chips += `<span class="chip wait">Дойдёт ~${d(l.arrives)}</span>`;
+  chips += l.visits ? `<span class="chip">Открыли сайт: ${esc(l.visits)}</span>` : '<span class="chip wait">Сайт ещё не открывали</span>';
+  return `<div class="card">${head(l, chips)}<div class="btns">${demoBtn(l)}${pcBtn(l)}</div>${pcBlock(l)}</div>`;
+}
+function replyCard(l) {
+  const r = l.reply || {};
+  return `<div class="card reply">${head(l, `<span class="chip hot">Ответил ${d(r.at)} ${time(r.at)}</span>`)}
+    <div class="quote">«${esc(r.text)}»${r.ru ? `<small>Перевод: ${esc(r.ru)}</small>` : ''}</div>
+    ${l.answer ? `<div class="answer">${esc(l.answer)}</div>` : ''}
+    <div class="btns">${demoBtn(l, 'dark')}</div></div>`;
+}
+
+function render() {
+  const by = s => leads.filter(l => l.status === s);
+  const ready = by('ready'), mailed = leads.filter(l => l.status === 'mailed'), replied = by('replied'), skipped = by('skipped');
+  const checked = runs.reduce((a, r) => a + (+r.checked || 0), 0), nosite = runs.reduce((a, r) => a + (+r.nosite || 0), 0);
+  const visits = leads.filter(l => +l.visits > 0).length;
+  const S = [[checked, 'проверено компаний'], [nosite, 'без сайта'], [leads.length, 'концептов готово'], [mailed.length + replied.length, 'открыток ушло'], [visits, 'открыли сайт'], [replied.length, 'ответили', 'hot']];
+  $('stats').innerHTML = S.map(([n, t, c]) => `<div class="stat ${c || ''}"><b>${esc(n)}</b><span>${t}</span></div>`).join('');
+  const up = meta.updated ? new Date(meta.updated) : null;
+  $('date').textContent = (up && !isNaN(up) ? 'Обновлено: ' + DAYS[up.getDay()] + ', ' + up.getDate() + ' ' + MONTHS[up.getMonth()] + ', ' + time(meta.updated) : 'Ещё не обновлялось') + (meta.line ? ' · ' + meta.line : '');
+  $('note').hidden = !meta.note; $('note').textContent = meta.note || '';
+  $('replied').innerHTML = replied.length ? `<div class="sec"><span>Ответили — нужен твой ответ</span></div><div class="grid">${replied.map(replyCard).join('')}</div>` : '';
+  const sendN = ready.filter(l => l.decision === 'send').length;
+  $('readyN').textContent = ready.length ? `отметил к отправке ${sendN} из ${ready.length}` : '';
+  $('ready').innerHTML = ready.length ? ready.map(readyCard).join('') : '<div class="empty">Новых открыток пока нет. Утром будут новые.</div>';
+  $('mailed').innerHTML = mailed.length ? `<div class="sec"><span>Отправлено</span><span>${mailed.length}</span></div><div class="grid">${mailed.map(mailedCard).join('')}</div>` : '';
+  $('skipped').innerHTML = skipped.length ? `<div class="sec"><span>Решил не отправлять</span><span>${skipped.length}</span></div><div class="grid">${skipped.map(l => `<div class="card">${head(l, '<span class="chip wait">Пропущен</span>')}</div>`).join('')}</div>` : '';
+  $('runs').innerHTML = runs.length ? runs.map(r => `<div class="run"><b>${d(r.date)}</b><div>${esc(r.niche || '')}${r.towns ? ': ' + esc([].concat(r.towns).join(', ')) : ''}<br><span>Проверил ${esc(r.checked)}, без сайта ${esc(r.nosite)}, взял ${esc(r.taken)}${r.note ? '. ' + esc(r.note) : ''}</span></div></div>`).join('') : '<div class="run"><span>Пока пусто</span></div>';
+}
+
+document.addEventListener('click', async e => {
+  const pc = e.target.closest('[data-pc]');
+  if (pc) { const id = pc.dataset.pc; open.has(id) ? open.delete(id) : open.add(id); render(); return; }
+  const b = e.target.closest('[data-dec]');
+  if (!b || !db) return;
+  const id = b.dataset.id, l = leads.find(x => x.id === id);
+  if (!l) return;
+  const dec = l.decision === b.dataset.dec ? null : b.dataset.dec;
+  b.disabled = true; delete errs[id];
+  try { await db.doc('leads/' + id).update({ decision: dec, decidedAt: new Date().toISOString() }); }
+  catch (err) { errs[id] = 'Не сохранилось. Попробуй ещё раз.'; render(); }
+});
+
+render();
+(async () => {
+  const timer = setTimeout(() => { if (!leads.length) $('date').textContent = 'Данные не загрузились. Обнови страницу позже.'; }, 10000);
+  db = await window.claude?.use?.('db');
+  if (!db) { clearTimeout(timer); $('date').textContent = 'Отчёт виден только после входа в Claude.'; return; }
+  const fail = () => { clearTimeout(timer); $('date').textContent = 'Данные не загрузились. Обнови страницу позже.'; };
+  db.collection('leads').orderBy('order').onSnapshot(s => { clearTimeout(timer); leads = s.docs.map(x => ({ id: x.id, ...x.data() })); render(); }, fail);
+  db.collection('runs').orderBy('date', 'desc').limit(30).onSnapshot(s => { runs = s.docs.map(x => x.data()); render(); }, fail);
+  db.doc('meta/status').onSnapshot(s => { meta = s.exists ? s.data() : {}; render(); }, fail);
+})();
+}
+</script>
