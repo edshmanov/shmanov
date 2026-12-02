@@ -107,19 +107,20 @@ def back_html(lead, url, short_url):
     proof = f"{brand} has a {rating:.1f} rating from {n} Google reviews, but no website of its own." if rating and n else f"{brand} doesn't have a website of its own yet."
     return f"""<!doctype html><html><head><meta charset="utf-8">{fonts()}<style>{BASE_CSS}
 .card{{background:#fff}}
-.msg{{position:absolute;left:.4in;top:.38in;width:2.55in;font-size:9.6pt;line-height:1.38;color:#2A3027}}
-.msg p+p{{margin-top:.08in}}
-.msg .hi{{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:15pt;color:#1D2419}}
+.msg{{position:absolute;left:.35in;top:.34in;width:2.12in;font-size:9.1pt;line-height:1.36;color:#2A3027}}
+.msg p+p{{margin-top:.07in}}
+.msg .hi{{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:14pt;color:#1D2419}}
 .msg .price{{font-weight:700;color:#1D2419}}
-.sig{{margin-top:.12in}}
-.sig b{{font-family:"Zilla Slab",Georgia,serif;font-size:13pt;display:block}}
-.sig span{{font-size:8.6pt;color:#5D6459}}
-.mini{{position:absolute;left:.4in;bottom:.34in;display:flex;align-items:center;gap:.1in;font-size:8pt;color:#5D6459}}
-.mini .qr{{width:.78in;height:.78in}}
+.sig{{margin-top:.1in}}
+.sig b{{font-family:"Zilla Slab",Georgia,serif;font-size:12.5pt;display:block}}
+.sig span{{font-size:8.4pt;color:#5D6459}}
+.mini{{position:absolute;right:.4in;top:.36in;display:flex;align-items:center;gap:.12in;font-size:8pt;color:#5D6459;text-align:right}}
+.mini .qr{{width:.95in;height:.95in}}
 .mini svg{{width:100%;height:100%;display:block}}
-.mini b{{display:block;color:#1D2419;font-size:8.6pt}}
-.rule{{position:absolute;left:3.0in;top:.4in;bottom:.4in;border-left:1px solid #D8DACF}}
-.zone{{position:absolute;right:.15in;bottom:.15in;width:3.05in;height:2.4in;border:1px dashed #E2B4A8;border-radius:4px;display:grid;place-items:center;color:#C98E80;font-size:8pt;text-align:center}}
+.mini b{{display:block;color:#1D2419;font-size:9pt}}
+.rule{{position:absolute;left:2.6in;top:.36in;bottom:.36in;border-left:1px solid #D8DACF}}
+/* Lob ink-free zone for 4x6: 3.2835 x 2.375 in, 0.275 in from the right and 0.25 in from the bottom (with bleed) */
+.zone{{position:absolute;right:.275in;bottom:.25in;width:3.2835in;height:2.375in;border:1px dashed #E2B4A8;border-radius:4px;display:grid;place-items:center;color:#C98E80;font-size:8pt;text-align:center}}
 .zone.live{{display:none}}
 </style></head><body><div class="card">
 <div class="msg">
@@ -128,7 +129,7 @@ def back_html(lead, url, short_url):
   <p>If you like it, it goes live on your own .com: <span class="price">$800 once, then $29 a month.</span> If it's not for you, no problem at all.</p>
   <div class="sig"><b>Ed Shmanov</b><span>{ED_EMAIL}</span></div>
 </div>
-<div class="mini"><div class="qr">{qr_svg(url)}</div><div><b>See your site</b>{html.escape(short_url)}</div></div>
+<div class="mini"><div><b>See your site</b>{html.escape(short_url)}</div><div class="qr">{qr_svg(url)}</div></div>
 <div class="rule"></div>
 <div class="zone">Address and postage<br>(printed by Lob)</div>
 </div></body></html>"""
