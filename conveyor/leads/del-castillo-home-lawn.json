@@ -1,0 +1,66 @@
+{
+  "slug": "del-castillo-home-lawn",
+  "place_id": "ChIJyVC2B06R5ogRVhBBaNsF8TU",
+  "source": "Google Maps: lawn care in Palatka, FL",
+  "name": "Del Castillo Home & Lawn Services",
+  "brand": "Del Castillo",
+  "tagline": "Home & Lawn Services",
+  "city": "Palm Coast",
+  "state": "FL",
+  "zip": "32164",
+  "area": "Palm Coast and Flagler County",
+  "address": "22 Seville Orange Path, Palm Coast, FL 32164",
+  "phone": "386-566-2629",
+  "rating": 4.9,
+  "reviews": 240,
+  "weekday_hours": [],
+  "owner": "Javier",
+  "facebook": true,
+  "website_check": "Facebook page only; no website found",
+  "kicker": "Lawn treatment and care in Palm Coast",
+  "headline": "Weeds and chinch bugs out. A thick green lawn back.",
+  "sub": "Javier Del Castillo looks at your yard, tells you honestly what it needs, and sticks with it until the grass comes back.",
+  "services": [
+    {
+      "key": "fert",
+      "chip": "Weed control",
+      "title": "Weed control and feeding",
+      "text": "A treatment plan that clears the weeds and feeds the grass, matched to your lawn."
+    },
+    {
+      "key": "bugs",
+      "layer": "fert",
+      "icon": "fert",
+      "chip": "Chinch bug treatment",
+      "title": "Chinch bug treatment",
+      "text": "Chinch bugs found, treated and kept out, so dead patches can fill back in."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Regular care for the lawn and the yard, with someone who answers when you text."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Since that time our lawn is beautiful with no weeds or bugs. Javier is excellent with communicating as well as quick to respond."
+    },
+    {
+      "text": "Javier really knows lawns."
+    },
+    {
+      "text": "He was very honest about what it would take and offered different options of services."
+    }
+  ],
+  "about_title": "Javier knows lawns",
+  "about": [
+    "Del Castillo Home & Lawn is run by Javier Del Castillo in Palm Coast. Many of his customers came to him after other companies couldn't fix their grass.",
+    "He comes out, finds the problem and explains the plan. Within a few months, reviewers say, the lawn is thick again."
+  ],
+  "big_number": "240",
+  "big_number_label": "Google reviews, 4.9 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

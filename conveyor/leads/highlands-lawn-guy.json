@@ -1,0 +1,64 @@
+{
+  "slug": "highlands-lawn-guy",
+  "place_id": "ChIJC5J6LK__3IgRY3iRnS_Xz_g",
+  "source": "Google Maps: lawn care in Sebring, FL",
+  "name": "Highlands Lawn Guy",
+  "brand": "Highlands Lawn Guy",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Avon Park",
+  "state": "FL",
+  "zip": "33825",
+  "area": "Avon Park, Sebring and Highlands County",
+  "address": "2810 W Newton Rd, Avon Park, FL 33825",
+  "phone": "954-709-0563",
+  "rating": 5.0,
+  "reviews": 96,
+  "weekday_hours": [],
+  "hours_text": "Mon–Sat from 6:30 AM",
+  "owner": "Herlyn",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn care in Avon Park and Sebring",
+  "headline": "Text Herlyn. He usually answers in minutes.",
+  "sub": "Lawn care and landscaping across Highlands County. Biweekly service that shows up when promised and leaves no clippings behind.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Mowing, edging and blowing on a weekly or biweekly schedule, with no clippings left behind."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Beds, plants and clean lines, done with an eye for detail."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Odd jobs",
+      "title": "Anything else",
+      "text": "Something else the yard needs? Text and ask. If it can be done, Herlyn gets it done."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "You text him and he will be back to you usually in minutes! He is definitely the man for any job you may need."
+    },
+    {
+      "text": "I’ve been using Highlands Lawn Guy for about 10 years, and they have always been reliable, responsive, and helpful."
+    },
+    {
+      "text": "Great lawn service, great price and they leave my house clean without clippings anywhere."
+    }
+  ],
+  "about_title": "Herlyn and his crew",
+  "about": [
+    "Highlands Lawn Guy is Herlyn's company. Some customers have used them for about ten years.",
+    "What people mention most: fast replies, fair prices, and a crew that shows up on schedule and pays attention to the details."
+  ],
+  "big_number": "96",
+  "big_number_label": "Google reviews, 5.0 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

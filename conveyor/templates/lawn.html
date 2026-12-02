@@ -268,7 +268,7 @@
           <span class="tag" id="yardTag">Before</span>
         </div>
         <div class="chips" role="group" aria-label="Services">
-          {% for s in services %}<button type="button" class="chip" data-k="{{ s.key }}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>{{ s.chip }}</button>{% endfor %}
+          {% for s in services %}<button type="button" class="chip" data-k="{{ s.key }}" data-layer="{{ s.layer }}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>{{ s.chip }}</button>{% endfor %}
         </div>
         <div class="yc-foot">
           <span class="picked" id="picked">Nothing picked yet. <button type="button" class="linkbtn" id="fixAll">Do it all</button></span>
@@ -475,13 +475,18 @@
     raf=requestAnimationFrame(function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),x=k*390-15;rev.setAttribute('width',Math.max(0,x));mower.setAttribute('transform','translate('+x+' 150)');if(k<1)raf=requestAnimationFrame(step);else{rev.setAttribute('width',360);mower.setAttribute('opacity',0);}});
   }
 
-  var chips=[].slice.call(document.querySelectorAll('.chip')), picked=$('picked'), tag=$('yardTag');
+  var chips=[].slice.call(document.querySelectorAll('.chip')), picked=$('picked'), tag=$('yardTag'), mowOn=false;
+  // several chips can share one drawing layer; a layer is on when any of its chips is on
+  function paint(){
+    var onL={};chips.forEach(function(c){if(c.getAttribute('aria-pressed')==='true')onL[c.dataset.layer]=1;});
+    layers.forEach(function(l){l.classList.toggle('on',!!onL[l.dataset.k]);});
+    if(!!onL.mow!==mowOn){mowOn=!!onL.mow;mow(mowOn);}
+    sum();
+  }
   function set(k,on){
     chips.forEach(function(c){if(c.dataset.k===k)c.setAttribute('aria-pressed',on?'true':'false');});
-    layers.forEach(function(l){if(l.dataset.k===k)l.classList.toggle('on',on);});
-    if(k==='mow')mow(on);
     var box=document.getElementById('q-'+k);if(box)box.checked=on;
-    sum();
+    paint();
   }
   function sum(){
     var on=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'});
@@ -492,7 +497,7 @@
   function all(){chips.forEach(function(c,i){setTimeout(function(){set(c.dataset.k,true)},i*450);});}
   chips.forEach(function(c){c.addEventListener('click',function(){set(c.dataset.k,c.getAttribute('aria-pressed')!=='true');});});
   $('fixAll').onclick=all;
-  document.querySelectorAll('.fchips input').forEach(function(b){b.addEventListener('change',function(){var k=b.id.slice(2);chips.forEach(function(c){if(c.dataset.k===k){c.setAttribute('aria-pressed',b.checked?'true':'false');}});layers.forEach(function(l){if(l.dataset.k===k)l.classList.toggle('on',b.checked);});if(k==='mow')mow(b.checked);sum();});});
+  document.querySelectorAll('.fchips input').forEach(function(b){b.addEventListener('change',function(){var k=b.id.slice(2);chips.forEach(function(c){if(c.dataset.k===k)c.setAttribute('aria-pressed',b.checked?'true':'false');});paint();});});
 
   // quote form (concept: not connected)
   var f=$('qForm'),err=$('qErr'),done=$('qDone');

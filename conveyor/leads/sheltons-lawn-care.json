@@ -1,0 +1,63 @@
+{
+  "slug": "sheltons-lawn-care",
+  "place_id": "ChIJ0XqfuCxt3YgRtSHiAOPBw6o",
+  "source": "Google Maps: lawn care in Lake Wales, FL",
+  "name": "Shelton's Lawn Care LLC",
+  "brand": "Shelton's Lawn Care",
+  "tagline": "Lawn Care, Trees & Landscaping",
+  "city": "Lake Wales",
+  "state": "FL",
+  "zip": "33898",
+  "area": "Lake Wales and Polk County",
+  "address": "1661 Tiger Lake Rd, Lake Wales, FL 33898",
+  "phone": "863-292-1329",
+  "rating": 4.8,
+  "reviews": 94,
+  "weekday_hours": [],
+  "owner": "Brandon",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn care and tree work in Lake Wales",
+  "headline": "Trees cut back, yard redone, done on time.",
+  "sub": "Tree cutting, landscaping and lawn care in Lake Wales. Brandon and his crew show up when they say and clean up before they leave.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree cutting",
+      "title": "Tree cutting",
+      "text": "Trees and brush cut back to open up the yard or the view, and the debris hauled off the same day."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Front yards and big landscaping jobs, built to the plan you agree on."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular care that keeps the yard looking its best."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Brandon is a very courteous professional and his team coordinated well to get the job accomplished within the agreed upon time frame."
+    },
+    {
+      "text": "He listened to what I wanted and he executed the plan quickly and efficiently."
+    },
+    {
+      "text": "Shelton and his wonderful team go above and beyond! They are kind and courteous. They do great work."
+    }
+  ],
+  "about_title": "Brandon and his crew",
+  "about": [
+    "Shelton's Lawn Care is a Lake Wales crew run by Brandon. They take on tree work, landscaping and regular lawn care.",
+    "Reviewers keep coming back to the same points: on time, courteous, and everything finished and cleaned up before they leave for the day."
+  ],
+  "big_number": "94",
+  "big_number_label": "Google reviews, 4.8 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

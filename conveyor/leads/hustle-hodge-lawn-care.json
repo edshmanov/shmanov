@@ -1,0 +1,69 @@
+{
+  "slug": "hustle-hodge-lawn-care",
+  "place_id": "ChIJGTQwl3tX3IgROonfQpy_2QE",
+  "source": "Google Maps: lawn care in Sebring, FL",
+  "name": "Hustle Hodge Lawn Care",
+  "brand": "Hustle Hodge",
+  "tagline": "Lawn Care",
+  "city": "Sebring",
+  "state": "FL",
+  "zip": "33870",
+  "area": "Sebring and Highlands County",
+  "address": "3511 Lakeview Dr, Sebring, FL 33870",
+  "phone": "863-253-2153",
+  "rating": 5.0,
+  "reviews": 11,
+  "weekday_hours": [
+    "Monday: 6:00 AM – 9:00 PM",
+    "Tuesday: 6:00 AM – 9:00 PM",
+    "Wednesday: 6:00 AM – 9:00 PM",
+    "Thursday: 6:00 AM – 9:00 PM",
+    "Friday: 6:00 AM – 9:00 PM",
+    "Saturday: 6:00 AM – 9:00 PM",
+    "Sunday: 6:00 AM – 9:00 PM"
+  ],
+  "owner": "Kyler",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn care in Sebring",
+  "headline": "Overgrown yard? Kyler gets it looking amazing again.",
+  "sub": "Mowing, overgrown yards and pressure washing in Sebring. Kyler comes out, gives you a fair quote on the spot, and takes his time on the details.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Careful, detailed mowing. Tight back gate? He'll push mow it."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Overgrown yard",
+      "title": "Overgrown yards",
+      "text": "Yards that got away from you brought back to looking sharp."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Driveways and walks washed clean, quickly and professionally."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They really take their time with the details, and it shows in the quality of their work."
+    },
+    {
+      "text": "When everyone else turned down the job because they couldn’t fit their mower through my mom’s back gate, Kyler didn’t hesitate—he offered to push mow it just to make sure she was taken care of."
+    },
+    {
+      "text": "He came out on the spot gave me a very reasonable quote and I hired him !"
+    }
+  ],
+  "about_title": "Kyler hustles",
+  "about": [
+    "Hustle Hodge Lawn Care is Kyler's business in Sebring. He comes out, looks at the job and gives you a fair price right there.",
+    "Reviewers call him one of the kindest people you'll meet, and say he takes the jobs other companies turn down."
+  ],
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

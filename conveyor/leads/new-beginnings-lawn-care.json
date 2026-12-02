@@ -1,0 +1,77 @@
+{
+  "slug": "new-beginnings-lawn-care",
+  "place_id": "ChIJu1sRIydP74gRVdNhadMyT5M",
+  "source": "Google Maps: lawn care in Lake City, FL",
+  "name": "New Beginnings Lawn Care LLC",
+  "brand": "New Beginnings",
+  "tagline": "Lawn Care",
+  "city": "Lake Butler",
+  "state": "FL",
+  "zip": "32054",
+  "area": "Lake Butler and Union County",
+  "address": "14669 NW 89th Ave, Lake Butler, FL 32054",
+  "phone": "352-275-2793",
+  "rating": 5.0,
+  "reviews": 56,
+  "weekday_hours": [
+    "Monday: 7:00 AM – 8:00 PM",
+    "Tuesday: 7:00 AM – 8:00 PM",
+    "Wednesday: 7:00 AM – 8:00 PM",
+    "Thursday: 7:00 AM – 8:00 PM",
+    "Friday: 7:00 AM – 8:00 PM",
+    "Saturday: 7:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "owner": "Matt",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn care in Lake Butler",
+  "headline": "A yard that looks like the day you moved in.",
+  "sub": "Mowing, trimming, weeding, fresh mulch and big cleanups. Matt and his wife run it, and they treat your yard like their own.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and weed eating",
+      "text": "Grass cut, edges trimmed and weeds knocked down, on a schedule you can count on."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrub trimming",
+      "title": "Trimming and pruning",
+      "text": "Shrubs and hedges trimmed and pruned so they stay neat all season."
+    },
+    {
+      "key": "mulch",
+      "chip": "Weeding and mulch",
+      "title": "Weeding and mulch",
+      "text": "Beds weeded and topped with fresh mulch."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Overgrown cleanup",
+      "title": "Overgrown cleanups",
+      "text": "Big overgrown areas cleared out, even on short notice when the schedule allows."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Mathew and his team made my lawn look like the day we moved in."
+    },
+    {
+      "text": "The task was a big one. Weeding, mulching, pavers, trimming, pruning, and overgrown areas cleaned up. Matthew clearly understood the assignment."
+    },
+    {
+      "text": "I've had New Beginnings doing my yard for 2 years and wouldn't even think about someone else."
+    }
+  ],
+  "about_title": "Matt and his wife",
+  "about": [
+    "New Beginnings Lawn Care is a family business in Lake Butler. Matt and his wife do the work themselves, with a small team for bigger jobs.",
+    "Customers say they are friendly, dependable and honest on price, and that they go beyond what you ask. They can take a credit card too."
+  ],
+  "big_number": "56",
+  "big_number_label": "Google reviews, 5.0 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

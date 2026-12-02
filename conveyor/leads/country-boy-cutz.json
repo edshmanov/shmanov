@@ -1,0 +1,61 @@
+{
+  "slug": "country-boy-cutz",
+  "place_id": "ChIJ-Q3Gq2l56IgRJj-sPbJXEkA",
+  "source": "Google Maps: lawn care in Ocala, FL",
+  "name": "Country Boy Cutz Lawn Services LLC",
+  "brand": "Country Boy Cutz",
+  "tagline": "Lawn Services",
+  "city": "Ocala",
+  "state": "FL",
+  "zip": "34473",
+  "area": "Ocala and Marion Oaks",
+  "address": "13456 60th Avenue Rd, Ocala, FL 34473",
+  "phone": "352-497-3409",
+  "rating": 4.8,
+  "reviews": 8,
+  "weekday_hours": [],
+  "owner": "Chris",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn service in Ocala and Marion Oaks",
+  "headline": "On time, every time, with a heads-up first.",
+  "sub": "Lawn mowing in Ocala and Marion Oaks by Chris. Overgrown yards welcome, and last-minute calls when he can fit you in.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "A clean cut on a steady schedule, with a heads-up before every visit."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Overgrown yard",
+      "title": "Overgrown yards",
+      "text": "Tall, overgrown grass taken down to a clean, even cut."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging and trim",
+      "title": "Edging and trimming",
+      "text": "Edges and trim work that make the yard look finished."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I called last minute and he was still able to squeeze me in the next day. Prices were affordable."
+    },
+    {
+      "text": "Always on time and always a heads up when coming to service, we are very pleased with our service"
+    },
+    {
+      "text": "Chris came over the next day and did a great job for a good price."
+    }
+  ],
+  "about_title": "Chris, the country boy",
+  "about": [
+    "Country Boy Cutz is Chris's lawn service in Ocala and Marion Oaks.",
+    "Customers who switched from other services say he is consistent, reliable and affordable, and always lets them know before he comes."
+  ],
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

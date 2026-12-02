@@ -1,0 +1,75 @@
+{
+  "slug": "green-side-up-sod",
+  "place_id": "ChIJmaW1krLU54gRnGIGkg_2Ep4",
+  "source": "Google Maps: lawn care in Ocala, FL",
+  "name": "Green Side Up Sod Services of Ocala",
+  "brand": "Green Side Up Sod",
+  "tagline": "Sod Installation",
+  "city": "Ocala",
+  "state": "FL",
+  "zip": "34470",
+  "area": "Ocala and Marion County",
+  "address": "5621 NE 4th Pl, Ocala, FL 34470",
+  "phone": "352-690-3013",
+  "rating": 4.6,
+  "reviews": 47,
+  "weekday_hours": [
+    "Monday: 7:00 AM – 5:00 PM",
+    "Tuesday: 7:00 AM – 5:00 PM",
+    "Wednesday: 7:00 AM – 5:00 PM",
+    "Thursday: 7:00 AM – 5:00 PM",
+    "Friday: 7:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "owner": "Tony",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Sod installation in Ocala",
+  "headline": "Old lawn out. New sod in, laid tight.",
+  "sub": "Tear-out, leveling, topsoil and fresh-cut St. Augustine. Tony comes out to measure first, and the final price matches the quote.",
+  "services": [
+    {
+      "key": "tearout",
+      "layer": "fert",
+      "icon": "cleanup",
+      "chip": "Old lawn removal",
+      "title": "Old lawn tear-out",
+      "text": "Dead or weedy grass taken out so the new lawn starts clean."
+    },
+    {
+      "key": "grade",
+      "layer": "sod",
+      "icon": "sod",
+      "chip": "Leveling and topsoil",
+      "title": "Leveling and topsoil",
+      "text": "The yard leveled and re-graded, with topsoil added where it's needed."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod installation",
+      "text": "St. Augustine and other grasses, cut fresh and laid with tight seams."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "The sod squares are tight and the crew did an excellent job of cleaning up. Thank you Tony and team!"
+    },
+    {
+      "text": "Very professional looking job, easy to work with, hard workers and good communicators. Final price just as quoted."
+    },
+    {
+      "text": "You came out and measured our lawn, leveled our yard and added topsoil before installation of the sod."
+    }
+  ],
+  "about_title": "Tony and his crew",
+  "about": [
+    "Green Side Up is Tony's sod crew in Ocala. He comes out first to look at the lawn and measure, then his crew preps the ground before any sod goes down.",
+    "Reviewers mention the same things: the sod is fresh, the seams are tight, the crew cleans up, and the price doesn't change."
+  ],
+  "big_number": "47",
+  "big_number_label": "Google reviews, 4.6 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

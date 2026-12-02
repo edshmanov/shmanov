@@ -73,7 +73,7 @@ h1,.disp{font-family:"Zilla Slab",Georgia,serif;font-weight:700;letter-spacing:-
 def front_html(lead, shot_src, url):
     brand = html.escape(lead.get("brand") or lead["name"])
     n = lead.get("reviews")
-    proof = f"Your {n} Google reviews, your services and a quote form, on one page." if n else "Your services, your phone number and a quote form, on one page."
+    proof = f"Your {n} Google reviews, your services and a quote form, on one page." if n and n >= 20 else "Your reviews, your services and a quote form, on one page."
     return f"""<!doctype html><html><head><meta charset="utf-8">{fonts()}<style>{BASE_CSS}
 .card{{background:#F3F2EC;display:grid;grid-template-columns:3.35in 2.9in}}
 .left{{padding:.42in .1in .35in .42in;display:flex;flex-direction:column}}
@@ -104,7 +104,12 @@ def back_html(lead, url, short_url):
     brand = html.escape(lead.get("brand") or lead["name"])
     who = html.escape(lead.get("owner") or "there")
     rating, n = lead.get("rating"), lead.get("reviews")
-    proof = f"{brand} has a {rating:.1f} rating from {n} Google reviews, but no website of its own." if rating and n else f"{brand} doesn't have a website of its own yet."
+    if rating and n and n >= 20:
+        proof = f"{brand} has a {rating:.1f} rating from {n} Google reviews, but no website of its own."
+    elif rating and rating >= 4.5:
+        proof = f"{brand} has great Google reviews, but no website of its own."
+    else:
+        proof = f"{brand} doesn't have a website of its own yet."
     return f"""<!doctype html><html><head><meta charset="utf-8">{fonts()}<style>{BASE_CSS}
 .card{{background:#fff}}
 .msg{{position:absolute;left:.35in;top:.34in;width:2.12in;font-size:9.1pt;line-height:1.36;color:#2A3027}}

@@ -1,0 +1,84 @@
+{
+  "slug": "lawn-corrections",
+  "place_id": "ChIJ__8TQac574gRrE9pSNx0O8Y",
+  "source": "Google Maps: lawn care in Lake City, FL",
+  "name": "Lawn Corrections, LLC",
+  "brand": "Lawn Corrections",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Lake City",
+  "state": "FL",
+  "zip": "32024",
+  "area": "Lake City and Columbia County",
+  "address": "162 SW Hobby Pl, Lake City, FL 32024",
+  "phone": "386-365-0044",
+  "rating": 4.9,
+  "reviews": 69,
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "owner": "Josiah",
+  "facebook": true,
+  "website_check": "Facebook page only; no website found",
+  "kicker": "Landscaping in Lake City",
+  "headline": "Beds cleaned out right, not just mulched over.",
+  "sub": "Bed cleanups, fresh mulch, stone borders, sod and brush clearing. Josiah and his crew, Monday to Friday.",
+  "services": [
+    {
+      "key": "cleanup",
+      "chip": "Bed cleanup",
+      "title": "Cleanups",
+      "text": "Flower beds hand-pulled, and overgrown or wooded areas cleared into something neat."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch or stone",
+      "title": "Mulch and borders",
+      "text": "Fresh mulch or stone, with a clean border around the house. You pick, Josiah shows you the options."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod",
+      "text": "New sod laid, even in tricky spots like over a new drain field."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree and brush trimming",
+      "text": "Trees and brush cut back, and the debris hauled away."
+    },
+    {
+      "key": "design",
+      "chip": "Landscape redo",
+      "title": "Landscape makeovers",
+      "text": "Old beds revamped and the front of the house redone."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They hand-pulled all of my flower beds, cleaned up a very heavily wooded area and transformed it into something neat and eye-appealing."
+    },
+    {
+      "text": "These guys are extremely professional. The price is very reasonable, and they truly care about business."
+    },
+    {
+      "text": "This is the best experience that I have had with a contractor and the results are just what I wanted."
+    }
+  ],
+  "about_title": "Josiah and his crew",
+  "about": [
+    "Lawn Corrections is a Lake City crew led by Josiah Rogers. Before a job he walks you through the options and gives you a price and a start date.",
+    "On the day, he calls when he's on the way. Customers say his crew cleans old beds out properly instead of dumping new mulch on top."
+  ],
+  "big_number": "69",
+  "big_number_label": "Google reviews, 4.9 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

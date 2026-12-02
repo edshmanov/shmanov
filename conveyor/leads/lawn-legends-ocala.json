@@ -1,0 +1,63 @@
+{
+  "slug": "lawn-legends-ocala",
+  "place_id": "ChIJKUxE-hrV54gR2L94V7sdbC0",
+  "source": "Google Maps: lawn care in Ocala, FL",
+  "name": "Lawn legends lawn service LLC",
+  "brand": "Lawn Legends",
+  "tagline": "Lawn Service",
+  "city": "Ocala",
+  "state": "FL",
+  "zip": "34474",
+  "area": "Ocala and Marion County",
+  "address": "3351 SW 20th St, Ocala, FL 34474",
+  "phone": "352-723-8532",
+  "rating": 4.9,
+  "reviews": 30,
+  "weekday_hours": [],
+  "hours_text": "Mon–Sat",
+  "website_check": "No website on Google Maps; web search finds only directories",
+  "kicker": "Lawn service in Ocala",
+  "headline": "Your neighbors will ask who did your yard.",
+  "sub": "Mowing and yard cleanups in Ocala, front and back. Call and they'll often get to you fast.",
+  "services": [
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Front and back yards cleaned up, so you and the dogs get your yard back."
+    },
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "A clean, even cut, big yard or small."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging and trim",
+      "title": "Edging and trimming",
+      "text": "Edges and bushes trimmed so the whole yard looks finished."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I called this company and they were able to clean up my front and backyard the same day at an AFFORDABLE price."
+    },
+    {
+      "text": "I had two neighbors ask me who did it because the last guys didn't make it look this good"
+    },
+    {
+      "text": "As the name implies, these guys are lawn legends. Awesome job. Thanks guys."
+    }
+  ],
+  "about_title": "Local to Ocala",
+  "about": [
+    "Lawn Legends is a local Ocala lawn service. People call them when the yard has gotten away from them, and they keep them on after.",
+    "Reviewers call them knowledgeable, kind and quick, and say the yard looks better than it did with the last company."
+  ],
+  "big_number": "30",
+  "big_number_label": "Google reviews, 4.9 average",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-02"
+}

@@ -117,10 +117,12 @@ def build(lead_path):
     services = []
     for s in lead.get("services") or [{"key": k} for k in ("mow", "cleanup", "trim", "mulch")]:
         k = s["key"]
-        chip, title, text = DEFAULT_SERVICES.get(k, (k.title(), k.title(), ""))
-        icon_key = ("palm" if south else "tree") if k == "trees" else k
+        chip, title, text = DEFAULT_SERVICES.get(k, DEFAULT_SERVICES.get(s.get("layer", ""), (k.title(), k.title(), "")))
+        lay = s.get("layer", k)
+        icon_key = s.get("icon") or (("palm" if south else "tree") if lay == "trees" else lay)
         services.append(dict(
             key=k,
+            layer=s.get("layer", k),
             chip=s.get("chip", chip),
             title=s.get("title", title),
             text=s.get("text", text),
@@ -132,7 +134,7 @@ def build(lead_path):
         digits = "1" + digits
     phone = lead["phone"]
 
-    ht = hours_text(lead.get("weekday_hours"))
+    ht = lead.get("hours_text") or hours_text(lead.get("weekday_hours"))
     rating = lead.get("rating")
     reviews = lead.get("reviews")
     band = lead.get("band")
@@ -140,12 +142,12 @@ def build(lead_path):
         band = []
         if rating:
             band.append([f"{rating:.1f} stars", f"{reviews} reviews on Google"])
-        if ht:
-            first = ht.split(", ")[0]
-            days, _, times = first.partition(" ")
+        first = (ht or "").split(", ")[0]
+        days, _, times = first.partition(" ")
+        if times:
             band.append([days, times.replace("–", " to ")])
         else:
-            band.append([lead["city"], "Local and owner run"])
+            band.append([lead["city"], f"Serving {lead.get('area', lead['city'])}"])
         band.append(["Free quotes", "Send a few photos, get a price"])
 
     brand = lead.get("brand") or lead["name"]
@@ -171,7 +173,7 @@ def build(lead_path):
         hours_text=ht,
         band=band,
         services=services,
-        offered_json=json.dumps([s["key"] for s in services]),
+        offered_json=json.dumps(sorted({s["layer"] for s in services})),
         services_lede=lead.get("services_lede", f"One local crew for the whole yard, all around {lead['city']}."),
         quotes=lead.get("quotes", []),
         about_title=lead.get("about_title", f"Local to {lead['city']}"),
