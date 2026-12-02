@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ brand }} | {{ tagline }} in {{ city }}, {{ state }}</title>
+<meta name="description" content="{{ meta_desc }}">
+<meta name="theme-color" content="{{ pal.ink }}">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="{{ brand }}: website concept">
+<meta property="og:description" content="A website made for {{ brand }} in {{ city }}, {{ state }}.">
+{% if og_image %}<meta property="og:image" content="{{ og_image }}">{% endif %}
+{{ fonts|safe }}
+<style>
+  /* Layout: hero carries a top-down drawing of a yard; each service chip fixes its part of the yard, and the picks carry into the quote form. */
+  :root{
+    --bg:{{ pal.bg }};
+    --surface:#FFFFFF;
+    --ink:{{ pal.ink }};
+    --muted:{{ pal.muted }};
+    --line:{{ pal.line }};
+    --leaf:{{ pal.leaf }};
+    --leaf-dark:{{ pal.leaf_dark }};
+    --accent:{{ pal.accent }};
+    --radius:14px;
+    --gutter:16px;
+    --display:"Zilla Slab",Georgia,serif;
+    --text:"Figtree",system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--leaf);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+  h2{font-size:clamp(34px,8vw,52px)}
+  h3{font-size:23px}
+  p{margin:0}
+  .lede{color:var(--muted);max-width:58ch}
+  section{padding:64px 0}
+  .head{display:grid;gap:10px;margin-bottom:28px}
+
+  .concept{background:#101410;color:#A3AA9E;font-size:13px;text-align:center;padding:8px var(--gutter);line-height:1.35}
+  .concept strong{color:#fff;font-weight:600}
+  .concept a{color:#fff;font-weight:600;white-space:nowrap}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 22px;border-radius:8px;border:0;font:700 17px/1 var(--text);text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-leaf{background:var(--leaf);color:#fff}
+  .btn-leaf:hover{background:var(--leaf-dark)}
+  .btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn-line:hover{background:rgba(0,0,0,.04)}
+  .btn-sm{min-height:42px;padding:10px 16px;font-size:15px}
+
+  header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .mono{width:38px;height:38px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;flex:none;font:700 15px/1 var(--display);letter-spacing:.02em}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+  .brand-text b{font-family:var(--display);font-size:21px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand-text span{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  nav.links{display:none;gap:24px;font-size:15px;font-weight:500}
+  nav.links a{text-decoration:none;color:var(--muted)}
+  nav.links a:hover{color:var(--ink)}
+  .num-long{display:none}
+
+  /* hero */
+  .hero .wrap{display:grid;gap:28px;padding-top:30px;padding-bottom:56px}
+  .kicker{font-size:15px;font-weight:600;color:var(--muted)}
+  .hero h1{font-size:clamp(42px,11.5vw,76px);margin-top:10px}
+  .hero .sub{margin-top:16px;font-size:18px;color:color-mix(in srgb,var(--ink) 80%,var(--bg));max-width:46ch}
+  .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .stars{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:15px;font-weight:600;color:var(--muted)}
+  .stars b{color:#B8862A;letter-spacing:1px;font-size:17px}
+
+  .yardcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 18px 40px rgba(20,28,18,.10)}
+  .yardcard h2{font-size:27px}
+  .yardcard .lede{font-size:15px;margin-top:4px}
+  .yardwrap{position:relative;margin-top:14px;border-radius:12px;overflow:hidden;background:#5F9446;aspect-ratio:3/2}
+  .yardwrap svg{display:block;width:100%;height:100%}
+  .yardwrap .tag{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.94);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;color:var(--ink);transition:background .3s,color .3s}
+  .yardwrap .tag.done{background:var(--leaf);color:#fff}
+  .yard .L .bf,.yard .L .af{transition:opacity .55s ease}
+  .yard .L .af{opacity:0}
+  .yard .L.on .af,.yard .L.fixed .af{opacity:1}
+  .yard .L.on .bf,.yard .L.fixed .bf{opacity:0}
+  .yard .L.gone{display:none}
+  .yard .spray{animation:spray 1.6s ease-in-out infinite}
+  .yard .spray.d2{animation-delay:.5s}.yard .spray.d3{animation-delay:1s}
+  @keyframes spray{0%,100%{opacity:.25}50%{opacity:1}}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+  .chip{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 15px var(--text);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+  .chip svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.35}
+  .chip[aria-pressed="true"]{background:var(--leaf);border-color:var(--leaf);color:#fff}
+  .chip[aria-pressed="true"] svg{opacity:1}
+  .yc-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+  .picked{font-size:14px;color:var(--muted);font-weight:600}
+  .picked b{color:var(--ink)}
+  .linkbtn{background:none;border:0;padding:6px 0;font:700 15px var(--text);color:var(--leaf);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+  /* band */
+  .band{background:var(--ink);color:#E4E8E0;padding:22px 0}
+  .band ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .band li{display:flex;align-items:baseline;gap:12px}
+  .band b{font-family:var(--display);font-size:25px;color:#fff;white-space:nowrap}
+  .band span{color:#A9B0A3;font-size:15px}
+
+  /* services */
+  .svc{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .svc li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:8px;align-content:start}
+  .svc .ic{width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--leaf) 12%,#fff);display:grid;place-items:center;margin-bottom:4px}
+  .svc .ic svg{width:24px;height:24px;stroke:var(--leaf);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc p{color:var(--muted);font-size:15px}
+
+  /* reviews */
+  .reviews{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .quotes{display:grid;gap:22px}
+  .quotes figure{margin:0;border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+  .quotes blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(21px,5vw,26px);line-height:1.22}
+  .quotes figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+
+  /* about */
+  .about .wrap{display:grid;gap:22px}
+  .bignum{font-family:var(--display);font-weight:700;font-size:clamp(84px,24vw,150px);line-height:.82;color:var(--leaf)}
+  .bignum small{display:block;font-family:var(--text);font-size:15px;font-weight:600;color:var(--muted);line-height:1.3;margin-top:12px;letter-spacing:0}
+  .about p.lede+p.lede{margin-top:12px}
+
+  /* quote form */
+  .quote{background:var(--ink);color:#E4E8E0}
+  .quote .lede{color:#A9B0A3}
+  .quote .wrap{display:grid;gap:30px}
+  form.q{display:grid;gap:14px;background:color-mix(in srgb,var(--ink) 84%,#fff);border-radius:18px;padding:20px}
+  form.q label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#B3BAAD}
+  form.q input,form.q textarea,form.q select{font:500 17px var(--text);color:#1b1f19;background:#fff;border:2px solid transparent;border-radius:8px;padding:11px 12px;min-height:50px;width:100%}
+  form.q input:focus,form.q textarea:focus,form.q select:focus{outline:none;border-color:#9CCB6A}
+  form.q input[aria-invalid="true"]{border-color:#F0907A}
+  form.q input[type=file]{min-height:auto;padding:10px;background:rgba(255,255,255,.08);color:#E4E8E0;border:1.5px dashed rgba(255,255,255,.3)}
+  form.q textarea{min-height:90px;resize:vertical}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{font-size:14px;font-weight:600;color:#B3BAAD;margin-bottom:8px;padding:0}
+  .fchips{display:flex;flex-wrap:wrap;gap:6px}
+  .fchips input{position:absolute;opacity:0;width:1px!important;height:1px;min-height:0!important}
+  .fchips label{display:inline-flex!important;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);color:#E4E8E0!important;font-size:15px!important;cursor:pointer}
+  .fchips input:checked+label{background:#fff;color:#1b1f19!important}
+  .fchips input:focus-visible+label{outline:3px solid #9CCB6A;outline-offset:2px}
+  .err{color:#FFB7A6;font-size:14px;font-weight:600}
+  .done{background:#fff;color:#1b1f19;border-radius:8px;padding:16px}
+  .done b{display:block}
+  .done small{color:#5d6459;font-size:14px}
+  .contact-big{margin-top:26px;display:grid;gap:6px}
+  .contact-big a.phone{font-family:var(--display);font-weight:700;font-size:clamp(40px,11vw,60px);text-decoration:none;color:#fff;line-height:1}
+  .contact-big span{color:#A9B0A3}
+
+  footer{background:#101410;color:#9BA295;padding:32px 0;font-size:15px}
+  footer .wrap{display:grid;gap:8px}
+  footer b{font-family:var(--display);font-size:24px;color:#fff}
+  footer a{color:#fff}
+
+  /* offer for the owner (concept only) */
+  .offer{background:#101410;padding:8px 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .card{background:#FBFAF5;color:#1b1f19;border-radius:18px;padding:22px;display:grid;gap:14px;border:2px dashed #C9C2A8}
+  .offer .eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A6D1F}
+  .offer h2{font-size:clamp(30px,7vw,42px)}
+  .offer ul{margin:0;padding:0 0 0 20px;display:grid;gap:6px;color:#3d433a}
+  .offer .price{font-family:var(--display);font-size:30px;font-weight:700}
+  .offer .price small{font-family:var(--text);font-size:15px;font-weight:600;color:#5d6459}
+  .offer .fine{font-size:14px;color:#5d6459}
+
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+  .bar .btn{width:100%}
+
+  @media (min-width:640px){
+    .band ul{grid-template-columns:repeat(3,1fr)}
+    .svc{grid-template-columns:repeat(2,1fr)}
+    .quotes{grid-template-columns:repeat(3,1fr);gap:28px}
+  }
+  @media (min-width:900px){
+    .bar{display:none}
+    .offer{padding-bottom:48px}
+    nav.links{display:flex}
+    .num-short{display:none}.num-long{display:inline}
+    section{padding:88px 0}
+    .hero .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:56px;padding-top:60px;padding-bottom:84px}
+    .svc{grid-template-columns:repeat(3,1fr)}
+    .about .wrap{grid-template-columns:auto 1fr;gap:56px;align-items:center}
+    .quote .wrap{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    form.q{grid-template-columns:1fr 1fr;padding:28px}
+    form.q .full{grid-column:1/-1}
+    .offer .card{grid-template-columns:1.2fr .8fr;align-items:center;padding:32px 36px}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept"><strong>Website concept</strong> made for {{ brand }} by Ed Shmanov. <a href="#offer">How to make it yours</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="{{ brand }} home">
+      <span class="mono" aria-hidden="true">{{ monogram }}</span>
+      <span class="brand-text"><b>{{ brand }}</b><span>{{ tagline }} · {{ city }}, {{ state }}</span></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a>
+      {% if quotes %}<a href="#reviews">Reviews</a>{% endif %}
+      <a href="#quote">Free quote</a>
+    </nav>
+    <a class="btn btn-leaf btn-sm" href="tel:{{ tel }}" aria-label="Call {{ phone }}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="num-short">Call</span><span class="num-long">{{ phone }}</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">{{ kicker }}</p>
+        <h1>{{ headline }}</h1>
+        <p class="sub">{{ sub }}</p>
+        <div class="ctas">
+          <a class="btn btn-leaf" href="#quote">Get a free quote</a>
+          <a class="btn btn-line" href="tel:{{ tel }}">Call {{ phone }}</a>
+        </div>
+        {% if rating %}<div class="stars"><b aria-hidden="true">★★★★★</b><span>{{ rating_text }} on Google · {{ reviews }} reviews</span></div>{% endif %}
+      </div>
+
+      <div class="yardcard" id="yard">
+        <h2>What does your yard need?</h2>
+        <p class="lede">Tap a service and watch it get done.</p>
+        <div class="yardwrap">
+          <svg class="yard" id="yardSvg" viewBox="0 0 360 240" role="img" aria-label="Drawing of a yard that gets fixed as you pick services">
+            <defs>
+              <pattern id="stripesP" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#6CA64E"/><rect x="10" width="10" height="10" fill="#588F40"/></pattern>
+              <clipPath id="mowClip"><rect id="mowReveal" x="0" y="0" width="0" height="240"/></clipPath>
+            </defs>
+            <rect width="360" height="200" fill="#5F9446"/>
+            <g class="L" data-k="mow"><g class="bf"><rect width="360" height="200" fill="#8CA352" opacity=".55"/><g id="tufts"></g></g><g class="af"><rect width="360" height="200" fill="url(#stripesP)" clip-path="url(#mowClip)"/></g></g>
+            <g class="L" data-k="fert"><g class="bf" id="fertBf"></g><g class="af"></g></g>
+            <g class="L" data-k="sod"><g class="bf" id="sodBf"></g><g class="af" id="sodAf"></g></g>
+            <g class="L" data-k="design"><g class="bf"></g><g class="af" id="islandAf"></g></g>
+            <!-- hardscape -->
+            <rect x="0" y="196" width="360" height="10" fill="#D9D5CA"/>
+            <rect x="0" y="206" width="360" height="34" fill="#5E625D"/>
+            <line x1="0" y1="206" x2="360" y2="206" stroke="#B9B4A7" stroke-width="1.5"/>
+            <line x1="0" y1="223" x2="360" y2="223" stroke="#E2CC74" stroke-width="2" stroke-dasharray="12 9"/>
+            <rect x="214" y="104" width="36" height="92" fill="#D3CFC5"/>
+            <path d="M214 127h36M214 150h36M214 173h36" stroke="#BDB8AD" stroke-width="1"/>
+            <g class="L" data-k="mulch"><g class="bf"><path d="M112 104h102v14H112zM104 34h14v84h-14z" fill="#C4AE87"/><g id="bedWeeds"></g></g><g class="af"><path d="M112 104h102v14H112zM104 34h14v84h-14z" fill="#4B2E1C"/><g id="mulchDots"></g></g></g>
+            <rect x="160" y="104" width="10" height="92" fill="#CDB596"/>
+            <path d="M160 112h10M160 120h10M160 128h10M160 136h10M160 144h10M160 152h10M160 160h10M160 168h10M160 176h10M160 184h10" stroke="#B49B7B" stroke-width=".8"/>
+            <rect x="122" y="34" width="130" height="74" fill="rgba(0,0,0,.2)"/>
+            <rect x="118" y="30" width="130" height="74" fill="{{ roof }}"/>
+            <path d="M118 30l32 37h66l32-37M118 104l32-37M248 104l-32-37" stroke="rgba(0,0,0,.22)" stroke-width="1.5" fill="none"/>
+            <g class="L" data-k="design"><g class="bf"></g><g class="af" id="bedFlowers"></g></g>
+            <g class="L" data-k="trim"><g class="bf" id="bushBf"></g><g class="af" id="bushAf"></g></g>
+            <g class="L" data-k="trees"><g class="bf" id="treeBf"></g><g class="af" id="treeAf"></g></g>
+            <g class="L" data-k="pressure"><g class="bf"><ellipse cx="226" cy="132" rx="8" ry="5" fill="rgba(60,52,44,.33)"/><ellipse cx="239" cy="161" rx="9" ry="6" fill="rgba(60,52,44,.3)"/><ellipse cx="223" cy="184" rx="6" ry="4" fill="rgba(60,52,44,.3)"/><path d="M160 140h10M160 170h10" stroke="#6F8A4A" stroke-width="3" opacity=".6"/></g><g class="af"></g></g>
+            <g class="L" data-k="cleanup"><g class="bf" id="mess"></g><g class="af"></g></g>
+            <g class="L" data-k="snow"><g class="bf"><rect x="214" y="104" width="36" height="92" fill="#F3F6F8"/><rect x="160" y="104" width="10" height="92" fill="#F3F6F8"/><rect x="0" y="196" width="360" height="10" fill="#F3F6F8"/></g><g class="af"><ellipse cx="208" cy="150" rx="5" ry="22" fill="#F3F6F8"/><ellipse cx="256" cy="150" rx="5" ry="24" fill="#F3F6F8"/></g></g>
+            <g class="L" data-k="irrigation"><g class="bf"></g><g class="af" id="sprayAf"></g></g>
+            <g id="mower" transform="translate(-40 150)" opacity="0"><rect x="-9" y="-6" width="18" height="12" rx="3" fill="#D9442B"/><rect x="-5" y="-3" width="10" height="6" rx="2" fill="#2A2A2A"/><circle cx="-8" cy="-7" r="2.6" fill="#1b1b1b"/><circle cx="8" cy="-7" r="2.6" fill="#1b1b1b"/><circle cx="-8" cy="7" r="2.6" fill="#1b1b1b"/><circle cx="8" cy="7" r="2.6" fill="#1b1b1b"/><path d="M-9 0h-12" stroke="#2A2A2A" stroke-width="2.2" stroke-linecap="round"/></g>
+          </svg>
+          <span class="tag" id="yardTag">Before</span>
+        </div>
+        <div class="chips" role="group" aria-label="Services">
+          {% for s in services %}<button type="button" class="chip" data-k="{{ s.key }}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>{{ s.chip }}</button>{% endfor %}
+        </div>
+        <div class="yc-foot">
+          <span class="picked" id="picked">Nothing picked yet. <button type="button" class="linkbtn" id="fixAll">Do it all</button></span>
+          <a class="btn btn-leaf btn-sm" href="#quote" id="toQuote">Get a free quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <ul>
+        {% for b in band %}<li><b>{{ b[0] }}</b><span>{{ b[1] }}</span></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <h2>What we do</h2>
+        <p class="lede">{{ services_lede }}</p>
+      </div>
+      <ul class="svc">
+        {% for s in services %}<li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24">{{ s.icon|safe }}</svg></span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></li>{% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  {% if quotes %}
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="head"><h2>What customers say</h2><p class="lede">From reviews on Google.</p></div>
+      <div class="quotes">
+        {% for q in quotes %}<figure><blockquote>{{ q.text }}</blockquote><figcaption>{{ q.by or 'Google review' }}</figcaption></figure>{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="about" id="about">
+    <div class="wrap">
+      {% if big_number %}<div class="bignum" aria-hidden="true">{{ big_number }}<small>{{ big_number_label }}</small></div>{% endif %}
+      <div style="max-width:620px">
+        <h2>{{ about_title }}</h2>
+        {% for p in about %}<p class="lede" style="{{ 'margin-top:16px' if loop.first else '' }}">{{ p }}</p>{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div>
+        <div class="head">
+          <h2>Get a free quote</h2>
+          <p class="lede">Tell us what the yard needs. A couple of photos help us give you a better price.</p>
+        </div>
+        <div class="contact-big">
+          <a class="phone" href="tel:{{ tel }}">{{ phone }}</a>
+          {% if hours_text %}<span>{{ hours_text }}</span>{% endif %}
+          <span>Serving {{ area }}</span>
+        </div>
+      </div>
+      <form class="q" id="qForm" novalidate>
+        <fieldset class="full">
+          <legend>What do you need?</legend>
+          <div class="fchips">
+            {% for s in services %}<input type="checkbox" id="q-{{ s.key }}" value="{{ s.title }}"><label for="q-{{ s.key }}">{{ s.chip }}</label>{% endfor %}
+          </div>
+        </fieldset>
+        <label>Your name<input id="qName" name="name" autocomplete="name"></label>
+        <label>Phone<input id="qPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label>Address<input id="qAddr" name="address" autocomplete="street-address"></label>
+        <label>Yard size<select id="qSize"><option value="">Not sure</option><option>Small (under 1/4 acre)</option><option>Medium (about 1/4 acre)</option><option>Large (about 1/2 acre)</option><option>1 acre or more</option></select></label>
+        <label class="full">Anything else?<textarea id="qNotes" name="notes" placeholder="{{ notes_placeholder }}"></textarea></label>
+        <label class="full">Photos of the yard (optional)<input id="qPhotos" type="file" accept="image/*" multiple></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can get back to you.</p>
+        <button class="btn btn-leaf full" type="submit">Send for a free quote</button>
+        <div class="done full" id="qDone" role="status" hidden><b>Sent. {{ reply_who }} will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>{{ brand }}</b>
+    <span>{{ tagline }} in {{ area }}</span>
+    {% if address %}<span>{{ address }}</span>{% endif %}
+    <span><a href="tel:{{ tel }}">{{ phone }}</a>{% if hours_text %} &nbsp;·&nbsp; {{ hours_text }}{% endif %}</span>
+  </div>
+</footer>
+
+<div class="offer" id="offer">
+  <div class="wrap">
+    <div class="card">
+      <div style="display:grid;gap:12px">
+        <span class="eyebrow">For {{ brand }}</span>
+        <h2>This site is ready for you.</h2>
+        <ul>
+          <li>On your own .com, with your name on it</li>
+          <li>Quote requests land in your email, with the photos</li>
+          <li>I host it, keep it running and make changes when you ask</li>
+        </ul>
+      </div>
+      <div style="display:grid;gap:10px">
+        <div class="price">{{ price_setup }} <small>once, then {{ price_month }}/month</small></div>
+        <a class="btn btn-leaf" href="mailto:{{ ed_email }}?subject={{ mail_subject }}&body={{ mail_body }}">Email Ed</a>
+        <p class="fine">Ed Shmanov · {{ ed_email }}<br>Just reply with any changes you want first.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bar">
+  <a class="btn btn-line" href="tel:{{ tel }}">Call now</a>
+  <a class="btn btn-leaf" href="#quote">Free quote</a>
+</div>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg', svg=document.getElementById('yardSvg');
+  var OFFERED={{ offered_json|safe }}, SOUTH={{ 'true' if south else 'false' }};
+  // Not-offered layers: some stay in their neat state, the rest are hidden.
+  var NEAT_IF_ABSENT={trim:1,trees:1,mulch:1};
+  function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  var R=rng({{ seed }});
+  var AVOID=[[100,26,154,96],[156,100,18,100],[210,100,44,100],[0,192,360,48]];
+  function free(x,y,pad){pad=pad||0;for(var i=0;i<AVOID.length;i++){var a=AVOID[i];if(x>a[0]-pad&&x<a[0]+a[2]+pad&&y>a[1]-pad&&y<a[1]+a[3]+pad)return false;}return true;}
+  function spot(pad,box){for(var i=0;i<200;i++){var x=box?box[0]+R()*box[2]:6+R()*348,y=box?box[1]+R()*box[3]:6+R()*186;if(free(x,y,pad))return[x,y];}return[20,20];}
+  function $(id){return document.getElementById(id);}
+
+  // tall grass tufts (before mowing)
+  var tu=$('tufts');
+  for(var i=0;i<110;i++){var p=spot(2);el('path',{d:'M'+p[0]+' '+p[1]+'l-2-5M'+p[0]+' '+p[1]+'v-6M'+p[0]+' '+p[1]+'l2-5',stroke:R()<.5?'#9DB565':'#7E9A4C','stroke-width':1.2,'stroke-linecap':'round',fill:'none'},tu);}
+  // yellow patches (before fertilizing)
+  for(i=0;i<6;i++){p=spot(14);el('ellipse',{cx:p[0],cy:p[1],rx:9+R()*9,ry:6+R()*6,fill:'#C9B25A',opacity:.55},$('fertBf'));}
+  // sod: dirt patches before, fresh sod after
+  var SB=[16,128,84,60];
+  for(i=0;i<5;i++){el('ellipse',{cx:SB[0]+10+R()*(SB[2]-20),cy:SB[1]+10+R()*(SB[3]-20),rx:8+R()*8,ry:6+R()*6,fill:'#8E6B46'},$('sodBf'));}
+  for(i=0;i<14;i++){el('circle',{cx:SB[0]+R()*SB[2],cy:SB[1]+R()*SB[3],r:1.2,fill:'#6E5034'},$('sodBf'));}
+  var sa=$('sodAf');el('rect',{x:SB[0],y:SB[1],width:SB[2],height:SB[3],rx:3,fill:'#74B04E'},sa);
+  for(var y=SB[1]+15;y<SB[1]+SB[3];y+=15)el('line',{x1:SB[0]+1,y1:y,x2:SB[0]+SB[2]-1,y2:y,stroke:'#63A043','stroke-width':.6},sa);
+  for(y=SB[1],i=0;y<SB[1]+SB[3];y+=15,i++){for(var x=SB[0]+(i%2?20:40);x<SB[0]+SB[2];x+=40)el('line',{x1:x,y1:y,x2:x,y2:y+15,stroke:'#63A043','stroke-width':.6},sa);}
+  // design: new island bed plus flowers in the front bed
+  var ia=$('islandAf');el('ellipse',{cx:302,cy:156,rx:37,ry:21,fill:'#4B2E1C',stroke:'#E4DFD2','stroke-width':2},ia);
+  [[284,152,7,'#3E7D35'],[302,160,9,'#2F6B2F'],[320,151,6,'#4F8C3A']].forEach(function(c){el('circle',{cx:c[0],cy:c[1],r:c[2],fill:c[3]},ia);});
+  var FL=['#F2C94C','#F28DB2','#FFFFFF','#E86A4A'];
+  for(i=0;i<14;i++){el('circle',{cx:276+R()*52,cy:142+R()*28,r:1.8,fill:FL[i%4]},ia);}
+  for(i=0;i<12;i++){el('circle',{cx:150+R()*8+(i%2?36:0),cy:107+R()*8,r:1.7,fill:FL[i%4]},$('bedFlowers'));}
+  // mulch beds: weeds before, texture after
+  for(i=0;i<10;i++){var bx=i<6?114+R()*96:106+R()*10,by=i<6?106+R()*10:38+R()*76;el('path',{d:'M'+bx+' '+by+'l-2-4M'+bx+' '+by+'v-5M'+bx+' '+by+'l2-4',stroke:'#557A2E','stroke-width':1.3,fill:'none'},$('bedWeeds'));}
+  for(i=0;i<40;i++){var mx=i<26?113+R()*100:105+R()*12,my=i<26?105+R()*12:35+R()*82;el('circle',{cx:mx,cy:my,r:.9,fill:'#6E4529'},$('mulchDots'));}
+  // bushes: shaggy before, round after
+  var BUSH=[[124,111],[142,111],[190,111],[204,111],[111,48],[111,70],[111,92]];
+  BUSH.forEach(function(b){
+    var pts=[],n=16;for(var k=0;k<n;k++){var a=k/n*Math.PI*2,r=(k%2?7:10)+R()*2.5;pts.push((b[0]+Math.cos(a)*r).toFixed(1)+','+(b[1]+Math.sin(a)*r).toFixed(1));}
+    el('polygon',{points:pts.join(' '),fill:'#557F31'},$('bushBf'));
+    el('circle',{cx:b[0],cy:b[1],r:6.6,fill:'#2F6B2F'},$('bushAf'));
+    el('circle',{cx:b[0]-2,cy:b[1]-2,r:2.6,fill:'#4A8A3E'},$('bushAf'));
+  });
+  // trees: palms in the south, shade trees up north
+  function leaf(g,cx,cy,ang,len,w,fill){var tx=cx+Math.cos(ang)*len,ty=cy+Math.sin(ang)*len,mx=(cx+tx)/2,my=(cy+ty)/2,px=-Math.sin(ang)*w,py=Math.cos(ang)*w;el('path',{d:'M'+cx+' '+cy+'Q'+(mx+px)+' '+(my+py)+' '+tx+' '+ty+'Q'+(mx-px)+' '+(my-py)+' '+cx+' '+cy,fill:fill},g);}
+  var TREES=[[54,60],[300,58]];
+  TREES.forEach(function(t,ti){
+    var bf=$('treeBf'),af=$('treeAf');
+    if(SOUTH){
+      el('ellipse',{cx:t[0]+5,cy:t[1]+6,rx:22,ry:20,fill:'rgba(0,0,0,.16)'},af);
+      el('ellipse',{cx:t[0]+6,cy:t[1]+7,rx:30,ry:27,fill:'rgba(0,0,0,.16)'},bf);
+      for(var k=0;k<11;k++){var a=k/11*Math.PI*2+ti;leaf(bf,t[0],t[1],a,26+R()*7,5,k%3===0?'#9C8043':'#4E7A33');}
+      for(k=0;k<3;k++){var a2=k*2.1+.4;for(var j=0;j<6;j++)el('circle',{cx:t[0]+Math.cos(a2)*7+(R()-.5)*5,cy:t[1]+Math.sin(a2)*7+(R()-.5)*5,r:1.6,fill:'#D98A2B'},bf);}
+      for(k=0;k<9;k++){leaf(af,t[0],t[1],k/9*Math.PI*2+ti,20,4.5,k%2?'#3F7F36':'#357231');}
+      el('circle',{cx:t[0],cy:t[1],r:3,fill:'#7A5A36'},af);el('circle',{cx:t[0],cy:t[1],r:3,fill:'#7A5A36'},bf);
+    } else {
+      el('ellipse',{cx:t[0]+5,cy:t[1]+6,rx:24,ry:22,fill:'rgba(0,0,0,.16)'},af);
+      var bp=[],n=18;for(var k2=0;k2<n;k2++){var a3=k2/n*Math.PI*2,r=26+R()*9;bp.push((t[0]+Math.cos(a3)*r).toFixed(1)+','+(t[1]+Math.sin(a3)*r).toFixed(1));}
+      el('polygon',{points:bp.join(' '),fill:'#5A7F38'},bf);
+      for(k2=0;k2<4;k2++){var a4=R()*6.28;el('line',{x1:t[0],y1:t[1],x2:t[0]+Math.cos(a4)*34,y2:t[1]+Math.sin(a4)*34,stroke:'#6B5236','stroke-width':1.6},bf);}
+      [[0,0,17],[-10,-6,12],[10,-7,12],[-9,8,12],[9,8,12]].forEach(function(c){el('circle',{cx:t[0]+c[0],cy:t[1]+c[1],r:c[2],fill:'#3D7A36'},af);});
+      el('circle',{cx:t[0]-5,cy:t[1]-6,r:7,fill:'#4E8C42'},af);
+    }
+  });
+  // cleanup: leaves, weeds, a brush pile
+  var me=$('mess'),LC=['#C8792E','#A65A24','#D9A53A','#8C4A1E'];
+  for(i=0;i<55;i++){p=spot(1);el('ellipse',{cx:p[0],cy:p[1],rx:2.4,ry:1.3,fill:LC[i%4],transform:'rotate('+(R()*180|0)+' '+p[0].toFixed(1)+' '+p[1].toFixed(1)+')'},me);}
+  for(i=0;i<7;i++){p=spot(6);var wp=[];for(var k3=0;k3<10;k3++){var a5=k3/10*6.28,r5=k3%2?2:6;wp.push((p[0]+Math.cos(a5)*r5).toFixed(1)+','+(p[1]+Math.sin(a5)*r5).toFixed(1));}el('polygon',{points:wp.join(' '),fill:'#3E6B2A'},me);}
+  for(i=0;i<6;i++){el('line',{x1:322+R()*10,y1:104+R()*8,x2:342+R()*12,y2:112+R()*10,stroke:'#7A5A36','stroke-width':2,'stroke-linecap':'round'},me);}
+  // irrigation spray
+  [[40,128],[140,176],[330,186],[60,190]].forEach(function(s,k){el('path',{d:'M'+(s[0]-16)+' '+s[1]+'A16 16 0 0 1 '+(s[0]+16)+' '+s[1],fill:'none',stroke:'#8FD3F7','stroke-width':1.6,'stroke-dasharray':'2 3',class:'spray d'+(k%3+1)},$('sprayAf'));el('circle',{cx:s[0],cy:s[1],r:1.8,fill:'#2F5D7A'},$('sprayAf'));});
+
+  // which layers apply to this business
+  var layers=[].slice.call(svg.querySelectorAll('.L'));
+  layers.forEach(function(l){var k=l.dataset.k;if(OFFERED.indexOf(k)<0){if(NEAT_IF_ABSENT[k])l.classList.add('fixed');else l.classList.add('gone');}});
+
+  // mowing reveal
+  var rev=$('mowReveal'),mower=$('mower'),raf;
+  function mow(on){
+    cancelAnimationFrame(raf);
+    if(!on){rev.setAttribute('width',0);mower.setAttribute('opacity',0);return;}
+    var t0=null,dur=1500;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){rev.setAttribute('width',360);return;}
+    mower.setAttribute('opacity',1);
+    raf=requestAnimationFrame(function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),x=k*390-15;rev.setAttribute('width',Math.max(0,x));mower.setAttribute('transform','translate('+x+' 150)');if(k<1)raf=requestAnimationFrame(step);else{rev.setAttribute('width',360);mower.setAttribute('opacity',0);}});
+  }
+
+  var chips=[].slice.call(document.querySelectorAll('.chip')), picked=$('picked'), tag=$('yardTag');
+  function set(k,on){
+    chips.forEach(function(c){if(c.dataset.k===k)c.setAttribute('aria-pressed',on?'true':'false');});
+    layers.forEach(function(l){if(l.dataset.k===k)l.classList.toggle('on',on);});
+    if(k==='mow')mow(on);
+    var box=document.getElementById('q-'+k);if(box)box.checked=on;
+    sum();
+  }
+  function sum(){
+    var on=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'});
+    if(!on.length){picked.innerHTML='Nothing picked yet. <button type="button" class="linkbtn" id="fixAll">Do it all</button>';$('fixAll').onclick=all;tag.textContent='Before';tag.classList.remove('done');return;}
+    picked.innerHTML='<b>'+on.length+'</b> picked: '+on.map(function(c){return c.textContent.trim()}).join(', ');
+    tag.textContent=on.length===chips.length?'All done':'In progress';tag.classList.toggle('done',on.length===chips.length);
+  }
+  function all(){chips.forEach(function(c,i){setTimeout(function(){set(c.dataset.k,true)},i*450);});}
+  chips.forEach(function(c){c.addEventListener('click',function(){set(c.dataset.k,c.getAttribute('aria-pressed')!=='true');});});
+  $('fixAll').onclick=all;
+  document.querySelectorAll('.fchips input').forEach(function(b){b.addEventListener('change',function(){var k=b.id.slice(2);chips.forEach(function(c){if(c.dataset.k===k){c.setAttribute('aria-pressed',b.checked?'true':'false');}});layers.forEach(function(l){if(l.dataset.k===k)l.classList.toggle('on',b.checked);});if(k==='mow')mow(b.checked);sum();});});
+
+  // quote form (concept: not connected)
+  var f=$('qForm'),err=$('qErr'),done=$('qDone');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var req=[$('qName'),$('qPhone')];
+    var missing=req.filter(function(i){return !i.value.trim()});
+    req.forEach(function(i){i.setAttribute('aria-invalid',missing.indexOf(i)>-1?'true':'false')});
+    if(missing.length){err.hidden=false;missing[0].focus();return;}
+    err.hidden=true;done.hidden=false;
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""Build a concept site from a lead file.
+
+usage: python3 conveyor/gen.py conveyor/leads/<slug>.json [more.json ...]
+writes demo/<slug>/index.html
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+from urllib.parse import quote
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+
+ED_EMAIL = "edshmanov@gmail.com"
+PRICE_SETUP = "$800"
+PRICE_MONTH = "$29"
+
+SOUTH = {"FL", "TX", "AZ", "LA", "GA", "AL", "MS", "SC", "CA", "NV", "HI"}
+
+PALETTES = [
+    dict(bg="#F3F2EC", ink="#1D2419", muted="#5D6459", line="#D8DACF", leaf="#2E6B34", leaf_dark="#23552A", accent="#C8932E"),
+    dict(bg="#F4F1E8", ink="#22261B", muted="#62624F", line="#DCD7C6", leaf="#4A6B1F", leaf_dark="#3A5518", accent="#B5562F"),
+    dict(bg="#EEF3EF", ink="#16231E", muted="#56655E", line="#D1DCD5", leaf="#1F6B52", leaf_dark="#175541", accent="#D08A2C"),
+]
+
+ICONS = {
+    "mow": '<path d="M3 17h13l2-6H6z"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/><path d="M18 11l3-7"/>',
+    "cleanup": '<path d="M12 3v12M6 15h12M6 15v4M9 15v4M12 15v4M15 15v4M18 15v4"/>',
+    "sod": '<rect x="3" y="6" width="18" height="12" rx="1"/><path d="M3 12h18M9 6v6M15 12v6"/>',
+    "trim": '<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M7.5 16 16 4M16.5 16 8 4"/>',
+    "palm": '<path d="M12 21c0-5 .5-9 1-12"/><path d="M13 9C11 5 7 4 4 6c3 0 6 1 9 3zM13 9c2-4 6-5 8-3-3 0-6 1-8 3zM13 9c-3-1-6 1-7 5 2-3 5-4 7-5zM13 9c3-1 6 1 6 5-2-3-4-4-6-5z"/>',
+    "tree": '<path d="M12 21v-6"/><path d="M12 3a6 6 0 0 0-5 9.5A4 4 0 0 0 9 18h6a4 4 0 0 0 2-5.5A6 6 0 0 0 12 3z"/>',
+    "mulch": '<path d="M3 8h13l-2 6H6z"/><circle cx="9" cy="18" r="2.5"/><path d="M16 8l4-3M6 14l1 2"/>',
+    "design": '<circle cx="12" cy="8" r="3"/><path d="M12 11v10M12 16c-3 0-5-2-5-4 3 0 5 1 5 4zM12 18c3 0 5-2 5-4-3 0-5 1-5 4z"/>',
+    "fert": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/>',
+    "irrigation": '<path d="M12 21v-7M8 21h8M12 14c-4 0-7-3-8-7M12 14c4 0 7-3 8-7M12 14V5"/>',
+    "snow": '<path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/>',
+    "pressure": '<path d="M3 10h8l2 2h4M5 10V7h4v3M19 9l2-1M19 12h2.5M19 15l2 1"/>',
+    "leaf": '<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7"/>',
+}
+
+DEFAULT_SERVICES = {
+    "mow": ("Mowing", "Lawn mowing", "Mowing, edging and trimming on a regular schedule, so the lawn always looks cared for."),
+    "cleanup": ("Yard cleanup", "Yard cleanups", "Leaves, weeds and brush cleared out and hauled away."),
+    "sod": ("New sod", "Sod installation", "Fresh sod laid right, for a full lawn without waiting a season."),
+    "trim": ("Hedge trimming", "Hedge and bush trimming", "Shrubs and hedges cut back and shaped."),
+    "trees": ("Tree trimming", "Tree trimming", "Branches cut back and cleaned up, and everything carried away."),
+    "mulch": ("Mulch", "Mulch and beds", "Fresh mulch, clean edges and weeded beds."),
+    "design": ("New beds", "Landscaping", "New beds, plants and a plan for the whole yard."),
+    "fert": ("Fertilizing", "Fertilizing and weed control", "Feeding and weed control that keep the lawn thick and green."),
+    "irrigation": ("Sprinklers", "Irrigation", "Sprinkler repairs and setup, so every part of the lawn gets water."),
+    "snow": ("Snow removal", "Snow removal", "Driveways and walks cleared after a storm."),
+    "pressure": ("Pressure washing", "Pressure washing", "Driveways, walks and patios washed clean."),
+}
+
+DAY_SHORT = {"Monday": "Mon", "Tuesday": "Tue", "Wednesday": "Wed", "Thursday": "Thu", "Friday": "Fri", "Saturday": "Sat", "Sunday": "Sun"}
+
+
+def clean_time(s):
+    s = s.replace(" ", " ").replace(" ", " ").replace("–", "–")
+    s = re.sub(r":00", "", s)
+    s = re.sub(r"\s*–\s*", "–", s)
+    return s.strip()
+
+
+def hours_text(weekday_hours):
+    """['Monday: 7 AM – 8 PM', ...] -> 'Mon–Sat 7 AM–8 PM' (None when open 24 hours or unknown)"""
+    if not weekday_hours:
+        return None
+    rows = []
+    for line in weekday_hours:
+        day, _, val = line.partition(":")
+        rows.append((DAY_SHORT.get(day.strip(), day.strip()[:3]), clean_time(val)))
+    if all("24 hours" in v for _, v in rows if v != "Closed"):
+        return None
+    groups = []
+    for d, v in rows:
+        if v == "Closed":
+            continue
+        if groups and groups[-1][2] == v and groups[-1][1] == prev_day(d):
+            groups[-1][1] = d
+        else:
+            groups.append([d, d, v])
+    parts = []
+    for a, b, v in groups:
+        days = a if a == b else f"{a}–{b}"
+        parts.append(f"{days} {v}")
+    return ", ".join(parts)
+
+
+ORDER = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def prev_day(d):
+    i = ORDER.index(d) if d in ORDER else 0
+    return ORDER[i - 1] if i > 0 else None
+
+
+def monogram(brand):
+    words = [w for w in re.split(r"[\s&/-]+", brand) if w and w.upper() not in {"LLC", "INC", "INC.", "CO", "THE", "AND", "OF"}]
+    letters = "".join(w[0] for w in words[:2]).upper()
+    return letters or brand[:1].upper()
+
+
+def build(lead_path):
+    lead = json.load(open(lead_path))
+    slug = lead["slug"]
+    h = int(hashlib.sha1(slug.encode()).hexdigest(), 16)
+    pal = PALETTES[h % len(PALETTES)]
+    south = lead.get("state", "").upper() in SOUTH
+
+    services = []
+    for s in lead.get("services") or [{"key": k} for k in ("mow", "cleanup", "trim", "mulch")]:
+        k = s["key"]
+        chip, title, text = DEFAULT_SERVICES.get(k, (k.title(), k.title(), ""))
+        icon_key = ("palm" if south else "tree") if k == "trees" else k
+        services.append(dict(
+            key=k,
+            chip=s.get("chip", chip),
+            title=s.get("title", title),
+            text=s.get("text", text),
+            icon=ICONS.get(icon_key, ICONS["leaf"]),
+        ))
+
+    digits = re.sub(r"\D", "", lead["phone"])
+    if len(digits) == 10:
+        digits = "1" + digits
+    phone = lead["phone"]
+
+    ht = hours_text(lead.get("weekday_hours"))
+    rating = lead.get("rating")
+    reviews = lead.get("reviews")
+    band = lead.get("band")
+    if not band:
+        band = []
+        if rating:
+            band.append([f"{rating:.1f} stars", f"{reviews} reviews on Google"])
+        if ht:
+            first = ht.split(", ")[0]
+            days, _, times = first.partition(" ")
+            band.append([days, times.replace("–", " to ")])
+        else:
+            band.append([lead["city"], "Local and owner run"])
+        band.append(["Free quotes", "Send a few photos, get a price"])
+
+    brand = lead.get("brand") or lead["name"]
+    subject = f"Website for {brand}"
+    body = f"Hi Ed, I saw the website you made for {brand}. "
+    og = f"https://shmanov.com/demo/{slug}/og.png" if os.path.exists(os.path.join(ROOT, "demo", slug, "og.png")) else None
+
+    ctx = dict(
+        lead,
+        brand=brand,
+        tagline=lead.get("tagline", "Lawn Care"),
+        kicker=lead.get("kicker", f"Lawn care in {lead['city']}"),
+        pal=pal,
+        south=south,
+        roof="#A46E52" if south else "#6F6B66",
+        seed=h % 100000,
+        monogram=monogram(brand),
+        tel="+" + digits,
+        phone=phone,
+        rating=rating,
+        rating_text=f"{rating:.1f}" if rating else "",
+        reviews=reviews,
+        hours_text=ht,
+        band=band,
+        services=services,
+        offered_json=json.dumps([s["key"] for s in services]),
+        services_lede=lead.get("services_lede", f"One local crew for the whole yard, all around {lead['city']}."),
+        quotes=lead.get("quotes", []),
+        about_title=lead.get("about_title", f"Local to {lead['city']}"),
+        about=lead.get("about", []),
+        big_number=lead.get("big_number"),
+        big_number_label=lead.get("big_number_label", ""),
+        area=lead.get("area", lead["city"]),
+        address=lead.get("address"),
+        notes_placeholder=lead.get("notes_placeholder", "Front yard is overgrown and the hedges need a cut. About 1/4 acre."),
+        reply_who=lead.get("owner") or brand,
+        meta_desc=lead.get("meta_desc", f"{brand}: {lead.get('tagline', 'lawn care').lower()} in {lead['city']}, {lead['state']}. Free quotes. Call {phone}."),
+        price_setup=lead.get("price_setup", PRICE_SETUP),
+        price_month=lead.get("price_month", PRICE_MONTH),
+        ed_email=ED_EMAIL,
+        mail_subject=quote(subject),
+        mail_body=quote(body),
+        og_image=og,
+        fonts=open(os.path.join(HERE, "assets", "fonts.html")).read(),
+    )
+
+    env = Environment(loader=FileSystemLoader(os.path.join(HERE, "templates")), autoescape=select_autoescape(["html"]))
+    html = env.get_template(f"{lead.get('niche', 'lawn')}.html").render(**ctx)
+    out_dir = os.path.join(ROOT, "demo", slug)
+    os.makedirs(out_dir, exist_ok=True)
+    out = os.path.join(out_dir, "index.html")
+    open(out, "w").write(html)
+    return out, len(html)
+
+
+if __name__ == "__main__":
+    for p in sys.argv[1:]:
+        out, n = build(p)
+        print(f"{out}  {n//1024} KB")
