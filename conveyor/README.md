@@ -14,16 +14,17 @@ Report page (Claude artifact, database-backed): https://claude.ai/artifact/X6Ar4
 1. Pick 3–5 small towns (10k–60k people) in warm states where lawn care runs all year: FL first, then AZ, TX, GA, SC, LA, AL. Skip towns already in `runs`.
 2. In Claude in Chrome, open `https://www.google.com/maps/search/lawn+care+in+<Town>,+<ST>?hl=en` and run the script in `maps_list.js` (returns no-site and Facebook-only businesses). Return short text only: long output or URLs with query strings get cut.
 3. Keep a business only if all are true: lawn/landscape/sod/tree business (not a mower shop or a chain like TruGreen); rating 4.3+; 10+ reviews; a street address on Maps (a postcard needs it; service-area businesses with no address are skipped); a web search for the name + town finds no own website (directory pages and old business.google.com pages don't count).
-4. Get details with places_search (one query per business, max_results 1): full address with ZIP, hours, review texts, place_id. If it returns nothing, read the Maps place page text in Chrome.
-5. Write `conveyor/leads/<slug>.json` (copy the shape of `royal-sowings.json`). Copy, in plain American English:
+4. Find an email: search Facebook pages for the name (https://www.facebook.com/search/pages/?q=<name>), match the page by phone or town, then read `<page>/directory_contact_info` (for profile.php pages: `profile.php?id=<id>&sk=directory_contact_info`). Most small lawn businesses list a Gmail there. If you land on Ed's own profile, stop reading it and skip. With an email, the offer goes as a Gmail draft for Ed to send; without one, as a letter (`letters.py`).
+5. Get details with places_search (one query per business, max_results 1): full address with ZIP, hours, review texts, place_id. If it returns nothing, read the Maps place page text in Chrome.
+6. Write `conveyor/leads/<slug>.json` (copy the shape of `royal-sowings.json`). Copy, in plain American English:
    - headline and sub from what reviews actually say; owner first name only if reviews name them
    - services only those the reviews or Maps category support; each service `key` is one of mow, cleanup, sod, trim, trees, mulch, design, fert, irrigation, snow, pressure; a service with no own drawing sets `layer` to the closest key
    - quotes: verbatim excerpts from real reviews (use … for cuts), never edited or invented; no reviewer names
    - never invent years in business, licenses, prices, guarantees or awards
-6. `python3 conveyor/gen.py conveyor/leads/<slug>.json`, then `python3 conveyor/postcard.py conveyor/leads/<slug>.json`, then `gen.py` again (adds og:image). Check the QR decodes (cv2.QRCodeDetector on `conveyor/out/<slug>/front.png`).
-7. Commit and push `demo/<slug>/` and the lead file (git attribution lines as the session asks). Vercel deploys shmanov.com in about a minute.
-8. Report page: upload `t-<slug>.jpg` (240×320 crop of `demo/<slug>/card.png`) and `p-<slug>.jpg` (900×612 of `conveyor/out/<slug>/front.png`) as assets, then one ArtifactData batch: new `leads/<slug>` rows (status "ready", decision null, order after the last), a `runs/<date>` row, and `meta/status` with the new time.
-9. Mailing: only for rows with decision "send" and status "ready", and only when a Lob key is configured (see below). After mailing set status "mailed", `mailed` (date), `arrives` (Lob expected delivery date), `lobId`. Never mail anything Ed did not mark.
+7. `python3 conveyor/gen.py conveyor/leads/<slug>.json`, then `python3 conveyor/postcard.py conveyor/leads/<slug>.json`, then `gen.py` again (adds og:image). Check the QR decodes (cv2.QRCodeDetector on `conveyor/out/<slug>/front.png`).
+8. Commit and push `demo/<slug>/` and the lead file (git attribution lines as the session asks). Vercel deploys shmanov.com in about a minute.
+9. Report page: upload `t-<slug>.jpg` (240×320 crop of `demo/<slug>/card.png`) and `p-<slug>.jpg` (900×612 of `conveyor/out/<slug>/front.png`) as assets, then one ArtifactData batch: new `leads/<slug>` rows (status "ready", decision null, order after the last), a `runs/<date>` row, and `meta/status` with the new time.
+10. Mailing: only for rows with decision "send" and status "ready", and only when a Lob key is configured (see below). After mailing set status "mailed", `mailed` (date), `arrives` (Lob expected delivery date), `lobId`. Never mail anything Ed did not mark.
 
 ## Lead row fields
 name, fullName, city, state, niche, rating, reviews, phone, address, why ("Нет сайта · хозяин Woody" or "Только страница в Facebook"), fb, demo, thumb, card, status, decision, found, order; later mailed, arrives, lobId, visits, reply {text, ru, at}, answer.

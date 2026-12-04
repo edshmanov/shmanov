@@ -16,24 +16,68 @@
   "phone": "352-433-8214",
   "rating": 5.0,
   "reviews": 130,
-  "weekday_hours": ["Monday: 7:00 AM – 8:00 PM", "Tuesday: 7:00 AM – 8:00 PM", "Wednesday: 7:00 AM – 8:00 PM", "Thursday: 7:00 AM – 8:00 PM", "Friday: 7:00 AM – 8:00 PM", "Saturday: 7:00 AM – 8:00 PM", "Sunday: Closed"],
+  "weekday_hours": [
+    "Monday: 7:00 AM – 8:00 PM",
+    "Tuesday: 7:00 AM – 8:00 PM",
+    "Wednesday: 7:00 AM – 8:00 PM",
+    "Thursday: 7:00 AM – 8:00 PM",
+    "Friday: 7:00 AM – 8:00 PM",
+    "Saturday: 7:00 AM – 8:00 PM",
+    "Sunday: Closed"
+  ],
   "owner": "Woody",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "kicker": "Lawn care and landscaping in Ocala",
   "headline": "Overgrown yard? Woody's crew turns it around.",
   "sub": "Yard cleanups, fresh sod, hedge and palm trimming, and lawn care across Ocala. Free quotes, Monday to Saturday.",
   "services": [
-    {"key": "cleanup", "chip": "Yard cleanup", "title": "Yard cleanups", "text": "Overgrown corners, weeds and brush cleared out and hauled away, so the yard is neat again."},
-    {"key": "sod", "chip": "New sod", "title": "Sod installation", "text": "High quality sod laid right, for a full green lawn without waiting a season."},
-    {"key": "trim", "chip": "Hedge trimming", "title": "Hedge and bush trimming", "text": "Hollies and shrubs cut back and shaped, with advice on when to trim them next."},
-    {"key": "trees", "chip": "Palm trimming", "title": "Palm trimming", "text": "Old fronds and seed pods taken off, and every bit of it carried away."},
-    {"key": "design", "chip": "New beds", "title": "Landscape design", "text": "Help with a design plan, then the crew builds it, one section at a time if you like."},
-    {"key": "mow", "chip": "Mowing", "title": "Lawn maintenance", "text": "Regular mowing, edging and upkeep that keeps the property looking cared for."}
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Overgrown corners, weeds and brush cleared out and hauled away, so the yard is neat again."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod installation",
+      "text": "High quality sod laid right, for a full green lawn without waiting a season."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedge trimming",
+      "title": "Hedge and bush trimming",
+      "text": "Hollies and shrubs cut back and shaped, with advice on when to trim them next."
+    },
+    {
+      "key": "trees",
+      "chip": "Palm trimming",
+      "title": "Palm trimming",
+      "text": "Old fronds and seed pods taken off, and every bit of it carried away."
+    },
+    {
+      "key": "design",
+      "chip": "New beds",
+      "title": "Landscape design",
+      "text": "Help with a design plan, then the crew builds it, one section at a time if you like."
+    },
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing, edging and upkeep that keeps the property looking cared for."
+    }
   ],
   "quotes": [
-    {"text": "They were very responsive and reasonable. Great price and high quality sod too!! I couldn’t be happier!"},
-    {"text": "We loved working with Woody and his crew. … The yard looks great and we look forward to another section in the future."},
-    {"text": "He did exactly what he said he was going to do. I would recommend his services to anyone needing lawn maintenance."}
+    {
+      "text": "They were very responsive and reasonable. Great price and high quality sod too!! I couldn’t be happier!"
+    },
+    {
+      "text": "We loved working with Woody and his crew. … The yard looks great and we look forward to another section in the future."
+    },
+    {
+      "text": "He did exactly what he said he was going to do. I would recommend his services to anyone needing lawn maintenance."
+    }
   ],
   "about_title": "Woody and his crew",
   "about": [
@@ -41,5 +85,8 @@
     "Read the reviews and the same things come up: he answers fast, shows up on time, keeps you posted and leaves the yard clean."
   ],
   "big_number": "130",
-  "big_number_label": "Google reviews, 5.0 average"
+  "big_number_label": "Google reviews, 5.0 average",
+  "email": "royalsowingsinc@gmail.com",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-03"
 }
