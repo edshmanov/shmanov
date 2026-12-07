@@ -1,0 +1,301 @@
+<style>
+  /* Country groomer: a pasture scene with a freshly groomed silver dog; booking form is the main tool (they have no phone listed). */
+  :root{--bg:#F6F1EA;--surface:#FFFFFF;--ink:#2B2420;--muted:#6B6058;--line:#E3D9CC;--blue:#3E5C76;--blue-dark:#2F4A61;--caramel:#C9822B;--radius:14px;--gutter:16px;--display:"Zilla Slab",Georgia,serif;--text:"Figtree",system-ui,-apple-system,sans-serif}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 var(--gutter)}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;line-height:1.03;letter-spacing:-.01em;text-wrap:balance}
+  h2{font-size:clamp(32px,8vw,48px)}
+  h3{font-size:22px}
+  p{margin:0}
+  .lede{color:var(--muted);max-width:56ch}
+  section{padding:60px 0}
+  .head{display:grid;gap:10px;margin-bottom:26px}
+  .concept{background:#1E1A17;color:#B9AFA6;font-size:13px;text-align:center;padding:8px var(--gutter);line-height:1.35}
+  .concept strong{color:#fff;font-weight:600}
+  .concept a{color:#fff;font-weight:600;white-space:nowrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:13px 22px;border-radius:999px;border:0;font:700 17px/1 var(--text);text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-main{background:var(--blue);color:#fff}
+  .btn-main:hover{background:var(--blue-dark)}
+  .btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .btn-sm{min-height:42px;padding:10px 18px;font-size:15px}
+  header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,234,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .mono{width:40px;height:40px;border-radius:50%;background:var(--blue);display:grid;place-items:center;flex:none}
+  .mono svg{width:26px;height:26px}
+  .brand-text{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+  .brand-text b{font-family:var(--display);font-size:22px}
+  .brand-text span{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero .wrap{display:grid;gap:26px;padding-top:28px;padding-bottom:50px}
+  .kicker{font-size:15px;font-weight:600;color:var(--muted)}
+  .hero h1{font-size:clamp(42px,11.5vw,72px);margin-top:10px}
+  .hero .sub{margin-top:16px;font-size:18px;color:#4A403A;max-width:44ch}
+  .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .stars{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:15px;font-weight:600;color:var(--muted)}
+  .stars b{color:#B8862A;letter-spacing:1px}
+  .scene{border-radius:22px;overflow:hidden;background:#DCE7EE;aspect-ratio:4/3;box-shadow:0 18px 40px rgba(43,36,32,.12)}
+  .scene svg{display:block;width:100%;height:100%}
+  .band{background:var(--ink);color:#EDE6DD;padding:22px 0}
+  .band ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .band li{display:flex;align-items:baseline;gap:12px}
+  .band b{font-family:var(--display);font-size:24px;color:#fff;white-space:nowrap}
+  .band span{color:#B9AFA6;font-size:15px}
+  .svc{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .svc li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:8px;align-content:start}
+  .svc .ic{width:46px;height:46px;border-radius:14px;background:#E8EEF3;display:grid;place-items:center;margin-bottom:4px}
+  .svc .ic svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc p{color:var(--muted);font-size:15px}
+  .book{background:var(--blue);color:#fff}
+  .book .lede{color:#D3DDE6}
+  .book .wrap{display:grid;gap:28px}
+  form.q{display:grid;gap:14px;background:var(--blue-dark);border-radius:18px;padding:20px}
+  form.q label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#C9D5E0}
+  form.q input,form.q select,form.q textarea{font:500 17px var(--text);color:#1b1f19;background:#fff;border:2px solid transparent;border-radius:10px;padding:11px 12px;min-height:50px;width:100%}
+  form.q textarea{min-height:84px;resize:vertical}
+  form.q input[aria-invalid="true"]{border-color:#F0907A}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{font-size:14px;font-weight:600;color:#C9D5E0;margin-bottom:8px;padding:0}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips input{position:absolute;opacity:0;width:1px!important;height:1px;min-height:0!important}
+  .chips label{display:inline-flex!important;align-items:center;min-height:42px;padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff!important;font-size:15px!important;cursor:pointer}
+  .chips input:checked+label{background:#fff;color:#1b1f19!important}
+  .chips input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .err{color:#FFC2B3;font-size:14px;font-weight:600}
+  .done{background:#fff;color:#1b1f19;border-radius:10px;padding:16px}
+  .done b{display:block}
+  .done small{color:#5d6459;font-size:14px}
+  .reviews{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .quotes{display:grid;gap:22px}
+  .quotes figure{margin:0;border-left:3px solid var(--caramel);padding:4px 0 4px 18px}
+  .quotes blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(20px,5vw,25px);line-height:1.24}
+  .quotes figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+  .visit .wrap{display:grid;gap:20px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:10px}
+  .card .big{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.15}
+  footer{background:#1E1A17;color:#A89E95;padding:30px 0;font-size:15px}
+  footer .wrap{display:grid;gap:6px}
+  footer b{font-family:var(--display);font-size:24px;color:#fff}
+  .offer{background:#1E1A17;padding:4px 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{background:#FBF8F3;color:#1b1f19;border-radius:18px;padding:22px;display:grid;gap:12px;border:2px dashed #CDBFAE}
+  .offer .eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8A6D1F}
+  .offer h2{font-size:clamp(28px,7vw,40px)}
+  .offer ul{margin:0;padding:0 0 0 20px;display:grid;gap:6px;color:#3d433a}
+  .offer .fine{font-size:14px;color:#5d6459}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+  .bar .btn{width:100%}
+  @media (min-width:640px){.band ul{grid-template-columns:repeat(3,1fr)}.svc{grid-template-columns:repeat(2,1fr)}.quotes{grid-template-columns:repeat(3,1fr);gap:28px}.visit .wrap{grid-template-columns:1fr 1fr}}
+  @media (min-width:900px){
+    .bar{display:none}.offer{padding-bottom:48px}
+    section{padding:84px 0}
+    .hero .wrap{grid-template-columns:1fr 1.05fr;align-items:center;gap:52px;padding-top:56px;padding-bottom:80px}
+    .svc{grid-template-columns:repeat(4,1fr)}
+    .book .wrap{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    form.q{grid-template-columns:1fr 1fr;padding:28px}
+    form.q .full{grid-column:1/-1}
+  }
+</style>
+
+<div class="concept"><strong>Website concept</strong> made for Silverbears by Ed Shmanov. <a href="#offer">How to make it yours</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Silverbears home">
+      <span class="mono" aria-hidden="true"><svg viewBox="0 0 26 26"><circle cx="13" cy="15" r="7" fill="#fff"/><circle cx="7.5" cy="8.5" r="3.2" fill="#fff"/><circle cx="18.5" cy="8.5" r="3.2" fill="#fff"/><circle cx="10.6" cy="14" r="1" fill="#3E5C76"/><circle cx="15.4" cy="14" r="1" fill="#3E5C76"/><ellipse cx="13" cy="17.4" rx="1.6" ry="1.1" fill="#3E5C76"/></svg></span>
+      <span class="brand-text"><b>Silverbears</b><span>Grooming &amp; Boarding · Craigville, IN</span></span>
+    </a>
+    <a class="btn btn-main btn-sm" href="#book">Book a visit</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Dog grooming and boarding near Craigville</p>
+        <h1>Groomed with care, out in the country.</h1>
+        <p class="sub">Baths, haircuts and nail trims for little dogs and big ones. Going away? Your dog stays here, gets walked, and comes home happy.</p>
+        <div class="ctas">
+          <a class="btn btn-main" href="#book">Request an appointment</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/place/?q=place_id:ChIJI6ZX_AqOFYgRTMRFQRKfYpc">Directions</a>
+        </div>
+        <div class="stars"><b aria-hidden="true">★★★★☆</b><span>4.4 on Google · 14 reviews</span></div>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 400 300" role="img" aria-label="A freshly groomed silver dog with a bow, in a pasture with a red barn">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE0EA"/><stop offset="1" stop-color="#EEF2EC"/></linearGradient>
+          </defs>
+          <rect width="400" height="300" fill="url(#sky)"/>
+          <circle cx="330" cy="62" r="26" fill="#F7E3B5"/>
+          <path d="M0 170 Q90 128 190 158 T400 140 V300 H0z" fill="#A9C38A"/>
+          <g transform="translate(268 112)">
+            <rect x="0" y="22" width="78" height="52" fill="#A8473A"/>
+            <path d="M-6 24 L39 -6 L84 24z" fill="#7E3329"/>
+            <rect x="28" y="40" width="22" height="34" fill="#F3EDE4"/>
+            <path d="M28 40 L50 74 M50 40 L28 74" stroke="#A8473A" stroke-width="3"/>
+            <rect x="10" y="32" width="12" height="10" fill="#F3EDE4"/><rect x="56" y="32" width="12" height="10" fill="#F3EDE4"/>
+          </g>
+          <circle cx="58" cy="140" r="22" fill="#6F9256"/><circle cx="80" cy="132" r="18" fill="#7DA062"/><rect x="66" y="150" width="6" height="22" fill="#6B5236"/>
+          <path d="M0 196 Q120 170 230 192 T400 186 V300 H0z" fill="#8DB26E"/>
+          <g stroke="#E9DFCF" stroke-width="3">
+            <path d="M0 205 L400 196" /><path d="M0 222 L400 214"/>
+            <path d="M20 196 V232 M80 195 V230 M140 194 V229 M200 193 V228 M260 192 V227 M320 191 V226 M380 190 V225"/>
+          </g>
+          <path d="M0 236 Q200 220 400 236 V300 H0z" fill="#79A05C"/>
+          <ellipse cx="190" cy="284" rx="92" ry="10" fill="rgba(0,0,0,.12)"/>
+          <g id="dog">
+            <path d="M262 206 C290 186 300 168 292 156" stroke="#9AA3AC" stroke-width="14" stroke-linecap="round" fill="none"/>
+            <rect x="128" y="236" width="18" height="44" rx="8" fill="#9AA3AC"/>
+            <rect x="232" y="236" width="18" height="44" rx="8" fill="#9AA3AC"/>
+            <g fill="#C3CAD1">
+              <circle cx="150" cy="222" r="30"/><circle cx="185" cy="214" r="32"/><circle cx="222" cy="218" r="31"/><circle cx="250" cy="226" r="26"/>
+              <circle cx="168" cy="244" r="24"/><circle cx="210" cy="244" r="25"/>
+            </g>
+            <rect x="152" y="238" width="18" height="44" rx="8" fill="#B3BAC2"/>
+            <rect x="214" y="238" width="18" height="44" rx="8" fill="#B3BAC2"/>
+            <ellipse cx="161" cy="282" rx="12" ry="5" fill="#AEB6BE"/><ellipse cx="223" cy="282" rx="12" ry="5" fill="#AEB6BE"/>
+            <g fill="#D3D9DE">
+              <circle cx="128" cy="170" r="32"/><circle cx="108" cy="186" r="22"/><circle cx="146" cy="190" r="22"/>
+            </g>
+            <ellipse cx="96" cy="190" rx="20" ry="15" fill="#E2E6EA"/>
+            <ellipse cx="78" cy="186" rx="8" ry="6.5" fill="#2B2420"/>
+            <circle cx="114" cy="166" r="4.4" fill="#2B2420"/><circle cx="115.4" cy="164.6" r="1.4" fill="#fff"/>
+            <path d="M88 198 Q96 206 106 199" stroke="#2B2420" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <path d="M97 202 Q99 214 105 212 Q108 206 104 201z" fill="#E88C8C"/>
+            <path d="M140 150 C160 140 168 168 160 196 C150 212 136 200 138 180z" fill="#9AA3AC"/>
+            <g transform="translate(142 144) rotate(-14)">
+              <path d="M0 0 L-14 -9 L-14 9z M0 0 L14 -9 L14 9z" fill="#C9822B"/><circle r="4" fill="#A86A1F"/>
+            </g>
+            <path d="M120 206 Q150 214 172 204" stroke="#3E5C76" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <circle cx="148" cy="214" r="5" fill="#E0B54A"/>
+          </g>
+          <g fill="#fff" opacity=".9"><path d="M226 148 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path d="M262 172 l2 4 4 2 -4 2 -2 4 -2 -4 -4 -2 4 -2z"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <ul>
+        <li><b>4.4 stars</b><span>14 reviews on Google</span></li>
+        <li><b>Walks</b><span>for dogs who stay with us</span></li>
+        <li><b>In the country</b><span>7118 E 200 N, Craigville</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><h2>Grooming and boarding</h2><p class="lede">Toy Poodles, Yorkies and everyone bigger. Tell us about your dog and we'll find a time.</p></div>
+      <ul class="svc">
+        <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M7.5 16 16 4M16.5 16 8 4"/></svg></span><h3>Full groom</h3><p>Bath, haircut and a neat finish, styled the way you like it.</p></li>
+        <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M6 12V6a2 2 0 0 1 4 0M9 3.5c0-1 1.5-1 1.5 0"/></svg></span><h3>Bath and brush</h3><p>A good wash, dry and brush-out between haircuts.</p></li>
+        <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="4.5" ry="4"/><circle cx="6" cy="9" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="9" r="2"/></svg></span><h3>Nail trim</h3><p>Quick and gentle, with or without a groom.</p></li>
+        <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><h3>Boarding</h3><p>Your dog stays with us while you travel, with walks out in the country.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <div class="head">
+        <h2>Request an appointment</h2>
+        <p class="lede">Send the details and we'll get back to you to confirm a day and time.</p>
+      </div>
+      <form class="q" id="qForm" novalidate>
+        <fieldset class="full">
+          <legend>What does your dog need?</legend>
+          <div class="chips">
+            <input type="checkbox" id="s1" checked><label for="s1">Full groom</label>
+            <input type="checkbox" id="s2"><label for="s2">Bath and brush</label>
+            <input type="checkbox" id="s3"><label for="s3">Nail trim</label>
+            <input type="checkbox" id="s4"><label for="s4">Boarding</label>
+          </div>
+        </fieldset>
+        <div class="two full">
+          <label>Dog's name<input id="qDog" autocomplete="off"></label>
+          <label>Breed<input id="qBreed" autocomplete="off" placeholder="Yorkie, Poodle mix…"></label>
+        </div>
+        <label>Size<select id="qSize"><option>Small (under 20 lb)</option><option>Medium (20–50 lb)</option><option>Large (over 50 lb)</option></select></label>
+        <label>Best day for you<input id="qDay" type="date"></label>
+        <label>Your name<input id="qName" autocomplete="name"></label>
+        <label>Your phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label class="full">Anything we should know?<textarea id="qNotes" placeholder="First groom, a little nervous. Short summer cut, please."></textarea></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can confirm your appointment.</p>
+        <button class="btn btn-main full" type="submit" style="background:#fff;color:var(--blue)">Send request</button>
+        <div class="done full" id="qDone" role="status" hidden><b>Sent. We'll call or text you to confirm.</b><small>Concept preview: this form isn't connected yet. On the live site, requests go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="head"><h2>What owners say</h2><p class="lede">From reviews on Google.</p></div>
+      <div class="quotes">
+        <figure><blockquote>My dog came back home very happy they were very pleasant and took very Good care of our dog while we were gone for a week.</blockquote><figcaption>Google review</figcaption></figure>
+        <figure><blockquote>They are very affordable very kind to animals they love what they do and they will keep your pet if you go on vacation</blockquote><figcaption>Google review</figcaption></figure>
+        <figure><blockquote>She is wonderful with my little Yorkie. Great grooming for her</blockquote><figcaption>Google review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="head"><h2>Come see us</h2><p class="lede">A quiet place in the country, a short drive from Craigville, Bluffton and Decatur.</p></div>
+      <div class="card">
+        <div class="big">7118 E 200 N<br>Craigville, IN 46731</div>
+        <p class="lede">By appointment. Send a request and we'll confirm the time.</p>
+        <div class="ctas" style="margin-top:6px"><a class="btn btn-main btn-sm" href="https://www.google.com/maps/place/?q=place_id:ChIJI6ZX_AqOFYgRTMRFQRKfYpc">Get directions</a><a class="btn btn-line btn-sm" href="#book">Book a visit</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Silverbears</b>
+    <span>Dog grooming and boarding · 7118 E 200 N, Craigville, IN 46731</span>
+  </div>
+</footer>
+
+<div class="offer" id="offer">
+  <div class="wrap">
+    <div class="box">
+      <span class="eyebrow">For Silverbears</span>
+      <h2>This site is ready for you.</h2>
+      <ul>
+        <li>Your own .com, with your phone number and hours on it</li>
+        <li>Booking requests land in your phone and email</li>
+        <li>Your Google listing fixed too: phone, hours and photos, so people stop calling the wrong groomer</li>
+      </ul>
+      <p class="fine">Ed Shmanov · edshmanov@gmail.com</p>
+    </div>
+  </div>
+</div>
+
+<div class="bar">
+  <a class="btn btn-line" href="https://www.google.com/maps/place/?q=place_id:ChIJI6ZX_AqOFYgRTMRFQRKfYpc">Directions</a>
+  <a class="btn btn-main" href="#book">Book</a>
+</div>
+
+<script>
+(function(){
+  var f=document.getElementById('qForm'),err=document.getElementById('qErr'),done=document.getElementById('qDone');
+  var d=document.getElementById('qDay');try{var t=new Date();t.setDate(t.getDate()+2);d.value=t.toISOString().slice(0,10);}catch(e){}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var req=[document.getElementById('qName'),document.getElementById('qPhone')];
+    var missing=req.filter(function(i){return !i.value.trim()});
+    req.forEach(function(i){i.setAttribute('aria-invalid',missing.indexOf(i)>-1?'true':'false')});
+    if(missing.length){err.hidden=false;missing[0].focus();return;}
+    err.hidden=true;done.hidden=false;
+  });
+})();
+</script>
