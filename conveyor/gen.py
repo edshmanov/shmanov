@@ -152,8 +152,12 @@ def build(lead_path):
             photo_id=s.get("photo") or PH.get(lay) or PH["leaf"],
         ))
     tpl = lead.get("template") or "abc"[h % 3]
-    used = {x["photo_id"] for x in services}
+    pool = ["1642541744624-7a2a89545a32", "1458245201577-fc8a130b8829", "1764969370921-7c8df49171cd", "1689728318937-17d24bc0a65c"]
+    used = set()
     for x in services:
+        if x["photo_id"] in used:
+            x["photo_id"] = next((c for c in pool if c not in used), x["photo_id"])
+        used.add(x["photo_id"])
         x["photo"] = uimg(x["photo_id"], 800)
     hero_id = next((c for c in HERO.get(tpl, HERO["b"])[h % 3:] + HERO.get(tpl, HERO["b"]) if c not in used), HERO["b"][0])
     used.add(hero_id)
