@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ brand }} | {{ tagline }} in {{ city }}, {{ state }}</title>
+<meta name="description" content="{{ meta_desc }}">
+<meta name="theme-color" content="{{ pc.ink }}">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="{{ brand }}: website concept">
+<meta property="og:description" content="A website made for {{ brand }} in {{ city }}, {{ state }}.">
+{% if og_image %}<meta property="og:image" content="{{ og_image }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* "Yard sign": the hero is a front lawn with the company's own yard sign planted in it, the way lawn crews actually advertise.
+     Barlow (highway-sign grotesque) for everything; the condensed cut is the sign lettering. Ink + one sign color. */
+  :root{--ink:{{ pc.ink }};--sign:{{ pc.sign }};--sky:{{ pc.sky }};--paper:#FFFFFF;--muted:#5A6470;--line:#DFE4EA;--g:16px}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Barlow",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 var(--g)}
+  h1,h2,h3{margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:.95;text-wrap:balance}
+  h2{font-size:clamp(40px,9vw,64px)}
+  h3{font-size:26px;font-weight:700}
+  p{margin:0}
+  .concept{background:var(--ink);color:#C4CCD6;font-size:13px;text-align:center;padding:8px var(--g);line-height:1.35}
+  .concept b{color:#fff}.concept a{color:#fff;font-weight:700}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 24px;border:0;border-radius:999px;font:700 18px/1 "Barlow",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-sign{background:var(--sign);color:#fff}
+  .btn-sign:hover{filter:brightness(.94)}
+  .btn-line{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink);background:#fff}
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;height:60px}
+  .mark{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .navcall{font-weight:700;text-decoration:none;white-space:nowrap}
+
+  /* hero: lawn photo with the planted sign */
+  .lawn{position:relative;height:clamp(360px,72vw,640px);background:var(--sky) center 60%/cover no-repeat}
+  .sign{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%) rotate(-1.5deg);width:min(330px,82vw);z-index:2}
+  .board{background:#fff;border:7px solid var(--sign);border-radius:6px;padding:14px 16px 16px;text-align:center;box-shadow:0 14px 28px rgba(0,0,0,.28)}
+  .board .by{font-size:14px;font-weight:600;color:var(--muted)}
+  .board .bn{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(34px,10vw,46px);line-height:.92;margin-top:2px;color:var(--ink)}
+  .board .rule{height:4px;background:var(--sign);margin:10px auto;width:64%}
+  .board .fq{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:22px;color:var(--sign)}
+  .board .ph{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(30px,9vw,40px);line-height:1;text-decoration:none;display:block;margin-top:2px}
+  .stakes{display:flex;justify-content:space-between;width:58%;margin:0 auto;height:44px}
+  .stakes i{display:block;width:6px;height:100%;background:linear-gradient(90deg,#8C949C,#5E666E)}
+  .intro{padding:84px 0 52px}
+  .intro h1{font-size:clamp(42px,10.5vw,78px);max-width:16ch}
+  .intro p{font-size:19px;color:#3E4855;max-width:46ch;margin-top:16px}
+  .intro .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .stars{margin-top:16px;font-weight:600;color:var(--muted);font-size:15px}
+  .stars b{color:#C99A1E;letter-spacing:1px}
+
+  /* how often: the memorable tool */
+  .often{background:var(--sky);padding:56px 0}
+  .often h2{max-width:14ch}
+  .opts{display:grid;gap:10px;margin-top:22px}
+  .opt{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid transparent;border-radius:14px;padding:16px 18px;cursor:pointer;font:inherit;color:inherit}
+  .opt b{font-family:"Barlow Condensed",sans-serif;font-size:28px;line-height:1;display:block}
+  .opt span{color:var(--muted);font-size:15px}
+  .opt[aria-pressed="true"]{border-color:var(--sign)}
+  .cal{display:grid;grid-template-columns:repeat(4,12px);gap:4px}
+  .cal i{width:12px;height:12px;border-radius:3px;background:#E1E6EC}
+  .cal i.on{background:var(--sign)}
+  .often .note{margin-top:14px;font-weight:600}
+
+  /* services */
+  .svc{padding:60px 0}
+  .rows{display:grid;gap:4px;margin-top:24px}
+  .row{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+  .row img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+  .row p{color:var(--muted);font-size:15px;margin-top:4px}
+
+  /* reviews */
+  .rev{padding:12px 0 60px}
+  .qs{display:grid;gap:14px;margin-top:22px}
+  .q{background:var(--sky);border-radius:14px;padding:20px}
+  .q blockquote{margin:0;font-size:19px;line-height:1.4;font-weight:500}
+  .q figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+  .q .st{color:#C99A1E;letter-spacing:1px}
+
+  .about{background:var(--ink);color:#E7ECF1;padding:60px 0}
+  .about .wrap{display:grid;gap:24px}
+  .about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+  .about p{color:#C4CCD6;max-width:58ch}
+  .about p+p{margin-top:12px}
+  .about h2{margin-bottom:14px}
+
+  .quote{padding:60px 0}
+  .quote .wrap{display:grid;gap:26px}
+  .quote .lead p{color:var(--muted);margin-top:12px}
+  .quote .big{display:block;margin-top:18px;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(44px,12vw,68px);line-height:.95;text-decoration:none}
+  .quote small{display:block;color:var(--muted);margin-top:6px;font-size:15px}
+  form{display:grid;gap:14px;background:var(--sky);border-radius:16px;padding:20px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend,label{font-size:14px;font-weight:700}
+  legend{margin-bottom:8px;padding:0}
+  label{display:grid;gap:6px}
+  input,select,textarea{font:500 17px "Barlow",sans-serif;color:var(--ink);background:#fff;border:2px solid transparent;border-radius:10px;padding:11px 12px;min-height:50px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sign)}
+  input[aria-invalid="true"]{border-color:#C43A2A}
+  textarea{min-height:90px;resize:vertical}
+  .picks{display:flex;flex-wrap:wrap;gap:6px}
+  .picks input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:999px;background:#fff;font-size:15px;cursor:pointer}
+  .picks input:checked+label{background:var(--ink);color:#fff}
+  .picks input:focus-visible+label{outline:3px solid var(--sign);outline-offset:2px}
+  .err{color:#B03424;font-size:14px;font-weight:700}
+  .ok{background:#fff;border-radius:10px;padding:14px 16px}
+  .ok b{display:block}.ok small{color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;font-size:15px;color:var(--muted)}
+  footer .wrap{display:grid;gap:4px}
+  footer b{font-family:"Barlow Condensed",sans-serif;font-size:28px;color:var(--ink)}
+  .offer{padding:0 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{border:3px dashed var(--sign);border-radius:16px;padding:22px;display:grid;gap:12px}
+  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px;color:#3E4855}
+  .offer .price{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:42px;line-height:1}
+  .offer .price small{font-family:"Barlow",sans-serif;font-size:16px;font-weight:600;color:var(--muted)}
+  .offer .fine{font-size:14px;color:var(--muted)}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+  .bar .btn{width:100%;min-height:48px}
+  @media (min-width:720px){
+    .opts{grid-template-columns:repeat(3,1fr)}
+    .opt{grid-template-columns:1fr;align-content:start}
+    .rows{grid-template-columns:1fr 1fr;column-gap:40px}
+    .qs{grid-template-columns:repeat(3,1fr)}
+    .sign{left:auto;right:8%;transform:rotate(-1.5deg);bottom:-40px}
+  }
+  @media (min-width:960px){
+    .bar{display:none}.offer{padding-bottom:48px}
+    .about .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:56px}
+    .quote .wrap{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+    form{grid-template-columns:1fr 1fr;padding:28px}
+    form .full{grid-column:1/-1}
+    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:30px 36px}
+    .intro{padding-top:64px}
+  }
+</style>
+</head>
+<body>
+<div class="concept"><b>Website concept</b> made for {{ brand }} by Ed Shmanov. Sample photos, yours go here. <a href="#offer">How to make it yours</a></div>
+
+<header class="nav"><div class="wrap"><a class="mark" href="#top">{{ brand }}</a><a class="navcall" href="tel:{{ tel }}">{{ phone }}</a></div></header>
+
+<main id="top">
+  <div class="lawn" style="background-image:url('{{ hero_photo }}')" role="img" aria-label="A neat front lawn">
+    <div class="sign" aria-label="Yard sign">
+      <div class="board"><div class="by">{{ tagline }} by</div><div class="bn">{{ brand }}</div><div class="rule"></div><div class="fq">Free quotes</div><a class="ph" href="tel:{{ tel }}">{{ phone }}</a></div>
+      <div class="stakes" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+
+  <section class="intro">
+    <div class="wrap">
+      <h1>{{ headline }}</h1>
+      <p>{{ sub }}</p>
+      <div class="ctas"><a class="btn btn-sign" href="#quote">Get a free quote</a><a class="btn btn-line" href="tel:{{ tel }}">Call {{ phone }}</a></div>
+      {% if rating %}<div class="stars"><b aria-hidden="true">★★★★★</b> {{ rating_text }} on Google · {{ reviews }} reviews</div>{% endif %}
+    </div>
+  </section>
+
+  <section class="often">
+    <div class="wrap">
+      <h2>How often should we come by?</h2>
+      <div class="opts" role="group" aria-label="Visit frequency">
+        <button type="button" class="opt" data-v="Every week" data-n="4" aria-pressed="false"><div><b>Every week</b><span>Always looks freshly cut</span></div><div class="cal" aria-hidden="true"><i></i><i></i><i></i><i></i></div></button>
+        <button type="button" class="opt" data-v="Every 2 weeks" data-n="2" aria-pressed="true"><div><b>Every 2 weeks</b><span>Stays neat between visits</span></div><div class="cal" aria-hidden="true"><i></i><i></i><i></i><i></i></div></button>
+        <button type="button" class="opt" data-v="Just once" data-n="1" aria-pressed="false"><div><b>Just once</b><span>A cleanup or a one-time job</span></div><div class="cal" aria-hidden="true"><i></i><i></i><i></i><i></i></div></button>
+      </div>
+      <p class="note" id="oftenNote"></p>
+    </div>
+  </section>
+
+  <section class="svc" id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="rows">{% for s in services %}<div class="row"><img src="{{ s.photo }}" alt="" loading="lazy"><div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div></div>{% endfor %}</div>
+    </div>
+  </section>
+
+  {% if quotes %}
+  <section class="rev" id="reviews">
+    <div class="wrap">
+      <h2>What neighbors say</h2>
+      <div class="qs">{% for q in quotes %}<figure class="q"><div class="st" aria-hidden="true">★★★★★</div><blockquote>{{ q.text }}</blockquote><figcaption>Google review</figcaption></figure>{% endfor %}</div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="about">
+    <div class="wrap">
+      <img src="{{ about_photo }}" alt="" loading="lazy">
+      <div><h2>{{ about_title }}</h2>{% for p in about %}<p>{{ p }}</p>{% endfor %}</div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div class="lead"><h2>Get a free quote</h2><p>Tell us what the yard needs. Photos help us give you a better price.</p><a class="big" href="tel:{{ tel }}">{{ phone }}</a><small>{% if hours_text %}{{ hours_text }} · {% endif %}Serving {{ area }}</small></div>
+      <form id="qForm" novalidate>
+        <fieldset class="full"><legend>What do you need?</legend>
+          <div class="picks">{% for s in services %}<input type="checkbox" id="q-{{ s.key }}"><label for="q-{{ s.key }}">{{ s.chip }}</label>{% endfor %}</div>
+        </fieldset>
+        <label>Your name<input id="qName" autocomplete="name"></label>
+        <label>Phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label>Address<input id="qAddr" autocomplete="street-address"></label>
+        <label>How often?<select id="qFreq"><option>Every week</option><option selected>Every 2 weeks</option><option>Just once</option></select></label>
+        <label class="full">Anything else?<textarea id="qNotes" placeholder="{{ notes_placeholder }}"></textarea></label>
+        <label class="full">Photos of the yard (optional)<input type="file" accept="image/*" multiple></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can call you back.</p>
+        <button class="btn btn-sign full" type="submit">Send for a free quote</button>
+        <div class="ok full" id="qDone" role="status" hidden><b>Sent. {{ reply_who }} will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>{{ brand }}</b><span>{{ tagline }} in {{ area }}</span>{% if address %}<span>{{ address }}</span>{% endif %}<span><a href="tel:{{ tel }}">{{ phone }}</a></span></div></footer>
+
+<div class="offer" id="offer"><div class="wrap"><div class="box">
+  <div><h2>This site is ready for you.</h2><ul style="margin-top:12px"><li>On your own .com, with your name on it</li><li>Quote requests land in your email, with the photos</li><li>I host it, keep it running and make changes when you ask</li></ul></div>
+  <div style="display:grid;gap:10px"><div class="price">{{ price_setup }} <small>once, then {{ price_month }}/month</small></div><a class="btn btn-sign" href="mailto:{{ ed_email }}?subject={{ mail_subject }}&body={{ mail_body }}">Email Ed</a><p class="fine">Ed Shmanov · {{ ed_email }}</p></div>
+</div></div></div>
+
+<div class="bar"><a class="btn btn-line" href="tel:{{ tel }}">Call</a><a class="btn btn-sign" href="#quote">Free quote</a></div>
+
+<script>
+(function(){
+  var opts=[].slice.call(document.querySelectorAll('.opt')),note=document.getElementById('oftenNote'),sel=document.getElementById('qFreq');
+  function pick(o){opts.forEach(function(x){x.setAttribute('aria-pressed',x===o?'true':'false');var n=+x.dataset.n;[].slice.call(x.querySelectorAll('.cal i')).forEach(function(c,i){c.className=(x===o&&(n===4||(n===2&&i%2===0)||(n===1&&i===0)))?'on':'';});});var n=+o.dataset.n;note.textContent=n===1?'One visit. We quote it before we start.':'About '+n+' visits a month. We quote it before we start.';sel.value=o.dataset.v;}
+  opts.forEach(function(o){o.addEventListener('click',function(){pick(o)})});
+  pick(opts[1]);
+  var f=document.getElementById('qForm'),err=document.getElementById('qErr'),done=document.getElementById('qDone');
+  f.addEventListener('submit',function(e){e.preventDefault();var req=[document.getElementById('qName'),document.getElementById('qPhone')];var miss=req.filter(function(i){return !i.value.trim()});req.forEach(function(i){i.setAttribute('aria-invalid',miss.indexOf(i)>-1?'true':'false')});if(miss.length){err.hidden=false;miss[0].focus();return;}err.hidden=true;done.hidden=false;});
+})();
+</script>
+</body>
+</html>

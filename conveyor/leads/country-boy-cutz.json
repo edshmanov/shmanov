@@ -36,7 +36,8 @@
       "key": "trim",
       "chip": "Edging and trim",
       "title": "Edging and trimming",
-      "text": "Edges and trim work that make the yard look finished."
+      "text": "Edges and trim work that make the yard look finished.",
+      "photo": "1689728318937-17d24bc0a65c"
     }
   ],
   "quotes": [
@@ -58,5 +59,6 @@
   "niche": "lawn",
   "status": "draft",
   "found": "2026-12-02",
-  "channel": "letter (no email found on Facebook)"
+  "channel": "letter (no email found on Facebook)",
+  "template": "a"
 }

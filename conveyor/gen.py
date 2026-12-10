@@ -58,6 +58,28 @@ DEFAULT_SERVICES = {
     "pressure": ("Pressure washing", "Pressure washing", "Driveways, walks and patios washed clean."),
 }
 
+# Free-license Unsplash photos (unsplash.com/license), hotlinked. Concepts say "sample photos".
+PH = {
+    "mow": "1780419748459-075ce111534a", "cleanup": "1760954100850-63e8a6d72453", "sod": "1734079692079-aae7e24a7035",
+    "trim": "1784641337536-329644723325", "trees": "1764421175587-f1fe472c411d", "mulch": "1740822399239-6f0eb5cabc76",
+    "design": "1740823434562-e81d21a4f5c2", "fert": "1642541744624-7a2a89545a32", "irrigation": "1770664945615-52203ab54c88",
+    "pressure": "1581883579507-019c44b711cb", "edge": "1689728318937-17d24bc0a65c", "leaf": "1764969370921-7c8df49171cd",
+}
+HERO = {"b": ["1764969370921-7c8df49171cd", "1734303023491-db8037a21f09", "1642541744624-7a2a89545a32"],
+        "c": ["1773427663260-8418a314f0ee", "1773427617774-d9ce7493b3d8", "1792716543476-0758eee6f6b8"]}
+CREW = ["1779636489740-6077a4198be6", "1734303023491-db8037a21f09", "1780419748459-075ce111534a"]
+PAL_B = [dict(deep="#1D4D2B", turf="#2F7A3D", sun="#F4C430", mist="#EEF4EA"),
+         dict(deep="#1B3B4F", turf="#2C6A86", sun="#F59E2A", mist="#EAF2F6"),
+         dict(deep="#33291C", turf="#5E7A2E", sun="#E9C46A", mist="#F3F1EA")]
+PAL_C = [dict(ink="#13294B", sign="#C8362E", sky="#E6EFF6"),
+         dict(ink="#1F3A24", sign="#2E7D32", sky="#EAF3E6"),
+         dict(ink="#2B2B30", sign="#D9692A", sky="#F2EEE8")]
+
+
+def uimg(pid, w=900):
+    return f"https://images.unsplash.com/photo-{pid}?w={w}&q=75&auto=format&fit=crop"
+
+
 DAY_SHORT = {"Monday": "Mon", "Tuesday": "Tue", "Wednesday": "Wed", "Thursday": "Thu", "Friday": "Fri", "Saturday": "Sat", "Sunday": "Sun"}
 
 
@@ -127,7 +149,15 @@ def build(lead_path):
             title=s.get("title", title),
             text=s.get("text", text),
             icon=ICONS.get(icon_key, ICONS["leaf"]),
+            photo_id=s.get("photo") or PH.get(lay) or PH["leaf"],
         ))
+    tpl = lead.get("template") or "abc"[h % 3]
+    used = {x["photo_id"] for x in services}
+    for x in services:
+        x["photo"] = uimg(x["photo_id"], 800)
+    hero_id = next((c for c in HERO.get(tpl, HERO["b"])[h % 3:] + HERO.get(tpl, HERO["b"]) if c not in used), HERO["b"][0])
+    used.add(hero_id)
+    crew_id = next((c for c in CREW if c not in used), CREW[0])
 
     digits = re.sub(r"\D", "", lead["phone"])
     if len(digits) == 10:
@@ -192,10 +222,15 @@ def build(lead_path):
         mail_body=quote(body),
         og_image=og,
         fonts=open(os.path.join(HERE, "assets", "fonts.html")).read(),
+        pb=PAL_B[h % 3],
+        pc=PAL_C[h % 3],
+        hero_photo=uimg(hero_id, 1800),
+        about_photo=uimg(crew_id, 1000),
     )
 
     env = Environment(loader=FileSystemLoader(os.path.join(HERE, "templates")), autoescape=select_autoescape(["html"]))
-    html = env.get_template(f"{lead.get('niche', 'lawn')}.html").render(**ctx)
+    name = lead.get("niche", "lawn") + ("" if tpl == "a" else "_" + tpl)
+    html = env.get_template(f"{name}.html").render(**ctx)
     out_dir = os.path.join(ROOT, "demo", slug)
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.join(out_dir, "index.html")
