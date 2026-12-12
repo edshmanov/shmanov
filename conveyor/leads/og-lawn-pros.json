@@ -1,0 +1,72 @@
+{
+  "slug": "og-lawn-pros",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "c",
+  "source": "Google Maps: lawn care in Haines City, FL",
+  "name": "O.G Lawn Pros inc",
+  "brand": "O.G Lawn Pros",
+  "tagline": "Sod & Landscaping",
+  "city": "Lake Hamilton",
+  "state": "FL",
+  "zip": "33851",
+  "area": "Lake Hamilton and Haines City",
+  "address": "64 8th St, Lake Hamilton, FL 33851",
+  "phone": "863-588-5023",
+  "rating": 5.0,
+  "reviews": 196,
+  "owner": "Obed",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Sod and landscaping near Haines City",
+  "headline": "New sod and a front yard that looks planned.",
+  "sub": "Obed and his crew install sod, rock and new plantings around Lake Hamilton and Haines City, and haul the old stuff away.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid right, around the house or the new pool."
+    },
+    {
+      "key": "design",
+      "chip": "New landscaping",
+      "title": "Landscape design and planting",
+      "text": "Layout planned with you, palms and plants placed so the front looks balanced."
+    },
+    {
+      "key": "rock",
+      "chip": "Rock",
+      "title": "Rock and beds",
+      "text": "Decorative rock and fresh beds that finish the yard.",
+      "layer": "mulch"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Old plant removal",
+      "title": "Cleanup and haul-away",
+      "text": "Old plants pulled and taken away before the new work goes in."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Their work is spot on, they show up on time and do exactly what they say they'll do!"
+    },
+    {
+      "text": "Obed and his crew did another great job installing new sod and rock around our new pool!"
+    },
+    {
+      "text": "Obed carefully planned the layout, making sure the new pygmy palm was perfectly centered and symmetrical with the house, and that all of the flowers and greenery were placed thoughtfully to create a balanced, professional look."
+    }
+  ],
+  "about_title": "Obed and his crew",
+  "about": [
+    "O.G Lawn Pros is a local crew from Lake Hamilton run by Obed. Most jobs are sod, rock and new landscaping.",
+    "Reviews say he answers right away, gives a fair price, helps you choose what looks best and his crew pays attention to every detail."
+  ],
+  "big_number": "196",
+  "big_number_label": "Google reviews, 5.0 average",
+  "email": "obedgarcia53@gmail.com"
+}

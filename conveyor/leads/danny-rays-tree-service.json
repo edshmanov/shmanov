@@ -1,0 +1,74 @@
+{
+  "slug": "danny-rays-tree-service",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "b",
+  "source": "Google Maps: lawn care in Leesburg, FL",
+  "name": "Danny Ray's Tree Service",
+  "brand": "Danny Ray's",
+  "tagline": "Tree Service",
+  "city": "Leesburg",
+  "state": "FL",
+  "zip": "34748",
+  "area": "Leesburg and Lake County",
+  "address": "310 Michigan Ave, Leesburg, FL 34748",
+  "phone": "352-396-5879",
+  "rating": 4.8,
+  "reviews": 67,
+  "owner": "Danny",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Tree work in Leesburg",
+  "headline": "Big tree, tight spot? Danny takes it down clean.",
+  "sub": "Tree removal, trimming and palm work around Leesburg. Danny comes out, gives a straight price, and leaves the yard cleaned up.",
+  "services_lede": "One local tree crew, from a few low branches to a 70 ft oak.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Hazardous trees and tight spots between houses, fences and power lines, taken down with care."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming and thinning",
+      "text": "Big oaks thinned out and cut back, low hanging branches trimmed, done the way you asked."
+    },
+    {
+      "key": "palms",
+      "chip": "Palms",
+      "title": "Palm trimming",
+      "text": "Palms cleaned up and cut the way you want them, so the front yard looks neat again.",
+      "layer": "trees",
+      "icon": "palm"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Full cleanup",
+      "text": "Every limb cut up and cleared away, so the yard looks like nothing happened."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Danny was prompt, professional and is a great communicator. The tree work he performed was extremely well done.....exactly as he had proposed."
+    },
+    {
+      "text": "The tree was in a difficult spot between 2 power lines. He was able to cut the tree to where it would miss both lines."
+    },
+    {
+      "text": "Danny arrived on time for an estimate on cutting back some low hanging branches. Gave me a reasonable price and was able to do the job on the spot."
+    }
+  ],
+  "about_title": "Danny and his crew",
+  "about": [
+    "Danny Ray's is a local Leesburg tree company. Danny comes out himself to look at the job and give the estimate.",
+    "Reviews keep saying the same things: he calls back fast, shows up on time, sticks to the quoted price and cleans up everything before leaving."
+  ],
+  "big_number": "67",
+  "big_number_label": "Google reviews, 4.8 average",
+  "email": "dannyraystrees@gmail.com"
+}

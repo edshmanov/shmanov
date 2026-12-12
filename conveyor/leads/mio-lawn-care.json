@@ -1,0 +1,72 @@
+{
+  "slug": "mio-lawn-care",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "c",
+  "source": "Google Maps: lawn care in Leesburg, FL",
+  "name": "MIO Lawn Care",
+  "brand": "MIO Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Lady Lake",
+  "state": "FL",
+  "zip": "32159",
+  "area": "Lady Lake and The Villages",
+  "address": "995 Hibiscus St, Lady Lake, FL 32159",
+  "phone": "352-254-8475",
+  "rating": 4.7,
+  "reviews": 40,
+  "owner": "Fernando",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn care in Lady Lake",
+  "headline": "Mowed, edged and on schedule. Every time.",
+  "sub": "Fernando's crew mows, trims, edges and cleans up around Lady Lake and The Villages, weekly or every two weeks.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Regular mowing, trimming and edging on the schedule you agree on, with cleanup every visit."
+    },
+    {
+      "key": "trim",
+      "chip": "Bush trimming",
+      "title": "Bush and tree trimming",
+      "text": "Large bushes cut back and trees trimmed so the yard looks kept again."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Raking and a full cleanup for yards that have gotten away from you."
+    },
+    {
+      "key": "weeding",
+      "chip": "Weeding",
+      "title": "Garden weeding",
+      "text": "Front gardens weeded, at a fair price, when the beds need it.",
+      "layer": "mulch"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "My lawn has been mowed, trimmed and edged professionally and cleanup is always completed. They stick to our agreed-upon schedule and keep me regularly informed of any changes."
+    },
+    {
+      "text": "The service they perform is top notch and the owner Fernando is the best."
+    },
+    {
+      "text": "Fernando came in and made us very happy. Very professional. Very detailed work. He is always quick to respond to our questions too."
+    }
+  ],
+  "about_title": "Fernando's crew",
+  "about": [
+    "MIO Lawn Care is a local Lady Lake crew run by Fernando. Most customers have them on a weekly or every-two-weeks schedule.",
+    "Customers write that they show up when they say, keep you posted, and do the edges and cleanup right."
+  ],
+  "big_number": "40",
+  "big_number_label": "Google reviews, 4.7 average",
+  "email": "miolawncare@gmail.com"
+}

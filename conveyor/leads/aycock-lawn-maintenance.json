@@ -1,0 +1,78 @@
+{
+  "slug": "aycock-lawn-maintenance",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "a",
+  "source": "Google Maps: lawn care in Winter Haven, FL",
+  "name": "Aycock Lawn Maintenance",
+  "brand": "Aycock",
+  "tagline": "Lawn Maintenance",
+  "city": "Winter Haven",
+  "state": "FL",
+  "zip": "33880",
+  "area": "Winter Haven",
+  "address": "120 Valencia St, Winter Haven, FL 33880",
+  "phone": "863-451-2454",
+  "rating": 4.9,
+  "reviews": 22,
+  "owner": "Tim",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn maintenance in Winter Haven",
+  "headline": "Yard looks like a jungle? Tim brings it back.",
+  "sub": "Mowing, bush trimming, weed spray and cleanups around Winter Haven. Tim comes out for a quote and often cuts the next day.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Mowing, trimming and edging that keeps the lawn looking cared for."
+    },
+    {
+      "key": "trim",
+      "chip": "Bush trimming",
+      "title": "Bush and hedge trimming",
+      "text": "Hedges and bushes cut back neat, included with the service."
+    },
+    {
+      "key": "weeds",
+      "chip": "Weed spray",
+      "title": "Weed spray",
+      "text": "Weeds sprayed as part of the regular visit.",
+      "layer": "fert"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Overgrown yard cleanups",
+      "text": "Yards left to grow wild trimmed and cleaned up so you can use them again."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch and rock",
+      "title": "Mulch and rock",
+      "text": "Fresh mulch or rock for beds, as part of full service lawn care."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Extremely professional, well priced and includes bush trimming and weed spray as well."
+    },
+    {
+      "text": "Great service! He came right out the day I called and got my yard looking beautiful again! Highly recommend!"
+    },
+    {
+      "text": "Tim did a great job, was on time and did what he said he would. No complaints, good service."
+    }
+  ],
+  "about_title": "Tim takes care of it",
+  "about": [
+    "Aycock Lawn Maintenance is Tim's local Winter Haven lawn service.",
+    "Customers say he is friendly, knows his equipment, keeps the prices reasonable and shows up when he says."
+  ],
+  "big_number": "22",
+  "big_number_label": "Google reviews, 4.9 average",
+  "email": "timothyaycock0@gmail.com"
+}

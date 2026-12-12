@@ -1,0 +1,83 @@
+{
+  "slug": "point-of-view-landscapes",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "b",
+  "source": "Google Maps: lawn care in DeLand, FL",
+  "name": "Point of View Landscapes",
+  "brand": "Point of View",
+  "tagline": "Landscapes",
+  "city": "DeLand",
+  "state": "FL",
+  "zip": "32724",
+  "area": "DeLand and West Volusia",
+  "address": "915 Victoria Hills Dr S, DeLand, FL 32724",
+  "phone": "646-713-4130",
+  "rating": 4.6,
+  "reviews": 21,
+  "owner": "Vishall",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Landscaping in DeLand",
+  "headline": "Landscaping, sod and sprinklers, done right the first time.",
+  "sub": "Vishall and his team handle landscaping, irrigation repair, new grass, mulch and lawn cutting around DeLand.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "A whole day of work if that is what it takes, until the yard looks the way you pictured."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation repair",
+      "text": "Stuck zone valves found and fixed, sprinkler systems back up and running."
+    },
+    {
+      "key": "sod",
+      "chip": "New grass",
+      "title": "Grass replacement",
+      "text": "Dead patches replaced with new grass, with the whole process explained first."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulch and bed refresh",
+      "text": "Fresh mulch, dead bushes pulled out and debris cleared away."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Brush clearing",
+      "title": "Brush clearing",
+      "text": "Overgrown areas cleared, sometimes the same day you call."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn cutting",
+      "title": "Lawn cutting",
+      "text": "Regular cuts, on time and around your schedule, rain or shine."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Rather than rushing through it, they stayed from 4pm until 9:30 PM to make sure everything was done right. Despite spending several extra hours on the job, they honored their original estimate and didn’t charge anything additional."
+    },
+    {
+      "text": "V and his team spent the whole day landscaping our yard. It is beautiful. He was honest, fair, punctual, and reliable."
+    },
+    {
+      "text": "They redid my mulch,pulled out the dead bushes,and cleared debris. Now my yard looks amazing, right in time for the holidays."
+    }
+  ],
+  "about_title": "Vishall and his team",
+  "about": [
+    "Point of View Landscapes is a DeLand lawn care and landscaping company. Customers call the owner Vishall, or just V.",
+    "Reviews say he explains the job before starting, gives a fair price and sticks to it, even when the work runs long."
+  ],
+  "big_number": "21",
+  "big_number_label": "Google reviews, 4.6 average",
+  "email": "povlandscapes@gmail.com"
+}

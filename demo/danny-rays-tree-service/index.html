@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Danny Ray&#39;s | Tree Service in Leesburg, FL</title>
+<meta name="description" content="Danny Ray&#39;s: tree service in Leesburg, FL. Free quotes. Call 352-396-5879.">
+<meta name="theme-color" content="#1D4D2B">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Danny Ray&#39;s: website concept">
+<meta property="og:description" content="A website made for Danny Ray&#39;s in Leesburg, FL.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  /* "Fresh cut": the striped lawn photo is the hero, the business name set huge in condensed type like lettering on a work truck.
+     One family (Archivo) used at two widths. Colors from mower livery: deep turf green + safety yellow. */
+  :root{--deep:#1D4D2B;--turf:#2F7A3D;--sun:#F4C430;--ink:#0F1A12;--paper:#FFFFFF;--mist:#EEF4EA;--muted:#56635A;--line:#DCE3DA;--g:16px}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Archivo",system-ui,sans-serif;font-stretch:100%;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 var(--g)}
+  h1,h2,h3{margin:0;font-stretch:62%;font-weight:800;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+  h2{font-size:clamp(44px,11vw,80px)}
+  h3{font-size:28px;line-height:1}
+  p{margin:0}
+  .concept{background:var(--ink);color:#B8C2B9;font-size:13px;text-align:center;padding:8px var(--g);line-height:1.35}
+  .concept b{color:#fff}
+  .concept a{color:var(--sun);font-weight:700}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 24px;border:0;border-radius:6px;font:800 18px/1 "Archivo",sans-serif;font-stretch:85%;text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-sun{background:var(--sun);color:var(--ink)}
+  .btn-sun:hover{filter:brightness(.95)}
+  .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+  .btn-deep{background:var(--deep);color:#fff}
+
+  /* hero */
+  .hero{position:relative;min-height:min(92svh,860px);display:grid;align-items:end;color:#fff;background:var(--deep) center/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,12,.55) 0%,rgba(8,20,12,0) 28%,rgba(8,20,12,.25) 52%,rgba(8,20,12,.86) 100%)}
+  .hero .top{position:absolute;top:0;left:0;right:0;z-index:2}
+  .hero .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px}
+  .tag{font-weight:700;font-size:15px;font-stretch:85%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .call{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:6px;padding:9px 14px;font-weight:700;text-decoration:none;font-size:15px}
+  .hero .in{position:relative;z-index:1;padding-top:120px;padding-bottom:34px}
+  .name{font-stretch:62%;font-weight:900;font-size:clamp(62px,19vw,168px);line-height:.84;letter-spacing:-.01em;text-transform:none}
+  .hero h1{font-size:clamp(24px,5.6vw,40px);font-stretch:75%;font-weight:700;line-height:1.08;margin-top:14px;max-width:24ch;color:#F3F6F1}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .proof{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:18px;font-size:15px;color:#DDE6DC}
+  .proof b{color:var(--sun)}
+
+  /* stripes: mown-lawn bands used as the section divider */
+  .stripes{height:18px;background:repeating-linear-gradient(90deg,var(--turf) 0 48px,var(--deep) 48px 96px)}
+
+  /* services: tall photo tiles, swipe on phones */
+  .svc{padding:64px 0 56px}
+  .svc .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:24px}
+  .svc .head p{color:var(--muted);max-width:42ch}
+  .tiles{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 8px;margin:0 calc(-1*var(--g));scrollbar-width:none}
+  .tiles::-webkit-scrollbar{display:none}
+  .tile{scroll-snap-align:start;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:end}
+  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(5,15,8,.88) 100%)}
+  .tile .t{position:relative;z-index:1;padding:18px}
+  .tile p{font-size:15px;color:#E1E8E0;margin-top:8px;line-height:1.45}
+  .swipe{font-size:14px;color:var(--muted);margin-top:8px}
+
+  /* reviews */
+  .rev{background:var(--deep);color:#fff;padding:64px 0}
+  .rev .score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .rev .score b{font-stretch:62%;font-weight:900;font-size:clamp(84px,24vw,150px);line-height:.8;color:var(--sun)}
+  .rev .score span{font-size:18px;color:#CFE0D2;max-width:20ch}
+  .quotes{display:grid;gap:26px;margin-top:34px}
+  .quotes blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.3;font-weight:500}
+  .quotes figure{margin:0;padding-top:18px;border-top:2px solid rgba(255,255,255,.18)}
+  .quotes figcaption{margin-top:10px;font-size:14px;color:#A9C2AE}
+
+  /* about */
+  .about{padding:64px 0}
+  .about .wrap{display:grid;gap:26px}
+  .about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+  .about p{color:#3B463E;max-width:58ch}
+  .about p+p{margin-top:14px}
+  .about h2{margin-bottom:16px}
+
+  /* quote form */
+  .quote{background:var(--mist);padding:64px 0}
+  .quote .wrap{display:grid;gap:28px}
+  .quote .side p{color:var(--muted)}
+  .bigphone{display:block;margin-top:22px;font-stretch:62%;font-weight:900;font-size:clamp(46px,13vw,76px);line-height:.9;text-decoration:none;color:var(--deep)}
+  .side small{display:block;margin-top:8px;color:var(--muted);font-size:15px}
+  form{display:grid;gap:14px;background:#fff;border-radius:10px;padding:20px;border:1px solid var(--line)}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend,label{font-size:14px;font-weight:700;color:#334036}
+  legend{margin-bottom:8px;padding:0}
+  label{display:grid;gap:6px}
+  input,select,textarea{font:500 17px "Archivo",sans-serif;color:var(--ink);background:#F7F9F6;border:2px solid #E1E7DF;border-radius:6px;padding:11px 12px;min-height:50px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--turf);background:#fff}
+  input[aria-invalid="true"]{border-color:#D2553A}
+  textarea{min-height:90px;resize:vertical}
+  .picks{display:flex;flex-wrap:wrap;gap:6px}
+  .picks input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:6px;background:#EEF2EC;font-size:15px;font-weight:700;cursor:pointer}
+  .picks input:checked+label{background:var(--deep);color:#fff}
+  .picks input:focus-visible+label{outline:3px solid var(--sun);outline-offset:2px}
+  .err{color:#B23A22;font-size:14px;font-weight:700}
+  .ok{background:#EEF6EA;border-left:4px solid var(--turf);padding:14px 16px;border-radius:6px}
+  .ok b{display:block}
+  .ok small{color:var(--muted)}
+
+  footer{background:var(--ink);color:#9FAAA1;padding:30px 0;font-size:15px}
+  footer .wrap{display:grid;gap:6px}
+  footer b{font-stretch:62%;font-size:34px;color:#fff;line-height:1}
+  .offer{background:var(--ink);padding:6px 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{background:var(--sun);color:var(--ink);border-radius:10px;padding:24px;display:grid;gap:12px}
+  .offer h2{font-size:clamp(40px,10vw,64px)}
+  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px}
+  .offer .price{font-stretch:62%;font-weight:900;font-size:44px;line-height:1}
+  .offer .price small{font-stretch:100%;font-size:16px;font-weight:600}
+  .offer .fine{font-size:14px}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:var(--ink)}
+  .bar .btn{width:100%;min-height:48px}
+  @media (max-width:699px){.call{display:none}}
+  @media (min-width:700px){
+    .tiles{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}
+    .swipe{display:none}
+    .quotes{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (min-width:960px){
+    .bar{display:none}.offer{padding-bottom:48px}
+    .about .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:56px}
+    .quote .wrap{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+    form{grid-template-columns:1fr 1fr;padding:28px}
+    form .full{grid-column:1/-1}
+    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:34px 38px}
+  }
+</style>
+</head>
+<body>
+<div class="concept"><b>Website concept</b> made for Danny Ray&#39;s by Ed Shmanov. Sample photos, yours go here. <a href="#offer">How to make it yours</a></div>
+
+<header class="hero" style="background-image:url('https://images.unsplash.com/photo-1764969370921-7c8df49171cd?w=1800&amp;q=75&amp;auto=format&amp;fit=crop')">
+  <div class="top"><div class="wrap"><span class="tag">Tree Service · Leesburg, FL</span><a class="call" href="tel:+13523965879">Call 352-396-5879</a></div></div>
+  <div class="wrap in">
+    <div class="name">Danny Ray&#39;s</div>
+    <h1>Big tree, tight spot? Danny takes it down clean.</h1>
+    <div class="ctas"><a class="btn btn-sun" href="#quote">Get a free quote</a><a class="btn btn-ghost" href="tel:+13523965879">Call 352-396-5879</a></div>
+    <div class="proof"><span><b>4.8 ★</b> from 67 Google reviews</span></div>
+  </div>
+</header>
+<div class="stripes" aria-hidden="true"></div>
+
+<main>
+  <section class="svc" id="services">
+    <div class="wrap">
+      <div class="head"><h2>What we do</h2><p>Tree removal, trimming and palm work around Leesburg. Danny comes out, gives a straight price, and leaves the yard cleaned up.</p></div>
+      <div class="tiles">
+        <article class="tile"><img src="https://images.unsplash.com/photo-1764421175587-f1fe472c411d?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Tree removal</h3><p>Hazardous trees and tight spots between houses, fences and power lines, taken down with care.</p></div></article><article class="tile"><img src="https://images.unsplash.com/photo-1784641337536-329644723325?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Trimming and thinning</h3><p>Big oaks thinned out and cut back, low hanging branches trimmed, done the way you asked.</p></div></article><article class="tile"><img src="https://images.unsplash.com/photo-1642541744624-7a2a89545a32?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Palm trimming</h3><p>Palms cleaned up and cut the way you want them, so the front yard looks neat again.</p></div></article><article class="tile"><img src="https://images.unsplash.com/photo-1760954100850-63e8a6d72453?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Full cleanup</h3><p>Every limb cut up and cleared away, so the yard looks like nothing happened.</p></div></article>
+      </div>
+      <p class="swipe">Swipe to see more</p>
+    </div>
+  </section>
+
+  
+  <section class="rev" id="reviews">
+    <div class="wrap">
+      <div class="score"><b>4.8</b><span>average from 67 reviews on Google</span></div>
+      <div class="quotes"><figure><blockquote>“Danny was prompt, professional and is a great communicator. The tree work he performed was extremely well done.....exactly as he had proposed.”</blockquote><figcaption>Google review</figcaption></figure><figure><blockquote>“The tree was in a difficult spot between 2 power lines. He was able to cut the tree to where it would miss both lines.”</blockquote><figcaption>Google review</figcaption></figure><figure><blockquote>“Danny arrived on time for an estimate on cutting back some low hanging branches. Gave me a reasonable price and was able to do the job on the spot.”</blockquote><figcaption>Google review</figcaption></figure></div>
+    </div>
+  </section>
+  
+
+  <section class="about">
+    <div class="wrap">
+      <img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?w=1000&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy">
+      <div><h2>Danny and his crew</h2><p>Danny Ray&#39;s is a local Leesburg tree company. Danny comes out himself to look at the job and give the estimate.</p><p>Reviews keep saying the same things: he calls back fast, shows up on time, sticks to the quoted price and cleans up everything before leaving.</p></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div class="side">
+        <h2>Free quote</h2>
+        <p style="margin-top:14px">Tell us what the yard needs. A couple of photos help us give you a better price.</p>
+        <a class="bigphone" href="tel:+13523965879">352-396-5879</a>
+        <small>Serving Leesburg and Lake County</small>
+      </div>
+      <form id="qForm" novalidate>
+        <fieldset class="full"><legend>What do you need?</legend>
+          <div class="picks"><input type="checkbox" id="q-trees"><label for="q-trees">Tree removal</label><input type="checkbox" id="q-trim"><label for="q-trim">Trimming</label><input type="checkbox" id="q-palms"><label for="q-palms">Palms</label><input type="checkbox" id="q-cleanup"><label for="q-cleanup">Cleanup</label></div>
+        </fieldset>
+        <label>Your name<input id="qName" autocomplete="name"></label>
+        <label>Phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label>Address<input id="qAddr" autocomplete="street-address"></label>
+        <label>How often?<select id="qFreq"><option>Every week</option><option>Every 2 weeks</option><option>Just once</option><option>Not sure yet</option></select></label>
+        <label class="full">Anything else?<textarea id="qNotes" placeholder="Front yard is overgrown and the hedges need a cut. About 1/4 acre."></textarea></label>
+        <label class="full">Photos of the yard (optional)<input type="file" accept="image/*" multiple></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can call you back.</p>
+        <button class="btn btn-deep full" type="submit">Send for a free quote</button>
+        <div class="ok full" id="qDone" role="status" hidden><b>Sent. Danny will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Danny Ray&#39;s</b><span>Tree Service in Leesburg and Lake County</span><span>310 Michigan Ave, Leesburg, FL 34748</span><span><a href="tel:+13523965879">352-396-5879</a></span></div></footer>
+
+<div class="offer" id="offer"><div class="wrap"><div class="box">
+  <div><h2>This site is ready for you.</h2><ul style="margin-top:12px"><li>On your own .com, with your name on it</li><li>Quote requests land in your email, with the photos</li><li>I host it, keep it running and make changes when you ask</li></ul></div>
+  <div style="display:grid;gap:10px"><div class="price">$800 <small>once, then $29/month</small></div><a class="btn btn-deep" href="mailto:edshmanov@gmail.com?subject=Website%20for%20Danny%20Ray%27s&body=Hi%20Ed%2C%20I%20saw%20the%20website%20you%20made%20for%20Danny%20Ray%27s.%20">Email Ed</a><p class="fine">Ed Shmanov · edshmanov@gmail.com</p></div>
+</div></div></div>
+
+<div class="bar"><a class="btn btn-ghost" href="tel:+13523965879">Call</a><a class="btn btn-sun" href="#quote">Free quote</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('qForm'),err=document.getElementById('qErr'),done=document.getElementById('qDone');
+  f.addEventListener('submit',function(e){e.preventDefault();var req=[document.getElementById('qName'),document.getElementById('qPhone')];var miss=req.filter(function(i){return !i.value.trim()});req.forEach(function(i){i.setAttribute('aria-invalid',miss.indexOf(i)>-1?'true':'false')});if(miss.length){err.hidden=false;miss[0].focus();return;}err.hidden=true;done.hidden=false;});
+})();
+</script>
+</body>
+</html>

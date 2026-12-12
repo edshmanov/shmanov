@@ -1,0 +1,77 @@
+{
+  "slug": "c-jones-lawn-and-tree",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "b",
+  "source": "Google Maps: lawn care in Winter Haven, FL",
+  "name": "C-Jones Lawn & Tree",
+  "brand": "C-Jones",
+  "tagline": "Lawn & Tree",
+  "city": "Winter Haven",
+  "state": "FL",
+  "zip": "33881",
+  "area": "Winter Haven and Polk County",
+  "address": "2629 Ave V NW, Winter Haven, FL 33881",
+  "phone": "863-258-4638",
+  "rating": 4.9,
+  "reviews": 30,
+  "owner": "Chad",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn and tree care in Winter Haven",
+  "headline": "Big oaks, healthy lawns, one crew.",
+  "sub": "Chad and his crew trim and remove trees, keep lawns cut, fix sprinklers and take on landscaping across Winter Haven.",
+  "services": [
+    {
+      "key": "trim",
+      "chip": "Tree trimming",
+      "title": "Oak trimming and thinning",
+      "text": "Huge oaks trimmed and thinned carefully, so they stay healthy and clear of the roof."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree and stump removal",
+      "text": "Trees and stumps removed, even big oaks in tight spots, with total cleanup."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Reliable cuts on a schedule, including big lots that need extra attention."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Sprinkler repair",
+      "text": "Sprinkler problems found and fixed so the system runs right."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Larger landscaping projects for the whole yard."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Chad and team did a remarkable job trimming our two huge oak trees. He knows his trees and his work was carefully done to keep the trees healthy and happy."
+    },
+    {
+      "text": "They always leave our yard looking better than when they arrived and I never have to worry if they're going to come cut the grass, they are extremely reliable."
+    },
+    {
+      "text": "He will give you a plan to clean things up for today and a plan that will keep them clean and healthy in the future."
+    }
+  ],
+  "about_title": "Chad knows trees",
+  "about": [
+    "C-Jones Lawn & Tree is a Winter Haven crew run by Chad. They do tree work, lawn care and irrigation.",
+    "Customers say Chad responds fast, knows trees, lawns and irrigation, and his crew leaves the site clean."
+  ],
+  "big_number": "30",
+  "big_number_label": "Google reviews, 4.9 average",
+  "email": "cjoneslawntree@gmail.com"
+}

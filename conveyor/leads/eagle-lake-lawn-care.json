@@ -1,0 +1,73 @@
+{
+  "slug": "eagle-lake-lawn-care",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "c",
+  "source": "Google Maps: lawn care in Bartow, FL",
+  "name": "Eagle Lake Lawn Care",
+  "brand": "Eagle Lake Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Eagle Lake",
+  "state": "FL",
+  "zip": "33839",
+  "area": "Eagle Lake and nearby Polk County",
+  "address": "613 E Oak Ave, Eagle Lake, FL 33839",
+  "phone": "863-289-9790",
+  "rating": 5.0,
+  "reviews": 12,
+  "owner": "Andrew",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn care in Eagle Lake",
+  "headline": "A small crew that mows like a big one.",
+  "sub": "Andrew's crew handles mowing, edging, flower beds, mulch, pressure washing and gutters around Eagle Lake. Free quotes.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Mowing, weedeating and edging, on time every visit."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds and mulch",
+      "title": "Flower beds and mulch",
+      "text": "Garden beds weeded, refreshed and mulched as needed."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Driveways, walks and siding washed clean."
+    },
+    {
+      "key": "gutters",
+      "chip": "Gutters",
+      "title": "Gutter cleaning",
+      "text": "Gutters cleared out so the rain goes where it should.",
+      "layer": "cleanup"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "It's a small crew but you'd never know it by the quality and dependability of their work. They'll even send before and after photos if you request them!"
+    },
+    {
+      "text": "Andrew has been doing my lawn service for several years. He is dependable, responsive to calls and emails."
+    },
+    {
+      "text": "I called on Thursday he came out gave us a quote, our grass was really high. Came out next day and mowed."
+    }
+  ],
+  "about_title": "Andrew and his crew",
+  "about": [
+    "Eagle Lake Lawn Care is a small local crew run by Andrew. Some customers have had him for years.",
+    "Reviews say he answers calls and emails, comes out fast for a quote and keeps the work consistent."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google",
+  "email": "eaglelakelawncare@gmail.com"
+}

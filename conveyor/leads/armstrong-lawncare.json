@@ -1,0 +1,66 @@
+{
+  "slug": "armstrong-lawncare",
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-12",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-12",
+  "template": "b",
+  "source": "Google Maps: lawn care in Auburndale, FL",
+  "name": "Armstrong Lawncare & Maintenance LLC",
+  "brand": "Armstrong",
+  "tagline": "Lawncare & Maintenance",
+  "city": "Polk City",
+  "state": "FL",
+  "zip": "33868",
+  "area": "Polk City and Auburndale",
+  "address": "344 Orange Blvd, Polk City, FL 33868",
+  "phone": "321-320-2666",
+  "rating": 4.3,
+  "reviews": 12,
+  "owner": "Aaron",
+  "facebook": true,
+  "website_check": "Facebook page only; no website found",
+  "kicker": "Lawn care in Polk City",
+  "headline": "Honest quotes and a yard back in shape.",
+  "sub": "Aaron mows, weedeats, edges and cleans up front and back yards around Polk City, at prices people call great.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Mowing, weedeating and edging that keeps the lawn sharp."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Front and back yards brought back into shape."
+    },
+    {
+      "key": "trim",
+      "chip": "Tree cleanup",
+      "title": "Tree trimming",
+      "text": "Trees cleaned up and trimmed, friendly and fast."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Amazing job done by these guys, honest quotes and hard work, I couldn't have asked for a better crew to take care of my front and back yard!"
+    },
+    {
+      "text": "Aaron has taken great care of our lawn. We are really pleased with his services. Plus the prices are great!"
+    },
+    {
+      "text": "He did a great job, got our yard into shape. Weedeating, mowing, and edging."
+    }
+  ],
+  "about_title": "Aaron's small crew",
+  "about": [
+    "Armstrong Lawncare & Maintenance is a small Polk City business run by Aaron.",
+    "Less overhead means lower prices, and customers say the work is dependable and the quotes are honest."
+  ],
+  "big_number": "12",
+  "big_number_label": "Google reviews",
+  "email": "armstronglawnbiz@gmail.com"
+}
