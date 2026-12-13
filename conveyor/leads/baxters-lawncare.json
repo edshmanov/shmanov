@@ -1,0 +1,65 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "baxters-lawncare",
+  "template": "c",
+  "source": "Google Maps: lawn care in Zephyrhills, FL",
+  "name": "Baxter's Lawncare",
+  "brand": "Baxter's Lawncare",
+  "tagline": "Lawn Care",
+  "city": "Zephyrhills",
+  "zip": "33541",
+  "area": "Zephyrhills and east Pasco County",
+  "address": "4517 Seaberg Rd, Zephyrhills, FL 33541",
+  "phone": "813-323-6591",
+  "rating": 4.6,
+  "reviews": 11,
+  "facebook": true,
+  "kicker": "Lawn care in Zephyrhills",
+  "headline": "A family crew that goes above and beyond.",
+  "sub": "Lawn care, tree trimming and new landscaping around Zephyrhills, for homes and local businesses. Free quotes.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular lawn service with real attention to detail."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees trimmed clean, work areas blocked off and cleaned up after."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "New landscaping",
+      "text": "New landscaping put in, even on a tight deadline."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Baxter's Lawncare trimmed some trees for me along with new landscaping and really helped me out on a time crunch. Premium services at an affordable rate."
+    },
+    {
+      "text": "I stopped by a partstore this company was trimming trees at… great work trees looked clean and they had all areas safely cleaned and blocked off while customers were in and out."
+    },
+    {
+      "text": "One of the best family owned business in town in my opinion, great attention to detail!!!"
+    }
+  ],
+  "about_title": "Family owned in Zephyrhills",
+  "about": [
+    "Baxter's Lawncare is a family owned crew based on Seaberg Rd in Zephyrhills.",
+    "Some customers have used them on the same property for many years."
+  ],
+  "big_number": "4.6",
+  "big_number_label": "stars on Google",
+  "email": "baxterslc@gmail.com"
+}

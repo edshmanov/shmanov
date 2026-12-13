@@ -1,0 +1,66 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "lawn-bandits-lawn-care",
+  "template": "c",
+  "source": "Google Maps: lawn care in St. Augustine, FL",
+  "name": "Lawn Bandits Lawn Care",
+  "brand": "Lawn Bandits",
+  "tagline": "Lawn Care",
+  "city": "St. Augustine",
+  "zip": "32084",
+  "area": "St. Augustine and St. Johns County",
+  "address": "3281 Green Acres Rd, St. Augustine, FL 32084",
+  "phone": "904-669-7850",
+  "rating": 4.7,
+  "reviews": 15,
+  "facebook": true,
+  "kicker": "Lawn care in St. Augustine",
+  "headline": "Perfect cut, on time, every time.",
+  "sub": "Mowing and landscaping in St. Augustine, from home lawns to big commercial properties. Free quotes.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "A clean, even cut with stripes, on a regular schedule."
+    },
+    {
+      "key": "commercial",
+      "chip": "Commercial",
+      "title": "Commercial properties",
+      "text": "Large properties with open fields, roadways and lots kept up.",
+      "layer": "cleanup"
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Projects of every size, from a front yard to a whole property."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Perfect cut, great prices, always on time and let me show you how to strip your yard"
+    },
+    {
+      "text": "Best guys in the business! Super happy with everything for the past 2+ years since we moved out here."
+    },
+    {
+      "text": "Lawn bandits took care of our properties with impeccable precision… our most difficult project was the Saint Augustine RV Resort with over 400 acres of open fields, roadways and Rv spots."
+    }
+  ],
+  "about_title": "Local to St. Augustine",
+  "about": [
+    "Lawn Bandits is a local crew on Green Acres Rd.",
+    "Customers say the crew is friendly, reliable and makes sure the job is done right every time."
+  ],
+  "big_number": "400",
+  "big_number_label": "acres at one RV resort they cared for",
+  "email": "lawnbandits@yahoo.com"
+}

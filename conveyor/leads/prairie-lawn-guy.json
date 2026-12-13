@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
+  "slug": "prairie-lawn-guy",
+  "template": "c",
+  "source": "Google Maps: lawn care in Okeechobee, FL",
+  "name": "Prairie Lawn Guy LLC",
+  "brand": "Prairie Lawn Guy",
+  "tagline": "Lawn Care",
+  "city": "Okeechobee",
+  "zip": "34972",
+  "area": "Okeechobee and the rural lots around it",
+  "address": "20418 NW 302nd St, Okeechobee, FL 34972",
+  "phone": "863-532-6595",
+  "rating": 4.9,
+  "reviews": 30,
+  "owner": "Jeremiah",
+  "facebook": true,
+  "kicker": "Lawn care in Okeechobee",
+  "headline": "Out of town? Jeremiah keeps your lot cut and sends photos.",
+  "sub": "Jeremiah and his wife mow homes, rural lots and second homes around Okeechobee. Fast replies, fair prices and easy payment.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing",
+      "text": "Homes and big rural lots mowed clean, no clumped clippings."
+    },
+    {
+      "key": "weeds",
+      "chip": "Weeds",
+      "title": "Weeding and weed advice",
+      "text": "Trimmed and weeded around trees, plus tips for the weeds.",
+      "layer": "fert"
+    },
+    {
+      "key": "remote",
+      "chip": "Remote owners",
+      "title": "For owners who live away",
+      "text": "Photos sent after each cut, so you know the property is cared for.",
+      "layer": "cleanup"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Jerimiah did a great job on my remote rural property, and sent photos after he was done. Payment was easy and hassle-free - fair price too."
+    },
+    {
+      "text": "They take care of my property as if it were their own."
+    },
+    {
+      "text": "He came over to assist within 30 minutes of us reaching out and it was very easy to pay."
+    }
+  ],
+  "about_title": "Jeremiah and his wife",
+  "about": [
+    "Prairie Lawn Guy is a husband and wife business in Okeechobee.",
+    "Many customers live out of town. Jeremiah texts them photos after every cut."
+  ],
+  "big_number": "30",
+  "big_number_label": "reviews on Google",
+  "email": "aileslawnsandmore@gmail.com"
+}

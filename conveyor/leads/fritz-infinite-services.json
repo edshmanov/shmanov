@@ -1,0 +1,66 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "fritz-infinite-services",
+  "template": "a",
+  "source": "Google Maps: lawn care in St. Augustine, FL",
+  "name": "Fritz Infinite Services, LLC",
+  "brand": "Fritz Infinite Services",
+  "tagline": "Lawn and Landscape",
+  "city": "St. Augustine",
+  "zip": "32084",
+  "area": "St. Augustine and St. Johns",
+  "address": "2125 Wood Stork Ave, St. Augustine, FL 32084",
+  "phone": "904-377-5669",
+  "rating": 4.7,
+  "reviews": 10,
+  "owner": "Josh",
+  "facebook": true,
+  "kicker": "Lawn care in St. Augustine",
+  "headline": "Josh works with his crew, so the work comes out right.",
+  "sub": "Lawn service and landscaping for homes and communities around St. Augustine and St. Johns. Monthly quotes on request.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn service",
+      "title": "Lawn service",
+      "text": "Regular lawn care that leaves the yard looking great."
+    },
+    {
+      "key": "trim",
+      "chip": "Bushes",
+      "title": "Bush trimming",
+      "text": "Bushes and shrubs trimmed along with the lawn."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Community landscaping",
+      "text": "Landscaping for neighborhoods and HOAs, not only single homes."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "The Owner Josh is very hands on working with his teams to ensure a quality service delivery."
+    },
+    {
+      "text": "Have been using Fritz Infinite Services, LLC since we moved to Saint Johns in 2019. They do excellent work and take great care to leave our yard looking great."
+    },
+    {
+      "text": "Josh and his crew came out to my property  and gave a monthly quote  and did a amazing job very professional ."
+    }
+  ],
+  "about_title": "Josh and his crew",
+  "about": [
+    "Fritz Infinite Services is run by Josh, who works alongside his teams.",
+    "Reviews say he has looked after the Legacy Trail community for years, and some home customers have been with him since 2019."
+  ],
+  "big_number": "4.7",
+  "big_number_label": "stars on Google",
+  "email": "fritzinfiniteservices@gmail.com"
+}

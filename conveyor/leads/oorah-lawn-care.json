@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
+  "slug": "oorah-lawn-care",
+  "template": "b",
+  "source": "Google Maps: lawn care in Clermont, FL",
+  "name": "OORAH Lawn Care LLC",
+  "brand": "OORAH Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Groveland",
+  "zip": "34736",
+  "area": "Groveland, Clermont and nearby Lake County",
+  "address": "176 Hydra Wy, Groveland, FL 34736",
+  "phone": "813-682-7833",
+  "rating": 5.0,
+  "reviews": 55,
+  "owner": "Juan",
+  "facebook": true,
+  "kicker": "Lawn care in Groveland",
+  "headline": "Overgrown yard? Juan brings it back.",
+  "sub": "Juan and Savi run a husband and wife lawn crew around Groveland: mowing, edging, weeding, shrub trimming and full yard cleanups. Quick replies and free quotes.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Mow, edge and blow, on time and done with care."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanups",
+      "title": "Overgrown yard cleanups",
+      "text": "Neglected yards cut down, weeded and cleaned up, even the big jobs."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs and hedges",
+      "title": "Shrubs and hedges",
+      "text": "Shrubs and hedges trimmed and shaped, front beds cleaned up."
+    },
+    {
+      "key": "weeding",
+      "chip": "Weeding",
+      "title": "Weeding and beds",
+      "text": "Flower beds weeded and kept tidy between visits.",
+      "layer": "mulch"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Juan did an amazing job with our overgrown yard today! He did it all! Mow, edge, weeding, all around clean up."
+    },
+    {
+      "text": "I was impressed at the initial call/ text how quickly I got a response saying they coming over in a few hours. Excellent service, friendly, personable, both husband and wife!"
+    },
+    {
+      "text": "Brought my lawn back to life after a lot of neglect on my part. Professional, friendly, trustworthy, always punctual and do a fantastic job every time."
+    }
+  ],
+  "about_title": "Juan and Savi",
+  "about": [
+    "OORAH Lawn Care is a husband and wife business. Savi answers the texts and sets up the visit, Juan and the crew do the work.",
+    "Customers say they reply fast, show up when they say, and clean up before they leave."
+  ],
+  "big_number": "55",
+  "big_number_label": "five-star reviews on Google",
+  "email": "oorahlawncare3074@gmail.com"
+}

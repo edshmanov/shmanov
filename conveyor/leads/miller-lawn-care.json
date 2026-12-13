@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "miller-lawn-care",
+  "template": "c",
+  "source": "Google Maps: lawn care in Okeechobee, FL",
+  "name": "Eric Miller's Lawn Care LLC",
+  "brand": "Miller Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Okeechobee",
+  "zip": "34974",
+  "area": "Okeechobee, Fort Pierce and Stuart",
+  "address": "6378 NE 4th St, Okeechobee, FL 34974",
+  "phone": "803-374-9166",
+  "rating": 4.4,
+  "reviews": 15,
+  "owner": "Eric",
+  "facebook": true,
+  "kicker": "Lawn care in Okeechobee",
+  "headline": "Your yard looks brand new after every visit.",
+  "sub": "Eric's crew handles lawn care, palm removal and small yard projects from Okeechobee to Fort Pierce and Stuart. Honest, prompt, fair prices.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular lawn service, consistent and fast."
+    },
+    {
+      "key": "trees",
+      "chip": "Palm removal",
+      "title": "Palm and tree removal",
+      "text": "Large palm trees taken out for a fair price."
+    },
+    {
+      "key": "projects",
+      "chip": "Small projects",
+      "title": "Small yard projects",
+      "text": "Call with a special request and it gets done on the next visit.",
+      "layer": "cleanup"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "The best yard service I've ever had! Professional and fast! My yard always looks brand new every time they come!"
+    },
+    {
+      "text": "If there is a special need or little project request we always just call, they respond, show up next service call and get it done"
+    },
+    {
+      "text": "Had these guys come out today to remove 6 rather large palm trees they did an amazing job. Price was better than expected"
+    }
+  ],
+  "about_title": "Eric and his crew",
+  "about": [
+    "Eric Miller's Lawn Care is based in Okeechobee and works as far as Fort Pierce and Stuart.",
+    "Customers call Eric honest, hard working and reliable."
+  ],
+  "big_number": "15",
+  "big_number_label": "reviews on Google",
+  "email": "ericmillerlawn@gmail.com"
+}

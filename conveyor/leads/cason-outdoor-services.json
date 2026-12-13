@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "cason-outdoor-services",
+  "template": "b",
+  "source": "Google Maps: lawn care in Wildwood, FL",
+  "name": "Cason Outdoor Services",
+  "brand": "Cason Outdoor Services",
+  "tagline": "Tree and Landscape",
+  "city": "Wildwood",
+  "zip": "34785",
+  "area": "Wildwood, The Villages and Sumter County",
+  "address": "713 Missouri Ave, Wildwood, FL 34785",
+  "phone": "352-303-0694",
+  "rating": 4.5,
+  "reviews": 31,
+  "owner": "Reese",
+  "facebook": true,
+  "kicker": "Tree and yard work in Wildwood",
+  "headline": "Dead tree, messy lot? Reese calls back and gets it done.",
+  "sub": "Tree removal and trimming, stump grinding, lot cleanups and new landscaping around Wildwood. A mom and pop crew with fair prices.",
+  "services_lede": "One local crew for trees, stumps and the whole yard.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal and trimming",
+      "text": "Dead or storm-damaged trees taken down and hauled off, oaks evened out."
+    },
+    {
+      "key": "stumps",
+      "chip": "Stumps and grading",
+      "title": "Stump grinding and grading",
+      "text": "Stumps ground and slopes graded and smoothed.",
+      "layer": "sod"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Lot cleanups",
+      "title": "Property cleanups",
+      "text": "Pine straw, fallen limbs and old stumps cleared from the back of the lot."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Plain grass yards turned into Florida gardens."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I called 3 different tree removal companies and Reese's was the only one that called me back."
+    },
+    {
+      "text": "Reese was meticulous getting the stumps ground and the slope graded and smoothed."
+    },
+    {
+      "text": "They transformed our ordinary grass wall backyard into a tropical Florida garden."
+    }
+  ],
+  "about_title": "Reese and his family crew",
+  "about": [
+    "Cason Outdoor Services is a mom and pop business run by Reese with family on the crew.",
+    "Customers say he calls back, shows up when he says, keeps to the agreed price and cleans up after."
+  ],
+  "big_number": "31",
+  "big_number_label": "reviews on Google",
+  "email": "reesecasoninc@gmail.com"
+}

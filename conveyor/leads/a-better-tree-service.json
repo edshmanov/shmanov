@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-13",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-13",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "a-better-tree-service",
+  "template": "b",
+  "source": "Google Maps: lawn care in Okeechobee, FL",
+  "name": "A Better Tree Service LLC",
+  "brand": "A Better Tree Service",
+  "tagline": "Tree Service",
+  "city": "Okeechobee",
+  "zip": "34974",
+  "area": "Okeechobee County",
+  "address": "9070 SE 62nd Dr, Okeechobee, FL 34974",
+  "phone": "863-801-6307",
+  "rating": 5.0,
+  "reviews": 107,
+  "owner": "Corey",
+  "facebook": true,
+  "kicker": "Tree service in Okeechobee",
+  "headline": "The tree guy people in Okeechobee recommend.",
+  "sub": "Corey's family crew removes dead and dangerous trees and trims the rest. Free estimates, often the same day, and a clean yard after.",
+  "services_lede": "One family tree crew for Okeechobee, from a few limbs to a big dead oak.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead, hollow and hanging trees taken down safely."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Tree trimming",
+      "text": "Several trees trimmed in one visit, often the same day as the estimate."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Full cleanup",
+      "text": "Everything cleaned up and hauled away when the job is done."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Corey was responsive, easy to work with and gave a great price. He didn't try to sell me on anything additional and I will definitely use him again in the future."
+    },
+    {
+      "text": "Stopped by a neighbor who was having several trees trimmed and ask for an estimate and was able to take care of them the same day."
+    },
+    {
+      "text": "I've heard around town, Corey, was the best! So, I called him up and he responded immediately! He came out that day with a free estimate!"
+    }
+  ],
+  "about_title": "Corey and his family crew",
+  "about": [
+    "A Better Tree Service is a family owned business run by Corey in Okeechobee.",
+    "Customers say he answers fast, comes out for free estimates and keeps his word."
+  ],
+  "big_number": "107",
+  "big_number_label": "five-star reviews on Google",
+  "email": "abettertreeservicellc@yahoo.com"
+}
