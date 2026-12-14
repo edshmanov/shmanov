@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "redding-lawncare",
+  "template": "b",
+  "source": "Google Maps: lawn care in Wauchula, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory and job listings",
+  "name": "Redding Lawncare & Landscaping",
+  "brand": "Redding Lawncare & Landscaping",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Wauchula",
+  "zip": "33873",
+  "area": "Wauchula and Hardee County",
+  "address": "664 Polk Rd, Wauchula, FL 33873",
+  "phone": "863-773-7044",
+  "rating": 5.0,
+  "reviews": 12,
+  "owner": "Will",
+  "kicker": "Lawn care in Wauchula",
+  "headline": "Same day, same time, every week.",
+  "sub": "Will and his crew mow and landscape yards around Wauchula. A family owned business that shows up on schedule, answers fast and checks you are happy.",
+  "services_lede": "Homes, schools and businesses around Wauchula.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Weekly mowing",
+      "title": "Weekly mowing",
+      "text": "Same day of the week, about the same time, so you know when to bring the dog in."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping and plants",
+      "text": "Frost-killed plants replaced and beds made new."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Makeovers",
+      "title": "Property makeovers",
+      "text": "Last minute cleanups and full makeovers for homes and businesses."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I especially am pleased that they come the same day of the week and approximately same time each time."
+    },
+    {
+      "text": "Redding Lawncare went out of their way to help me with last minute service before family came into town to check out our new home."
+    },
+    {
+      "text": "Will and his crew take care of my mowing and landscaping. Very pleased with their work."
+    }
+  ],
+  "about_title": "Will and the Redding crew",
+  "about": [
+    "Redding Lawncare & Landscaping is a family owned business in Wauchula.",
+    "Some customers have kept them for over 10 years."
+  ],
+  "big_number": "12",
+  "big_number_label": "five-star reviews on Google",
+  "email": "reddinglandscaping@yahoo.com"
+}

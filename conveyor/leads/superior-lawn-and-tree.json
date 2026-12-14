@@ -1,0 +1,80 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "superior-lawn-and-tree",
+  "template": "c",
+  "source": "Google Maps: lawn care in Dade City, FL",
+  "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
+  "name": "Superior Lawn&Tree LLC",
+  "brand": "Superior Lawn & Tree",
+  "tagline": "Tree Service",
+  "city": "Dade City",
+  "zip": "33523",
+  "area": "Dade City",
+  "address": "5334 Leisure St, Dade City, FL 33523",
+  "phone": "352-807-3060",
+  "rating": 4.8,
+  "reviews": 21,
+  "owner": "James",
+  "kicker": "Tree service in Dade City",
+  "headline": "Big trees close to the house? James takes them down safe.",
+  "sub": "Tree removal, trimming, stump grinding, storm cleanup and lawn maintenance around Dade City. A crew with the right equipment that leaves the yard spotless.",
+  "services_lede": "Trees and lawns, from one dead limb to a farm full of oaks.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large and dangerous trees near the house taken down safely."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Pruning and trimming",
+      "text": "Limbs and overgrowth cut back, and advice on which trees to save."
+    },
+    {
+      "key": "stump",
+      "chip": "Stumps",
+      "title": "Stump grinding",
+      "text": "Stumps ground down after the tree comes out.",
+      "layer": "trees"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Storm cleanup",
+      "title": "Storm cleanup",
+      "text": "Fallen trees and limbs cleaned up after a storm."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Regular lawn maintenance, too."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Grateful we found this company, their knowledge was appreciated they knew what trees should be saved and those that were a risk on our property"
+    },
+    {
+      "text": "James and his crew did an excellent job removing an elm tree with mistletoe in the canopy....eliminating a threat to our home and power lines prior to hurricane season. The stump was ground down."
+    },
+    {
+      "text": "Started with lawn maintenance and as we live on a farm with a lot of trees, we needed help with regular pruning and clean up after storms."
+    }
+  ],
+  "about_title": "James and his crew",
+  "about": [
+    "Customers say James knows which trees are a risk and which are worth saving.",
+    "They also say the crew is polite and cleans up the mess before leaving."
+  ],
+  "big_number": "21",
+  "big_number_label": "Google reviews, rated 4.8",
+  "email": "superiorlawnsllc@outlook.com"
+}

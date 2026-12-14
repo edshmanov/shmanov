@@ -1,0 +1,86 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "butlers-landscapes",
+  "template": "c",
+  "source": "Google Maps: lawn care in Fort Walton Beach, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory listings",
+  "name": "Butler's Landscapes LLC",
+  "brand": "Butler's Landscapes",
+  "tagline": "Landscaping",
+  "city": "Fort Walton Beach",
+  "zip": "32548",
+  "area": "Fort Walton Beach",
+  "address": "4 Memorial Pkwy SW, Fort Walton Beach, FL 32548",
+  "phone": "850-496-8667",
+  "rating": 5.0,
+  "reviews": 28,
+  "owner": "Jason",
+  "kicker": "Landscaping in Fort Walton Beach",
+  "headline": "From jungle to garden. Jason knows what will grow.",
+  "sub": "Jason cleans up overgrown yards, lays new sod, trims palms, fixes sprinklers and keeps homes and commercial properties looking their best. Estimates come fast.",
+  "services_lede": "Homes, rentals and commercial properties around Fort Walton Beach.",
+  "services": [
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Property cleanups",
+      "text": "Overgrown yards cleared and brought back under control."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape design",
+      "text": "Plants and beds picked for how they look and how easy they are to keep up."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "New sod",
+      "text": "The right grass for the spot, laid right, with tips to keep it alive."
+    },
+    {
+      "key": "palm",
+      "chip": "Palms",
+      "title": "Palm trimming",
+      "text": "Palms cut and trimmed clean.",
+      "layer": "trees"
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler systems",
+      "text": "Sprinkler problems found, explained and fixed."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Regular lawn care",
+      "text": "Ongoing care for homes and multiple properties."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Jason did a fantastic job and turned a \"jungle\" into a wonderful, serene garden for me to enjoy. I appreciated his knowledge of what would look good and more suitable for upkeep."
+    },
+    {
+      "text": "Jason returned our call promptly, provided an estimate right away and then quickly did a great job cleaning up our property."
+    },
+    {
+      "text": "I have multiple properties in the Fort Walton Beach area that I trust Butler’s Landscaping to manage. They communicate efficiently, do great work at a fair price."
+    }
+  ],
+  "about_title": "Jason and the crew",
+  "about": [
+    "Jason talks through the options first and explains the pros and cons, so you know what you are getting.",
+    "Customers say he calls back fast, keeps his word and keeps them posted, even before a freeze."
+  ],
+  "big_number": "28",
+  "big_number_label": "five-star reviews on Google",
+  "email": "butlerslandscapes@gmail.com"
+}

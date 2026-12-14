@@ -1,0 +1,79 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "lawn-squad-lawn-care",
+  "template": "a",
+  "source": "Google Maps: lawn care in Belleview, FL",
+  "website_check": "Maps shows no website; web search finds only directory listings (HomeAdvisor, Angi)",
+  "name": "Lawn Squad Lawn Care LLC",
+  "brand": "Lawn Squad Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Belleview",
+  "zip": "34420",
+  "area": "Belleview",
+  "address": "7365 SE 105th Pl, Belleview, FL 34420",
+  "phone": "352-438-9888",
+  "rating": 4.8,
+  "reviews": 32,
+  "owner": "Mike",
+  "kicker": "Lawn care in Belleview",
+  "headline": "Overgrown beds? Mike's squad brings the yard back.",
+  "sub": "Mowing, bed weeding, bush shaping, fresh mulch and even gutters. Mike sends before and after photos, so you see the work even when you are not there.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn service",
+      "text": "Scheduled, thorough lawn care with good equipment."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Overgrown yard cleanups",
+      "text": "Overgrown lawns and beds cleaned up in one visit."
+    },
+    {
+      "key": "trim",
+      "chip": "Bushes",
+      "title": "Bush shaping",
+      "text": "Bushes and beds trimmed, after a quick talk about what you want."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Weeding and mulch",
+      "text": "Beds weeded and fresh mulch put down."
+    },
+    {
+      "key": "gutters",
+      "chip": "Gutters",
+      "title": "Gutter cleaning",
+      "text": "Gutters cleaned out while the crew is there.",
+      "layer": "cleanup"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I asked Mike to weed the beds, shape the bushes, put mulch down and clean the gutters. Mike’s team did a beautiful job in making the yard look great again."
+    },
+    {
+      "text": "I am remote to my dad’s house and Mike sent me pictures so that I could see the before and after and what a great job."
+    },
+    {
+      "text": "For the past two years, they have gone above and beyond, delivering reliable, thorough, and high-quality work every time."
+    }
+  ],
+  "about_title": "Mike and the Lawn Squad",
+  "about": [
+    "Mike talks with you first, then his team does the work and sends photos of the before and after.",
+    "Families who look after a parent's yard from far away say that is what sold them."
+  ],
+  "big_number": "32",
+  "big_number_label": "Google reviews, rated 4.8",
+  "email": "lawnsquadlawncare@gmail.com"
+}

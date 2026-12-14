@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "williams-total-lawn-care",
+  "template": "b",
+  "source": "Google Maps: lawn care in Marianna, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory listings",
+  "name": "Williams Total Lawn Care, LLC",
+  "brand": "Williams Total Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Monticello",
+  "zip": "32344",
+  "area": "Monticello and Jefferson County",
+  "address": "3566 S Jefferson Hwy, Monticello, FL 32344",
+  "phone": "850-524-0126",
+  "rating": 5.0,
+  "reviews": 25,
+  "owner": "David",
+  "kicker": "Lawn care in Monticello",
+  "headline": "A quote the same evening. A lawn on schedule after.",
+  "sub": "David Williams mows and edges yards around Monticello, big lots included. He answers calls and texts, shows up on time and keeps to the schedule.",
+  "services_lede": "Small business lawn care for Monticello and Jefferson County.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing",
+      "text": "Yards up to an acre and more, mowed on a steady schedule."
+    },
+    {
+      "key": "trim",
+      "chip": "Edges",
+      "title": "Edging and weed eating",
+      "text": "Edges weed eaten clean before every mow."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Messy yard cleanups",
+      "text": "Yards left a mess by the last owner brought back."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "David gets out there and weed eats the edges then comes in and mows the yard. He keeps it on great schedule and sticks to it."
+    },
+    {
+      "text": "We called Williams Total Lawn Care for a quote and Mr. Williams arrived to the property in 45 minutes and we had a quote (reasonable rates) that evening!"
+    },
+    {
+      "text": "Mr. David Williams was responsive to all my calls and txt's. Arrived on time and he kept his word."
+    }
+  ],
+  "about_title": "David Williams",
+  "about": [
+    "Williams Total Lawn Care is David's small business in Monticello.",
+    "He gives a heads up before he comes, so you can put the dogs up."
+  ],
+  "big_number": "25",
+  "big_number_label": "five-star reviews on Google",
+  "email": "miami123.dw@gmail.com"
+}

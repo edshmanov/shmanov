@@ -1,0 +1,80 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "mikes-landscaping-marianna",
+  "template": "c",
+  "source": "Google Maps: lawn care in Marianna, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory listings",
+  "name": "Mike’s Landscaping & Maintenance Services",
+  "brand": "Mike's Landscaping",
+  "tagline": "Landscaping & Maintenance",
+  "city": "Marianna",
+  "zip": "32446",
+  "area": "Marianna",
+  "address": "4171 Baltzell St, Marianna, FL 32446",
+  "phone": "850-557-2370",
+  "rating": 4.9,
+  "reviews": 54,
+  "owner": "Mike",
+  "kicker": "Landscaping and lawn care in Marianna",
+  "headline": "Mike's crew cuts it the very next day.",
+  "sub": "Lawn care, yard cleanups, flower beds, bush and palm trimming and yard leveling around Marianna. Fast replies, and the yard left clean and blown off.",
+  "services_lede": "One crew for homes and businesses around Marianna.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Reliable, consistent mowing that pays attention to every detail."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard and property line cleanups",
+      "text": "Overgrown yards and property lines cleared and cleaned up."
+    },
+    {
+      "key": "trim",
+      "chip": "Bushes and palms",
+      "title": "Bush and palm trimming",
+      "text": "Bushes shaped and palms trimmed the way you asked."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds and landscaping",
+      "text": "New beds and landscaping projects, with ideas if you want them."
+    },
+    {
+      "key": "level",
+      "chip": "Yard leveling",
+      "title": "Yard leveling",
+      "text": "Holes and divots filled and leveled so the yard is safe to walk.",
+      "layer": "sod"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Mike did a fantastic job clearing my property line and cleaning up my yard! He went above and beyond my expectations. He was fast to respond when I contacted him about my yard and cut it the very next day!"
+    },
+    {
+      "text": "We've never had a lawn company care as much as Mike’s Landscaping and Maintenance!"
+    },
+    {
+      "text": "Mike's landscaping did an excellent job on my flower bed. I would recommend them to anybody."
+    }
+  ],
+  "about_title": "Mike and his crew",
+  "about": [
+    "Customers say Mike listens to what you want, makes suggestions and then does what you ask.",
+    "They also say he shows up when he said he would and leaves everything clean."
+  ],
+  "big_number": "54",
+  "big_number_label": "Google reviews, rated 4.9",
+  "email": "mikemaintenancee@gmail.com"
+}

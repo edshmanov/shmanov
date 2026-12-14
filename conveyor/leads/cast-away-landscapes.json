@@ -1,0 +1,79 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "cast-away-landscapes",
+  "template": "b",
+  "source": "Google Maps: lawn care in Fort Walton Beach, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory listings",
+  "name": "Cast Away Landscapes LLC",
+  "brand": "Cast Away Landscapes",
+  "tagline": "Lawn & Landscape",
+  "city": "Fort Walton Beach",
+  "zip": "32548",
+  "area": "Fort Walton Beach",
+  "address": "108 3rd Ave SW, Fort Walton Beach, FL 32548",
+  "phone": "850-368-1607",
+  "rating": 5.0,
+  "reviews": 34,
+  "owner": "Danny",
+  "kicker": "Lawn and landscape care in Fort Walton Beach",
+  "headline": "Danny's family crew keeps Fort Walton Beach yards sharp.",
+  "sub": "Mowing, edging, leaf cleanups, fresh pine straw, sprinkler fixes and new landscaping. A family owned crew that pays attention to the small details.",
+  "services_lede": "One family crew for the whole yard, from weekly mowing to a new landscape.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Weekly lawn care that leaves the yard clean and sharp."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaf cleanups",
+      "title": "Leaf and yard cleanups",
+      "text": "Oak leaves, blooms and debris cleared out and hauled away."
+    },
+    {
+      "key": "mulch",
+      "chip": "Pine straw",
+      "title": "Pine straw and beds",
+      "text": "Fresh pine straw, weeded beds and clean edges."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler repairs",
+      "text": "Broken heads fixed and sprinkler heads moved where they need to be."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "From the plan to the install, then the weekly care after."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Danny and his team did an awesome job on our yard. They handled leaf removal, fresh pine straw, mowing, and edging, and everything looked clean and sharp when they finished."
+    },
+    {
+      "text": "Cast Away did a great job with our irrigation system we had multiple issues. Cast Away fixed them so fast."
+    },
+    {
+      "text": "Danny helped with everything from the planning to the execution and installation to the weekly care of my lawn."
+    }
+  ],
+  "about_title": "Danny and Courtney",
+  "about": [
+    "Cast Away Landscapes is a family owned business. Customers know Danny and Courtney by name.",
+    "They say the crew communicates well, shows up on time and notices the details others miss."
+  ],
+  "big_number": "34",
+  "big_number_label": "five-star reviews on Google",
+  "email": "castawaylandscapesllc@gmail.com"
+}

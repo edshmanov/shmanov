@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-14",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-14",
+  "state": "FL",
+  "facebook": true,
+  "slug": "nassau-premier-lawn-care",
+  "template": "b",
+  "source": "Google Maps: lawn care in Fernandina Beach, FL",
+  "website_check": "Maps shows no website (Add website); web search finds only directory listings",
+  "name": "Nassau Premier Lawn Care",
+  "brand": "Nassau Premier Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Yulee",
+  "zip": "32097",
+  "area": "Yulee and Nassau County",
+  "address": "97041 Overton Ct, Yulee, FL 32097",
+  "phone": "904-424-2409",
+  "rating": 5.0,
+  "reviews": 15,
+  "owner": "Dustin",
+  "kicker": "Lawn care in Yulee and Nassau County",
+  "headline": "Your lawn, handled. You don't even have to be home.",
+  "sub": "Dustin mows and keeps Nassau County lawns on a schedule that changes with the seasons. He answers the phone, pays attention to detail and keeps prices fair.",
+  "services_lede": "Regular lawn care around Yulee and Nassau County.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Close attention to detail on every visit."
+    },
+    {
+      "key": "fert",
+      "chip": "Seasonal schedule",
+      "title": "A schedule that fits the season",
+      "text": "Dustin decides how often your lawn needs a visit as the seasons change.",
+      "layer": "mow"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard care",
+      "title": "Yard care while you are away",
+      "text": "No need to be home. Your yard gets done and stays done."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Dustin takes care of our lawn so we don't have to. He's super flexible and determines how often your lawn needs service in the different seasons so we don't have to worry about how often we need to call him."
+    },
+    {
+      "text": "We don’t have to be home for him to come do the yard, he’s always accessible, you call him and he always answer."
+    },
+    {
+      "text": "He's responsive, diligent and courteous - and all of this in a fair price."
+    }
+  ],
+  "about_title": "Dustin",
+  "about": [
+    "Nassau Premier Lawn Care is Dustin's business. Customers say he picks up when they call.",
+    "Some have used him for years and say they would not use anyone else."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google",
+  "email": "nassaupremierlawncare@gmail.com"
+}
