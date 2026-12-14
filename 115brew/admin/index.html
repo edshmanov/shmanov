@@ -343,12 +343,17 @@
   }
   function saveOrder(body, okText, btn){
     var msg = $('oMsg'); msg.hidden = true;
-    if (btn) btn.disabled = true;
+    var label = btn ? btn.textContent : '';
+    if (btn){ btn.disabled = true; btn.textContent = 'Saving…'; }
     return call(body).then(function(d){
       if (d && d.ok){ show(d); msg.className='toast good'; msg.textContent=okText; msg.hidden=false; $('oEdit').hidden = true; }
       else { msg.className='toast bad'; msg.textContent=errText(d); msg.hidden=false; }
     }).catch(function(){ msg.className='toast bad'; msg.textContent=errText(); msg.hidden=false; })
-      .then(function(){ if (btn) btn.disabled = false; });
+      .then(function(){
+        if (!btn) return;
+        btn.disabled = false;
+        btn.textContent = btn.id === 'oToggle' ? (ord && ord.live ? 'Stop taking orders' : 'Take orders again') : label;
+      });
   }
   $('oEditBtn').addEventListener('click', function(){ $('oEdit').hidden = !$('oEdit').hidden; if (!$('oEdit').hidden) $('eTitle').focus(); });
   $('oToggle').addEventListener('click', function(){
