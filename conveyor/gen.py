@@ -159,7 +159,7 @@ def build(lead_path):
             x["photo_id"] = next((c for c in pool if c not in used), x["photo_id"])
         used.add(x["photo_id"])
         x["photo"] = uimg(x["photo_id"], 800)
-    hero_id = next((c for c in HERO.get(tpl, HERO["b"])[h % 3:] + HERO.get(tpl, HERO["b"]) if c not in used), HERO["b"][0])
+    hero_id = lead.get("hero") if lead.get("hero") and lead["hero"] not in used else next((c for c in HERO.get(tpl, HERO["b"])[h % 3:] + HERO.get(tpl, HERO["b"]) if c not in used), HERO["b"][0])
     used.add(hero_id)
     crew_id = next((c for c in CREW if c not in used), CREW[0])
 
