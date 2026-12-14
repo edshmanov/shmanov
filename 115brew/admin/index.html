@@ -79,6 +79,16 @@
   .login img{width:84px;height:84px;border-radius:50%;margin:0 auto 14px;display:block}
   .login input{text-align:center;font-size:26px;letter-spacing:.3em}
   footer{color:var(--muted);font-size:13px;text-align:center;padding:24px 0 40px}
+  .ohead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .pill{flex:none;font-size:13px;font-weight:700;border-radius:999px;padding:5px 11px;background:#EEF7F0;color:#1E5536;border:1px solid #B9D9C3}
+  .pill.off{background:#fff;color:var(--muted);border-color:var(--line)}
+  .prep{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+  .prep li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:600}
+  .prep li small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+  .prep li b{font:400 28px/1 var(--display)}
+  .check{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--ink)}
+  .check input{width:22px;height:22px;min-height:0;padding:0;accent-color:var(--ink)}
+  .warn{border-color:var(--bad);color:var(--bad)}
 </style>
 </head>
 <body>
@@ -95,7 +105,7 @@
   <form class="login" id="login" autocomplete="on">
     <img src="../img/logo.jpg" alt="">
     <h1 style="margin-top:0">Owner page</h1>
-    <p class="sub">Enter your PIN to post stops and see sign-ups and bookings.</p>
+    <p class="sub">Enter your PIN to post stops and see pre-orders, sign-ups and bookings.</p>
     <input type="text" name="username" value="115brew" autocomplete="username" hidden>
     <div class="grid">
       <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" aria-label="PIN">
@@ -106,7 +116,7 @@
 
   <main id="app" hidden>
     <h1>Hi Jozie &amp; Jalyne</h1>
-    <p class="sub">Post where the truck will be. It shows on the website right away.</p>
+    <p class="sub">Post where the truck will be and check your pre-orders. Changes show on the website right away.</p>
 
     <form class="card grid" id="stopForm" novalidate>
       <h2 style="margin:0">Post a stop</h2>
@@ -134,6 +144,36 @@
       <button class="btn btn-dark" type="submit" id="postBtn">Post stop</button>
       <div class="toast" id="postMsg" hidden></div>
     </form>
+
+    <section class="card" id="orderCard" hidden>
+      <div class="ohead"><h2 style="margin:0">Pre-orders</h2><span class="pill" id="oState"></span></div>
+      <p class="sub" id="oSum" style="margin:6px 0 16px"></p>
+      <div class="big" id="oCount">0</div>
+      <p class="sub" style="margin:4px 0 16px" id="oCountLabel">ordered so far</p>
+      <div id="oPrepWrap" hidden>
+        <div class="hint" style="font-weight:600;margin-bottom:6px">To make</div>
+        <ul class="prep" id="oPrep"></ul>
+      </div>
+      <div class="hint" style="font-weight:600;margin:18px 0 6px">Orders, newest first</div>
+      <div id="oList"></div>
+      <div class="two" style="margin-top:16px">
+        <button class="btn btn-line" type="button" id="oToggle">Stop taking orders</button>
+        <button class="btn btn-line" type="button" id="oEditBtn">Edit pre-order</button>
+      </div>
+      <div class="toast" id="oMsg" hidden style="margin-top:12px"></div>
+      <form class="grid" id="oEdit" hidden novalidate style="margin-top:18px">
+        <label>What you're selling<input id="eTitle" placeholder="Half gallon lattes" maxlength="60"></label>
+        <label>Price each, $<input id="ePrice" type="number" inputmode="decimal" min="0" step="0.25" placeholder="20"></label>
+        <label>Flavors <span class="hint">(one per line)</span><textarea id="eFlavors" rows="7"></textarea></label>
+        <label>Milk choices <span class="hint">(comma between, or leave empty)</span><input id="eMilks" placeholder="Whole, Oat"></label>
+        <div class="two"><label>Orders close<input id="eDate" type="date"></label><label>At<input id="eTime" type="time"></label></div>
+        <label>Pickup info <span class="hint">(optional, shows on the site)</span><input id="ePickup" placeholder="Pick up Saturday at Marshal's Motors, 8 to 11 AM" maxlength="200"></label>
+        <label class="check"><input type="checkbox" id="eOpen"> Taking orders</label>
+        <button class="btn btn-dark" type="submit" id="eSave">Save</button>
+        <button class="btn btn-line" type="button" id="eFresh">Start a new pre-order</button>
+        <p class="hint" style="margin:0">A new pre-order starts the list and order numbers over. Past orders are kept, they just leave this page.</p>
+      </form>
+    </section>
 
     <section class="card">
       <h2>Coming up</h2>
@@ -185,6 +225,7 @@
     if (d && d.error==='locked') return 'Too many tries. Wait 10 minutes and try again.';
     if (d && d.error==='times') return 'Closing time has to be after opening time.';
     if (d && d.error==='missing') return 'Add the place and the times.';
+    if (d && d.error==='order') return 'Add what you’re selling, a price and at least one flavor.';
     return 'Something went wrong. Check your connection and try again.';
   }
 
@@ -241,7 +282,105 @@
         '<div class="acts"><a class="btn btn-line" href="tel:'+esc(tel)+'">Call</a><a class="btn btn-line" href="sms:'+esc(tel)+'">Text</a>'+
         (x.email?'<a class="btn btn-line" href="mailto:'+esc(x.email)+'">Email</a>':'')+'</div></div>';
     }).join('');
+
+    if (d.order) showOrder(d.order);
   }
+
+  // ---------- pre-orders ----------
+  var ord = null;
+  function money(n){ n = Number(n)||0; return '$'+(n%1 ? n.toFixed(2) : n); }
+  function nowStamp(){
+    var p = new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour12:false,hour:'2-digit',minute:'2-digit'}).format(new Date()).replace(/^24/,'00');
+    return todayYmd(0)+' '+p;
+  }
+  function niceClose(s){
+    var m = String(s||'').match(/^(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})$/); if (!m) return '';
+    var dt = new Date(+m[1], +m[2]-1, +m[3]);
+    return SHORT[dt.getDay()]+' '+(+m[2])+'/'+(+m[3])+' at '+clock(m[4]);
+  }
+  function sentAt(s){
+    var m = String(s||'').match(/^(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})$/); if (!m) return esc(s);
+    var dt = new Date(+m[1], +m[2]-1, +m[3]);
+    return SHORT[dt.getDay()]+' '+(+m[2])+'/'+(+m[3])+', '+clock(m[4]);
+  }
+  function showOrder(o){
+    ord = o;
+    var c = o.config, card = $('orderCard');
+    card.hidden = false;
+    // while orders are coming in, this card goes to the top
+    if (o.live) $('stopForm').parentNode.insertBefore(card, $('stopForm'));
+    else $('app').appendChild(card);
+    $('oState').textContent = o.live ? 'Taking orders' : 'Closed';
+    $('oState').className = 'pill' + (o.live ? '' : ' off');
+    $('oSum').textContent = c.title+' · '+money(c.price)+' each'+(c.closes ? (o.live ? ' · closes ' : ' · closed ')+niceClose(c.closes) : '');
+    $('oCount').textContent = o.count;
+    $('oCountLabel').textContent = 'ordered so far'+(o.money ? ' · '+money(o.money) : '');
+    $('oPrepWrap').hidden = !o.prep.length;
+    $('oPrep').innerHTML = o.prep.map(function(p){
+      var milks = Object.keys(p.milks||{}).map(function(m){ return p.milks[m]+' '+esc(m).toLowerCase(); }).join(', ');
+      return '<li><span>'+esc(p.flavor)+(milks ? '<small>'+milks+'</small>' : '')+'</span><b>'+p.qty+'</b></li>';
+    }).join('');
+    $('oList').innerHTML = !o.orders.length ? '<p class="empty">No orders yet. They show up here the moment someone orders.</p>' : o.orders.map(function(x){
+      var tel = String(x.phone).replace(/[^\d+]/g,'');
+      var lines = (x.items||[]).map(function(it){ return it.qty+' × '+esc(it.flavor)+(it.milk ? ', '+esc(it.milk).toLowerCase()+' milk' : ''); }).join('<br>');
+      return '<div class="book"><h3>#'+esc(x.num)+' '+esc(x.name)+' · '+money(x.total)+'</h3>'+
+        '<p>'+lines+'</p><p>'+esc(x.pay||'')+(x.created ? ' · '+sentAt(x.created) : '')+'</p>'+
+        (x.notes ? '<p>“'+esc(x.notes)+'”</p>' : '')+
+        '<div class="acts"><a class="btn btn-line" href="tel:'+esc(tel)+'">Call</a><a class="btn btn-line" href="sms:'+esc(tel)+'">Text</a></div></div>';
+    }).join('');
+    $('oToggle').textContent = o.live ? 'Stop taking orders' : 'Take orders again';
+    // fill the edit form
+    $('eTitle').value = c.title; $('ePrice').value = c.price; $('eFlavors').value = c.flavors; $('eMilks').value = c.milks;
+    var cl = String(c.closes||'').split(' '); $('eDate').value = cl[0]||''; $('eTime').value = cl[1]||'';
+    $('ePickup').value = c.pickup||''; $('eOpen').checked = !!c.open;
+  }
+  function orderBody(over){
+    var date = $('eDate').value, time = $('eTime').value || '17:00';
+    var b = {action:'saveOrder', title:$('eTitle').value, price:$('ePrice').value, flavors:$('eFlavors').value, milks:$('eMilks').value,
+             closes: date ? date+' '+time : '', pickup:$('ePickup').value, open:$('eOpen').checked};
+    Object.keys(over||{}).forEach(function(k){ b[k] = over[k]; });
+    return b;
+  }
+  function saveOrder(body, okText, btn){
+    var msg = $('oMsg'); msg.hidden = true;
+    if (btn) btn.disabled = true;
+    return call(body).then(function(d){
+      if (d && d.ok){ show(d); msg.className='toast good'; msg.textContent=okText; msg.hidden=false; $('oEdit').hidden = true; }
+      else { msg.className='toast bad'; msg.textContent=errText(d); msg.hidden=false; }
+    }).catch(function(){ msg.className='toast bad'; msg.textContent=errText(); msg.hidden=false; })
+      .then(function(){ if (btn) btn.disabled = false; });
+  }
+  $('oEditBtn').addEventListener('click', function(){ $('oEdit').hidden = !$('oEdit').hidden; if (!$('oEdit').hidden) $('eTitle').focus(); });
+  $('oToggle').addEventListener('click', function(){
+    if (!ord) return;
+    if (ord.live){ $('eOpen').checked = false; saveOrder(orderBody({open:false}), 'Orders are closed. The order form is off the website.', this); return; }
+    // reopening: the closing time must still be ahead
+    var date = $('eDate').value, time = $('eTime').value || '17:00';
+    if (date && date+' '+time <= nowStamp()){
+      $('oEdit').hidden = false; $('eOpen').checked = true; $('eDate').focus();
+      var msg = $('oMsg'); msg.className='toast bad'; msg.textContent='Pick a new closing day and time, then press Save.'; msg.hidden=false;
+      return;
+    }
+    $('eOpen').checked = true; saveOrder(orderBody({open:true}), 'You’re taking orders. The order form is on the website.', this);
+  });
+  $('oEdit').addEventListener('submit', function(e){
+    e.preventDefault();
+    var date = $('eDate').value, time = $('eTime').value || '17:00';
+    if ($('eOpen').checked && date && date+' '+time <= nowStamp()){
+      var msg = $('oMsg'); msg.className='toast bad'; msg.textContent='That closing time already passed. Pick a later one.'; msg.hidden=false; $('eDate').focus(); return;
+    }
+    saveOrder(orderBody(), 'Saved. The website shows it within a minute.', $('eSave'));
+  });
+  $('eFresh').addEventListener('click', function(){
+    var b = this;
+    if (!b.classList.contains('warn')){ b.classList.add('warn'); b.textContent='Tap again to start over'; setTimeout(function(){ b.classList.remove('warn'); b.textContent='Start a new pre-order'; }, 4000); return; }
+    b.classList.remove('warn'); b.textContent='Start a new pre-order';
+    var date = $('eDate').value, time = $('eTime').value || '17:00';
+    if ($('eOpen').checked && date && date+' '+time <= nowStamp()){
+      var msg = $('oMsg'); msg.className='toast bad'; msg.textContent='Pick a closing time for the new pre-order first.'; msg.hidden=false; $('eDate').focus(); return;
+    }
+    saveOrder(orderBody({fresh:true}), 'New pre-order started. The list is empty and ready.', b);
+  });
 
   // tap a saved spot to fill the form
   $('places').addEventListener('click', function(e){

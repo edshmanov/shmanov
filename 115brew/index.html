@@ -212,6 +212,49 @@
   .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:rgba(237,235,231,.97);border-top:1px solid var(--line)}
   .bar .btn{width:100%}
 
+  /* Pre-order: an order slip with a tear line above the total. Only shown while the owners are taking orders. */
+  .order{padding:44px 0 8px}
+  .slip{background:var(--white);border:1.5px solid var(--ink);border-radius:var(--radius);padding:22px 18px 20px;max-width:640px}
+  .slip-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+  .o-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--ink);border-radius:999px;padding:4px 10px}
+  .o-closes{font-size:14px;font-weight:600;color:var(--ok)}
+  .o-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:12px}
+  .o-head h2{font-size:clamp(40px,11vw,60px)}
+  .o-price{font-family:var(--display);font-size:36px;line-height:1;white-space:nowrap;text-align:right}
+  .o-price small{display:block;font-family:var(--text);font-size:13px;color:var(--muted);margin-top:4px}
+  .o-pickup{margin-top:10px;font-weight:600;color:var(--latte)}
+  .o-label{font-size:14px;font-weight:600;color:var(--muted);margin:22px 0 6px}
+  .flavors{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+  .fl{padding:8px 0;border-bottom:1px solid var(--line)}
+  .fl-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px}
+  .fl-name{font-size:17px;font-weight:600;line-height:1.25}
+  .step{display:flex;align-items:center;gap:4px;flex:none}
+  .step button{width:42px;height:42px;padding:0;border-radius:50%;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);font:500 24px/1 var(--text);cursor:pointer;display:grid;place-items:center}
+  .step .plus{background:var(--ink);color:#fff}
+  .step output{min-width:30px;text-align:center;font-family:var(--display);font-size:28px;line-height:1}
+  .fl:not(.has) .minus,.fl:not(.has) output{display:none}
+  .milk{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+  .milk button{border:1.5px solid var(--line);background:var(--white);border-radius:999px;padding:6px 13px;min-height:36px;font:600 14px var(--text);color:var(--muted);cursor:pointer}
+  .milk button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+  .o-fields{display:grid;gap:12px;margin-top:22px}
+  .o-fields label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend{padding:0;margin-bottom:8px;font-size:14px;font-weight:600;color:var(--muted)}
+  .paychips{display:flex;flex-wrap:wrap;gap:8px}
+  .paychips label{position:relative}
+  .paychips input{position:absolute;opacity:0;width:1px;height:1px}
+  .paychips span{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border:1.5px solid var(--line);border-radius:999px;background:var(--white);font-size:15px;font-weight:600;cursor:pointer}
+  .paychips input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+  .paychips input:focus-visible+span{outline:3px solid var(--bulb);outline-offset:2px}
+  .o-total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:22px;padding-top:16px;border-top:2px dashed #C9C1B6}
+  .o-total span{color:var(--muted);font-weight:600}
+  .o-total b{font-family:var(--display);font-weight:400;font-size:42px;line-height:1}
+  .o-wide{width:100%;margin-top:14px}
+  .o-done h3{font-family:var(--text);text-transform:none;letter-spacing:0;font-size:24px;font-weight:700;line-height:1.25;margin-top:14px}
+  .o-lines{list-style:none;margin:14px 0 0;padding:0;border-top:1.5px solid var(--ink)}
+  .o-lines li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .o-lines small{display:block;color:var(--muted);font-size:14px}
+
   @media (min-width:600px){
     .drinks figure{flex-basis:38%}
     .strip figure{flex-basis:40%}
@@ -239,6 +282,8 @@
     .strip{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}
     .strip figure{flex:none}
     .sched-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+    .order{padding:24px 0 16px}
+    .slip{margin:0 auto;padding:30px 32px 28px}
   }
 </style>
 </head>
@@ -253,12 +298,13 @@
       <span class="brand-text"><b>115 BREW</b><span>Coffee truck, Adams County IN</span></span>
     </a>
     <nav class="links" aria-label="Main">
+      <a href="#order" id="navOrder" hidden>Pre-order</a>
       <a href="#schedule">Coming up</a>
       <a href="#menu">Menu</a>
       <a href="#events">Book the truck</a>
       <a href="#about">About</a>
     </nav>
-    <a class="btn btn-dark btn-sm" href="#alerts">Get alerts</a>
+    <a class="btn btn-dark btn-sm" href="#alerts" id="topBtn">Get alerts</a>
   </div>
 </header>
 
@@ -280,6 +326,41 @@
       </div>
     </div>
   </div>
+
+  <section class="order" id="order" hidden>
+    <div class="wrap">
+      <div class="slip">
+        <form id="orderForm" novalidate>
+          <div class="slip-top"><span class="o-tag">Pre-order</span><span class="o-closes" id="oCloses"></span></div>
+          <div class="o-head">
+            <h2 id="oTitle"></h2>
+            <p class="o-price"><span id="oPrice"></span><small>each</small></p>
+          </div>
+          <p class="o-pickup" id="oPickup" hidden></p>
+          <p class="o-label">Pick your flavors</p>
+          <ul class="flavors" id="oFlavors"></ul>
+          <div class="o-fields">
+            <label>Your name<input id="oName" autocomplete="name"></label>
+            <label>Phone<input id="oPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(260) 555-0123"></label>
+            <fieldset id="oPayWrap"><legend>How you'll pay</legend><div class="paychips" id="oPay"></div></fieldset>
+            <label>Note (optional)<textarea id="oNotes" placeholder="Anything we should know"></textarea></label>
+          </div>
+          <div class="hp" aria-hidden="true"><input tabindex="-1" autocomplete="off" id="oWeb"></div>
+          <div class="o-total"><span id="oCount" aria-live="polite">Pick a flavor above</span><b id="oSum">$0</b></div>
+          <p class="err" id="oErr" role="alert" hidden></p>
+          <button class="btn btn-dark o-wide" type="submit" id="oBtn">Place order</button>
+        </form>
+        <div class="o-done" id="oDone" role="status" tabindex="-1" hidden>
+          <div class="slip-top"><span class="o-tag" id="dNum"></span><span class="o-closes">Jozie and Jalyne have it</span></div>
+          <h3 id="dHead"></h3>
+          <ul class="o-lines" id="dLines"></ul>
+          <div class="o-total"><span id="dPay"></span><b id="dSum"></b></div>
+          <p class="fine" style="margin-top:12px">Questions? Call or text <a href="tel:+12603014290">(260) 301-4290</a>.</p>
+          <button type="button" class="btn btn-line o-wide" id="oAgain">Place another order</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="alerts" id="alerts">
     <div class="wrap">
@@ -493,7 +574,7 @@
 
 <div class="bar">
   <a class="btn btn-line" href="#today">Today's spot</a>
-  <a class="btn btn-dark" href="#alerts">Text me stops</a>
+  <a class="btn btn-dark" href="#alerts" id="barBtn">Text me stops</a>
 </div>
 
 <script>
@@ -621,6 +702,121 @@
       .catch(function(){ err.textContent='Something went wrong.'+CALL; err.hidden=false; })
       .then(function(){ btn.disabled=false; btn.textContent='Send request'; });
   });
+
+  // Pre-orders: the section shows up only while the owners are taking orders (set on the owner page)
+  function el(id){ return document.getElementById(id); }
+  function money(n){ n=Number(n)||0; return '$'+(n%1?n.toFixed(2):n); }
+  var O=null, qty={}, milk={};
+  function oCount(){ var c=0; Object.keys(qty).forEach(function(k){ c+=qty[k]; }); return c; }
+  function oUpdate(){
+    var c=oCount(), sum=c*(O?O.price:0);
+    el('oCount').textContent = c ? c+' in your order' : 'Pick a flavor above';
+    el('oSum').textContent = money(sum);
+    el('oBtn').textContent = c ? 'Place order · '+money(sum) : 'Place order';
+  }
+  function oShow(o){
+    O=o; qty={}; milk={};
+    el('oTitle').textContent=o.title;
+    el('oPrice').textContent=money(o.price);
+    el('oCloses').textContent = o.closesText ? 'Orders close '+o.closesText : 'Taking orders now';
+    el('oPickup').hidden=!o.pickup; el('oPickup').textContent = o.pickup ? 'Pickup: '+o.pickup : '';
+    var ul=el('oFlavors'); ul.textContent='';
+    o.flavors.forEach(function(f){
+      var li=document.createElement('li'); li.className='fl';
+      li.innerHTML='<div class="fl-row"><span class="fl-name"></span><div class="step"><button type="button" class="minus">&minus;</button><output>0</output><button type="button" class="plus">+</button></div></div>'+
+        (o.milks.length>1 ? '<div class="milk" role="group" hidden></div>' : '');
+      li.dataset.f=f;
+      li.querySelector('.fl-name').textContent=f;
+      li.querySelector('.minus').setAttribute('aria-label','One less '+f);
+      li.querySelector('.plus').setAttribute('aria-label','Add one '+f);
+      var g=li.querySelector('.milk');
+      if(g){
+        g.setAttribute('aria-label','Milk for '+f);
+        o.milks.forEach(function(m,j){ var b=document.createElement('button'); b.type='button'; b.dataset.m=m; b.textContent=m+' milk'; b.setAttribute('aria-pressed', j===0?'true':'false'); g.appendChild(b); });
+      }
+      ul.appendChild(li);
+    });
+    var pay=el('oPay'); pay.textContent='';
+    o.pay.forEach(function(p){
+      var l=document.createElement('label'), i=document.createElement('input'), s=document.createElement('span');
+      i.type='radio'; i.name='oPay'; i.value=p; s.textContent=p; l.appendChild(i); l.appendChild(s); pay.appendChild(l);
+    });
+    el('oPayWrap').hidden=!o.pay.length;
+    oUpdate();
+    el('order').hidden=false;
+    el('navOrder').hidden=false;
+    el('topBtn').href='#order'; el('topBtn').textContent='Pre-order';
+    el('barBtn').href='#order'; el('barBtn').textContent='Pre-order';
+  }
+  el('oFlavors').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    var li=b.closest('.fl'), f=li.dataset.f;
+    if(b.dataset.m){
+      milk[f]=b.dataset.m;
+      [].forEach.call(li.querySelectorAll('.milk button'),function(x){ x.setAttribute('aria-pressed', x===b?'true':'false'); });
+      return;
+    }
+    var n=(qty[f]||0)+(b.classList.contains('plus')?1:-1);
+    n=Math.max(0,Math.min(20,n));
+    if(n) qty[f]=n; else delete qty[f];
+    li.classList.toggle('has', n>0);
+    li.querySelector('output').textContent=n;
+    var g=li.querySelector('.milk'); if(g) g.hidden=!n;
+    if(!n && b.classList.contains('minus')) li.querySelector('.plus').focus();
+    el('oErr').hidden=true;
+    oUpdate();
+  });
+  function oErr(t){ var e=el('oErr'); e.textContent=t; e.hidden=false; }
+  el('oPay').addEventListener('change',function(){ el('oErr').hidden=true; });
+  el('orderForm').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!O) return;
+    var name=el('oName'), phone=el('oPhone'), btn=el('oBtn');
+    el('oErr').hidden=true;
+    var items=O.flavors.filter(function(f){ return qty[f]>0; }).map(function(f){ return {flavor:f, milk:O.milks.length?(milk[f]||O.milks[0]):'', qty:qty[f]}; });
+    if(!items.length){ oErr('Pick at least one flavor.'); el('oFlavors').querySelector('.plus').focus(); return; }
+    var bad=[]; if(!name.value.trim()) bad.push(name); if(digits(phone.value).length!==10) bad.push(phone);
+    [name,phone].forEach(function(i){ i.setAttribute('aria-invalid', bad.indexOf(i)>-1?'true':'false'); });
+    if(bad.length){ oErr('Add your name and a 10-digit phone number.'); bad[0].focus(); return; }
+    var p=document.querySelector('input[name="oPay"]:checked');
+    if(O.pay.length && !p){ oErr('Choose how you’ll pay.'); el('oPay').querySelector('input').focus(); return; }
+    btn.disabled=true; btn.textContent='Sending…';
+    send({action:'order',name:name.value,phone:phone.value,items:items,pay:p?p.value:'',notes:el('oNotes').value,website:el('oWeb').value})
+      .then(function(d){
+        if(d&&d.ok){ oDone(d, name.value); return; }
+        if(d&&d.error==='closed') oErr('Sorry, pre-orders just closed.'+CALL);
+        else if(d&&d.error==='toomany') oErr('That’s a big order! Please call or text us at (260) 301-4290.');
+        else oErr('Something went wrong.'+CALL);
+      })
+      .catch(function(){ oErr('Something went wrong.'+CALL); })
+      .then(function(){ btn.disabled=false; oUpdate(); });
+  });
+  function oDone(d, name){
+    el('dNum').textContent='Order #'+d.num;
+    el('dHead').textContent='Thanks, '+String(name).trim().split(' ')[0]+'! Your order is in.';
+    var ul=el('dLines'); ul.textContent='';
+    (d.items||[]).forEach(function(it){
+      var li=document.createElement('li'), a=document.createElement('span'), b=document.createElement('span');
+      a.textContent=it.qty+' × '+it.flavor;
+      if(it.milk){ var s=document.createElement('small'); s.textContent=it.milk+' milk'; a.appendChild(s); }
+      b.textContent=money(it.qty*O.price);
+      li.appendChild(a); li.appendChild(b); ul.appendChild(li);
+    });
+    el('dPay').textContent = d.pay ? 'Pay with: '+d.pay : 'Total';
+    el('dSum').textContent = money(d.total);
+    el('orderForm').hidden=true; el('oDone').hidden=false; el('oDone').focus({preventScroll:true});
+    el('order').scrollIntoView({block:'start'});
+  }
+  el('oAgain').addEventListener('click',function(){
+    var keepName=el('oName').value, keepPhone=el('oPhone').value;
+    oShow(O); el('oName').value=keepName; el('oPhone').value=keepPhone; el('oNotes').value='';
+    el('oDone').hidden=true; el('orderForm').hidden=false;
+  });
+  if(API){
+    fetch(API+'?action=order').then(function(r){ return r.json(); })
+      .then(function(d){ if(d&&d.ok&&d.order&&d.order.open&&d.order.flavors&&d.order.flavors.length) oShow(d.order); })
+      .catch(function(){});
+  }
 })();
 </script>
 </body>
