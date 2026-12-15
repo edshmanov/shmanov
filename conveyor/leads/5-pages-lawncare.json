@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "5-pages-lawncare",
+  "template": "c",
+  "source": "Google Maps: lawn service near Pace, FL",
+  "name": "5 Pages' Lawncare LLC",
+  "brand": "5 Pages' Lawncare",
+  "tagline": "Lawn Care",
+  "city": "Pensacola",
+  "zip": "32514",
+  "area": "Pensacola and Pace",
+  "address": "2071 Atwood Dr, Pensacola, FL 32514",
+  "phone": "850-281-2995",
+  "rating": 4.9,
+  "reviews": 29,
+  "owner": "Frank",
+  "email": "5pages.lawncare@gmail.com",
+  "kicker": "Lawn care in Pensacola and Pace",
+  "headline": "The lawn man people keep for years.",
+  "sub": "Frank mows, cleans up and improves yards for homes, rentals and businesses around Pensacola and Pace. Fair rates that stay fair.",
+  "services_lede": "One reliable lawn crew for Pensacola and Pace, from a weekly cut to a full cleanup.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn mowing",
+      "title": "Lawn mowing",
+      "text": "Regular cuts, done with detail and checked twice."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Neglected yards and storm limbs cleared, even before a home sale."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Improvements to the lawn and beds over the years."
+    },
+    {
+      "key": "mow",
+      "chip": "Business lawns",
+      "layer": "mow",
+      "title": "Business properties",
+      "text": "Lawn care for local businesses and rentals too."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "5 Pages' Lawn are has been cutting my lawn for the last 5 years if not longer. Hands down Frank does the absolute best job on my lawn year after year"
+    },
+    {
+      "text": "I’ve been using 5 Pages Landscaping since I moved to Pace 4 years ago.  They are one of the very few reliable people I have worked with here."
+    },
+    {
+      "text": "Takes his time,double and tripled check is work.Very friendly and explained everything he would be doing."
+    }
+  ],
+  "about_title": "Frank, year after year",
+  "about": [
+    "5 Pages' Lawncare works around Pensacola and Pace.",
+    "Many customers have kept Frank for years, for their homes, rentals and businesses."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars on Google"
+}

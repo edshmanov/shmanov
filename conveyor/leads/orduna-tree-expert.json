@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "orduna-tree-expert",
+  "template": "b",
+  "source": "Google Maps: lawn service near LaBelle, FL",
+  "name": "Orduna Tree Expert",
+  "brand": "Orduna Tree Expert",
+  "tagline": "Tree Service",
+  "city": "LaBelle",
+  "zip": "33935",
+  "area": "LaBelle and Hendry County",
+  "address": "1267 Mohawk Ave, LaBelle, FL 33935",
+  "phone": "239-443-0143",
+  "rating": 5.0,
+  "reviews": 55,
+  "owner": "Miguel",
+  "email": "ordunatreeexpert@gmail.com",
+  "kicker": "Tree service in LaBelle",
+  "headline": "Big trees down, yard left clean.",
+  "sub": "Miguel and his crew trim and remove oaks, pines and palms around LaBelle with a bucket truck and a chipper. On time and fairly priced.",
+  "services_lede": "One family tree crew for LaBelle, from one oak to a whole property.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large pines and oaks taken down, even over 70 feet tall."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Tree and palm trimming",
+      "text": "Oaks and palms trimmed with a bucket truck, including hard-to-reach limbs."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Full cleanup",
+      "text": "Logs chipped and the yard cleaned up the same day."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Storm cleanup",
+      "layer": "trees",
+      "title": "Storm cleanup",
+      "text": "Fallen trees cleared off fences and property after a storm."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Miguel and his team were great!  They showed up on time, worked hard for two and a half days and cleaned up about 90 palms and big oaks on my property."
+    },
+    {
+      "text": "The best part about the crew is they keep working until 100% of the job is finished."
+    },
+    {
+      "text": "Quoted a good price, arrived on time, worked quickly and efficiently, and left a clean site."
+    }
+  ],
+  "about_title": "Miguel and his family crew",
+  "about": [
+    "Orduna Tree Expert is based on Mohawk Ave in LaBelle.",
+    "Miguel works alongside his son, and customers often recommend them to friends."
+  ],
+  "big_number": "55",
+  "big_number_label": "five-star Google reviews"
+}

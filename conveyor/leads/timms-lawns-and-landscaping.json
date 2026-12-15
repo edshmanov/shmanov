@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "timms-lawns-and-landscaping",
+  "template": "a",
+  "source": "Google Maps: lawn service near Perry, FL",
+  "name": "Timms Lawns And Landscaping",
+  "brand": "Timms Lawns & Landscaping",
+  "tagline": "Lawns & Landscaping",
+  "city": "Perry",
+  "zip": "32347",
+  "area": "Perry and Taylor County",
+  "address": "310 E Green St, Perry, FL 32347",
+  "phone": "850-296-7454",
+  "rating": 4.6,
+  "reviews": 10,
+  "owner": "Keith",
+  "email": "timmslawnsandlandscaping@gmail.com",
+  "kicker": "Lawn care in Perry",
+  "headline": "Dependable lawn care that shows up when it says.",
+  "sub": "Keith keeps lawns mowed on a schedule and handles mulch, plant beds and pressure washing around Perry. Jobs large and small.",
+  "services_lede": "One local crew for Perry, from a bi-weekly mow to a full yard refresh.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Bi-weekly mowing that does more than expected."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulch and beds",
+      "text": "Old plants pulled out and fresh mulch spread."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Driveways washed clean."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanup",
+      "text": "Overgrown yards brought back from the jungle."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Dependable, honest, punctual, hardworking. Did a great job pulling out plants ,spreading mulch and pressure washing the driveway"
+    },
+    {
+      "text": "Keith was very accommodating, professional and polite. Plus my yard has never looked better…. Great Job."
+    },
+    {
+      "text": "Timms offers reasonable rates for great work. I would definitely recommend him for jobs both large and small."
+    }
+  ],
+  "about_title": "Keith, right here in Perry",
+  "about": [
+    "Timms Lawns And Landscaping is based on E Green St in Perry.",
+    "Customers say Keith communicates well and keeps their property looking its best."
+  ],
+  "big_number": "4.6",
+  "big_number_label": "stars on Google"
+}

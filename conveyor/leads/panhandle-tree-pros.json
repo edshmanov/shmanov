@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "panhandle-tree-pros",
+  "template": "c",
+  "source": "Google Maps: lawn service near Chipley, FL",
+  "name": "Panhandle Tree Pros LLC",
+  "brand": "Panhandle Tree Pros",
+  "tagline": "Tree Service",
+  "city": "Chipley",
+  "zip": "32428",
+  "area": "Chipley and Washington County",
+  "address": "1836 Hagar Ave, Chipley, FL 32428",
+  "phone": "850-851-5297",
+  "rating": 5.0,
+  "reviews": 29,
+  "owner": "Nathan",
+  "email": "panhandletreepros@gmail.com",
+  "kicker": "Tree service in Chipley",
+  "headline": "Local, family owned, and meticulous.",
+  "sub": "Nathan and his crew trim palms, remove trees and stumps, and clean up after storms around Chipley. On time, insured, fair price.",
+  "services_lede": "One local tree crew for Chipley, from a canary palm to storm damage.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Uprooted and unwanted trees taken down without damage to the property."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Tree and palm trimming",
+      "text": "Limbs cut and palms trimmed, faster than you'd think."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump removal",
+      "title": "Stump removal",
+      "text": "Stumps ground out and the area left clean."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Storm cleanup",
+      "layer": "trees",
+      "title": "Storm cleanup",
+      "text": "Help clearing up after hurricanes and storms."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Nate has been taking care of our canary palm for 5 years now. When we call he always fits us in within a few days."
+    },
+    {
+      "text": "Excellent communications up front on scope of work and competitive pricing. Arrived early and completed all work ahead of schedule. Insured and highly recommend."
+    },
+    {
+      "text": "Nathan does what he says he’s going to do, he’s meticulous with his work and he’s very hard working! Plus he’s local and it’s a family owned business!!"
+    }
+  ],
+  "about_title": "Nathan and his family crew",
+  "about": [
+    "Panhandle Tree Pros is a family owned business on Hagar Ave in Chipley.",
+    "Some customers have trusted Nathan with their trees for years."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google"
+}

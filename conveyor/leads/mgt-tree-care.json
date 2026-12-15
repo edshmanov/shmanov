@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "mgt-tree-care",
+  "template": "c",
+  "source": "Google Maps: lawn service near Starke, FL",
+  "name": "MGT Tree Care",
+  "brand": "MGT Tree Care",
+  "tagline": "Tree Care",
+  "city": "Starke",
+  "zip": "32091",
+  "area": "Starke and Bradford County",
+  "address": "17706 NE 28th Ave, Starke, FL 32091",
+  "phone": "904-838-4353",
+  "rating": 5.0,
+  "reviews": 15,
+  "email": "mgttreecare@gmail.com",
+  "kicker": "Tree care in Starke",
+  "headline": "Father and son tree care, done clean.",
+  "sub": "Tree removal, trimming, palm pruning and stump removal around Starke. Fair prices, and the yard raked and blown clean after.",
+  "services_lede": "A father-and-son tree crew for Starke, from palms to old oaks.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead and downed trees taken down and cleaned up fast."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Tree and palm trimming",
+      "text": "Oaks pruned and palms trimmed, with every trimming picked up."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump removal",
+      "layer": "cleanup",
+      "title": "Stump removal",
+      "text": "Stumps taken out so the yard is usable again."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They trimmed my palms and did a perfect job. They cleaned everything up. I'm talking picked up all the trimmings,  raked, and used the leaf blower."
+    },
+    {
+      "text": "Father and son run the company. Both very professional with awesome customer service."
+    },
+    {
+      "text": "This is who you want to call if you need a tree cut. They're a clean, honest, intelligent group that treats the land and structures around them with the utmost respect."
+    }
+  ],
+  "about_title": "A father and son crew",
+  "about": [
+    "MGT Tree Care is run by a father and son out of Starke.",
+    "Customers come back again and again, and many were sent by a friend."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google"
+}

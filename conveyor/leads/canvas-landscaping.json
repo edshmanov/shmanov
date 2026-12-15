@@ -1,0 +1,79 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "canvas-landscaping",
+  "template": "b",
+  "source": "Google Maps: lawn service near Starke, FL",
+  "name": "Canvas Landscaping",
+  "brand": "Canvas Landscaping",
+  "tagline": "Landscaping",
+  "city": "Starke",
+  "zip": "32091",
+  "area": "Starke and Bradford County",
+  "address": "819 W Pratt St, Starke, FL 32091",
+  "phone": "904-327-8507",
+  "rating": 4.6,
+  "reviews": 29,
+  "owner": "Chad",
+  "email": "canvaslandscapingdesign@gmail.com",
+  "kicker": "Landscaping in Starke",
+  "headline": "A family crew with a vision for your yard.",
+  "sub": "Chad and his crew design new landscaping, lay fresh sod, prune and keep lawns looking good around Starke. Free estimates.",
+  "services_lede": "One family-run crew for the whole yard, from a new design to the weekly mow.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Landscape design",
+      "title": "Landscape design",
+      "text": "Ideas and a plan for the yard, and the work to make it happen."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod installation",
+      "text": "Help picking the right grass, and fresh sod laid on the day."
+    },
+    {
+      "key": "trim",
+      "chip": "Pruning",
+      "title": "Trimming and pruning",
+      "text": "Overgrown shrubs and bushes cut back, with tips to keep them healthy."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Regular care for the grass between bigger projects."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation repair",
+      "text": "Leaks found and fixed in a timely manner."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Chad was great, did an awesome job trimming and pruning an out of control rose bush.  Looks beautiful now!"
+    },
+    {
+      "text": "Absolutely love this family owned company. Very trustworthy and helpful throughout the entire process of the transitioning of our ratty lawn to a beautiful Florida oasis."
+    },
+    {
+      "text": "Canvas landscape was great, professional gave me excellent advice on how to handle my landscaping project.  Outstanding customer service."
+    }
+  ],
+  "about_title": "Family owned in Starke",
+  "about": [
+    "Canvas Landscaping is a family-run crew on W Pratt St in Starke.",
+    "Customers say Chad explains the work and how to care for the yard between visits."
+  ],
+  "big_number": "4.6",
+  "big_number_label": "stars on Google"
+}

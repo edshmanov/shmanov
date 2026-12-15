@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-15",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-15",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "live-oak-lawn-care-chipley",
+  "template": "b",
+  "source": "Google Maps: lawn service near Chipley, FL",
+  "name": "Live Oak Lawn Care & Landscaping LLC",
+  "brand": "Live Oak Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Chipley",
+  "zip": "32428",
+  "area": "Chipley and Washington County",
+  "address": "2186 Bonnett Pond Rd, Chipley, FL 32428",
+  "phone": "850-703-9649",
+  "rating": 5.0,
+  "reviews": 11,
+  "owner": "Dillon",
+  "email": "liveoaklawnlandscaping@gmail.com",
+  "kicker": "Lawn care in Chipley",
+  "headline": "They show up and do what they say.",
+  "sub": "Dillon and his crew mow, weedeat and clear overgrown fence lines for homes and businesses around Chipley. Affordable and on time.",
+  "services_lede": "One local crew for Chipley homes and businesses, all season long.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn mowing",
+      "text": "Fast, clean mowing all season, always on time."
+    },
+    {
+      "key": "trim",
+      "chip": "Weedeating",
+      "title": "Weedeating and edging",
+      "text": "Every edge and corner cut back."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Fence clearing",
+      "title": "Overgrown cleanup",
+      "text": "Overgrown fence lines and yards cleared all the way around."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree work",
+      "title": "Small tree jobs",
+      "text": "A tree taken care of while they're out."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Live Oak Lawn Care and Landscaping does a phenomenal job at an affordable price. Dillon and his crew are professional and efficient"
+    },
+    {
+      "text": "Live Oak Lawn Care took care of my yard all season last year. Couldn’t ask for better people. Fantastic work! Always on time. Great pricing!"
+    },
+    {
+      "text": "They’ve been amazing show up when they say they’re going to they do exactly what they say they’re going to do"
+    }
+  ],
+  "about_title": "Dillon and his crew",
+  "about": [
+    "Live Oak Lawn Care & Landscaping is based on Bonnett Pond Rd in Chipley.",
+    "They care for homes and local businesses around town."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google"
+}
