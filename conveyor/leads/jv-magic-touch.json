@@ -1,0 +1,80 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "jv-magic-touch",
+  "template": "b",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Tarpon Springs, FL",
+  "name": "JV Magic Touch Inc. Landscape Services",
+  "brand": "JV Magic Touch",
+  "tagline": "Landscape Services",
+  "city": "Holiday",
+  "zip": "34691",
+  "area": "Holiday, Tarpon Springs and Pasco County",
+  "address": "2118 Hoyle Dr, Holiday, FL 34691",
+  "phone": "727-645-3557",
+  "rating": 4.7,
+  "reviews": 63,
+  "owner": "Joel",
+  "email": "jvmagictouch@gmail.com",
+  "kicker": "Landscaping in Holiday",
+  "headline": "Bare yards and storm messes, turned green again.",
+  "sub": "Joel and his crew lay St. Augustine sod, build rock gardens, plant palms and shrubs, remove trees and keep lawns on monthly maintenance around Holiday.",
+  "services_lede": "From a one-time rescue to monthly upkeep, one crew does it all.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "St. Augustine sod",
+      "text": "Bare backyards made green again in about a week."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape design",
+      "text": "Front-yard designs, rock gardens and new shrubs."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree work",
+      "title": "Tree and stump removal",
+      "text": "Storm-downed trees removed and stumps taken out."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler repair",
+      "text": "Sprinkler systems repaired and reconfigured."
+    },
+    {
+      "key": "mow",
+      "chip": "Maintenance",
+      "title": "Monthly lawn maintenance",
+      "text": "Regular mowing and upkeep, planned with you."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Joel and his team came out and layed down St Augustin sod, made me a river rock garden and put down mulch for my gardenia bush. It looks amazing and better than I imagined."
+    },
+    {
+      "text": "Post Hurricane all landscaping was gone, the yard was a mess. Gave us an opportunity to redesign it, make it Key West like."
+    },
+    {
+      "text": "We hired Joel for our monthly maintenance of our lawn. Since then we have had him and his team do some additional landscaping projects."
+    }
+  ],
+  "about_title": "Joel, based in Holiday",
+  "about": [
+    "JV Magic Touch works out of Hoyle Dr in Holiday.",
+    "Customers say Joel returns calls right away, comes when he says he will and leaves everything clean."
+  ],
+  "big_number": "63",
+  "big_number_label": "Google reviews, 4.7 stars",
+  "hero": "1764969370921-7c8df49171cd"
+}

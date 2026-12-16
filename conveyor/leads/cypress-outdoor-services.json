@@ -1,0 +1,80 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "cypress-outdoor-services",
+  "template": "b",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Winter Garden, FL",
+  "name": "Cypress Outdoor Services Inc",
+  "brand": "Cypress Outdoor Services",
+  "tagline": "Landscaping",
+  "city": "Winter Garden",
+  "zip": "34787",
+  "area": "Winter Garden and West Orange County",
+  "address": "733 S Woodland St, Winter Garden, FL 34787",
+  "phone": "321-310-4533",
+  "rating": 4.9,
+  "reviews": 54,
+  "owner": "Angel",
+  "email": "cypressoutdoorservices@hotmail.com",
+  "kicker": "Landscaping in Winter Garden",
+  "headline": "Backyards rebuilt from the ground up.",
+  "sub": "Angel and his crew lay sod, install irrigation, plant palms and trees, and finish beds with rock and mulch around Winter Garden. A lot of their work comes right after a new pool goes in.",
+  "services_lede": "One crew for the whole yard, from the first pallet of sod to the last palm.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod for the whole yard, including around a new pool."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape design and install",
+      "text": "Plants picked to match what you want, laid out with you."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation",
+      "text": "Sprinkler systems installed with the new lawn and beds."
+    },
+    {
+      "key": "trees",
+      "chip": "Palms and trees",
+      "title": "Palms and trees",
+      "text": "Trees and palms planted, and existing palms trimmed."
+    },
+    {
+      "key": "mulch",
+      "chip": "Rock and mulch",
+      "title": "Rock and mulch",
+      "text": "Rock and mulch beds that finish the yard."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Angel and his team were great to work with! They were able to transform our backyard into exactly what we were looking for. They were prompt, efficient, and hardworking."
+    },
+    {
+      "text": "From the beginning, Angel was easy to talk to, really listened to what I wanted, and made sure the final result matched my vision."
+    },
+    {
+      "text": "Angel has done an amazing job with several projects in my house. I highly recommend him and his team. They are very hard workers and fast."
+    }
+  ],
+  "about_title": "Angel, based in Winter Garden",
+  "about": [
+    "Cypress Outdoor Services works out of S Woodland St in Winter Garden.",
+    "Customers say Angel listens first, stays in touch through the job and brings a hardworking crew."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 54 Google reviews",
+  "hero": "1734303023491-db8037a21f09"
+}

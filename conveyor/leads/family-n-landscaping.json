@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "family-n-landscaping",
+  "template": "c",
+  "facebook": true,
+  "source": "Google Maps: lawn care near St. Cloud, FL",
+  "name": "Family N Landscaping & More",
+  "brand": "Family N Landscaping",
+  "tagline": "Landscaping & More",
+  "city": "St. Cloud",
+  "zip": "34771",
+  "area": "St. Cloud and Osceola County",
+  "address": "5132 Foxtail Fern Wy, St Cloud, FL 34771",
+  "phone": "407-693-4076",
+  "email": "familynlandscaping@gmail.com",
+  "rating": 4.6,
+  "reviews": 22,
+  "kicker": "Lawn care in St. Cloud",
+  "headline": "A family crew that shows up the same day.",
+  "sub": "Family N Landscaping keeps lawns and front gardens looking great around St. Cloud, on time and cleaned up after.",
+  "services_lede": "Lawn care and garden work from a punctual family crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "A lawn that looks great after every visit."
+    },
+    {
+      "key": "design",
+      "chip": "Gardens",
+      "title": "Front gardens",
+      "text": "Gardens turned right side up again."
+    },
+    {
+      "key": "fert",
+      "chip": "Grass advice",
+      "title": "Healthy grass",
+      "text": "Advice to keep your grass in good condition."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Cleanup",
+      "text": "Everything cleaned up before they leave."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He does an excellent job every time. He’s reliable, professional, pays attention to detail, and always leaves my lawn looking great. It’s hard to find someone this dependable."
+    },
+    {
+      "text": "Family Landscaping did an amazing job on my yards, beyond professional service everything was on time and they cleaned up everything after."
+    },
+    {
+      "text": "Great service ,the same day I call for an estimate the same day went to my house"
+    }
+  ],
+  "about_title": "Family-run in St. Cloud",
+  "about": [
+    "Family N Landscaping & More is based on Foxtail Fern Wy in St. Cloud.",
+    "Customers say the crew is punctual, professional and affordable."
+  ],
+  "big_number": "22",
+  "big_number_label": "Google reviews",
+  "hero": "1792716543476-0758eee6f6b8"
+}

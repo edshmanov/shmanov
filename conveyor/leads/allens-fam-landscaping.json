@@ -1,0 +1,79 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "allens-fam-landscaping",
+  "template": "a",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Destin, FL",
+  "name": "ALLEN'S FAM LANDSCAPING",
+  "brand": "Allen's Fam Landscaping",
+  "tagline": "Landscaping",
+  "city": "Destin",
+  "zip": "32541",
+  "area": "Destin",
+  "address": "127 Harbor Blvd Ste 10, Destin, FL 32541",
+  "phone": "850-499-9196",
+  "rating": 5.0,
+  "reviews": 10,
+  "owner": "Chris",
+  "email": "aflandscaping850@gmail.com",
+  "kicker": "Landscaping in Destin",
+  "headline": "Drains, sod and sprinklers, done right.",
+  "sub": "Chris and his crew put in French drains and new sod, fix sprinkler systems, remulch beds and keep yards up around Destin.",
+  "services_lede": "Yard care and fixes from one family crew.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "New sod",
+      "text": "New sod laid fast and professionally."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Drains and sprinklers",
+      "title": "French drains and sprinklers",
+      "text": "French drains installed and sprinkler systems fixed."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Remulching",
+      "text": "Front yards remulched and looking great."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming and debris",
+      "text": "Tree trimming and debris removal."
+    },
+    {
+      "key": "mow",
+      "chip": "Yard care",
+      "title": "Ongoing yard care",
+      "text": "Homes and rentals kept up for years."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "We needed French, drains and new sod, and our sprinkler system needed to be fixed. He did it all!! Im so greatful for Chris and his crew."
+    },
+    {
+      "text": "Chris has been taking care of the yards at our personal residence, a rental property and my Mom’s house for years."
+    },
+    {
+      "text": "Chris was very personable and professional from the beginning. He listened well to my landscape vision"
+    }
+  ],
+  "about_title": "Chris, based in Destin",
+  "about": [
+    "Allen's Fam Landscaping works out of Harbor Blvd in Destin.",
+    "Customers say Chris listens, keeps in touch and starts jobs quickly."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google"
+}

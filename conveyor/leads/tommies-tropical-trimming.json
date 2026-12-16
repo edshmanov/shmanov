@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "tommies-tropical-trimming",
+  "template": "b",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Panama City Beach, FL",
+  "name": "Tommie's Tropical Trimming LLC",
+  "brand": "Tommie's Tropical Trimming",
+  "tagline": "Lawn Care & Trimming",
+  "city": "Panama City Beach",
+  "zip": "32413",
+  "area": "Panama City Beach and Panama City",
+  "address": "644 W Caladium Cir, Panama City Beach, FL 32413",
+  "phone": "817-983-2585",
+  "rating": 5.0,
+  "reviews": 14,
+  "owner": "Tommie",
+  "email": "tommiebell40@yahoo.com",
+  "kicker": "Lawn care in Panama City Beach",
+  "headline": "Weekly mowing and palm trimming, one stop.",
+  "sub": "Tommie mows, weed eats, edges and trims trees and palms for homes and beach properties around Panama City Beach.",
+  "services_lede": "Everything the yard needs from one dependable owner.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Weekly mowing",
+      "text": "Grass cut weekly, with weed eating and edging."
+    },
+    {
+      "key": "trees",
+      "chip": "Palm trimming",
+      "title": "Palm and tree trimming",
+      "text": "Overgrown palms trimmed and the property left clean."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Bed weeding",
+      "title": "Bed weeding",
+      "text": "Beds weeded when you need it."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Mowing, weed eating, edging and Tree trimming- one stop shop for all my Lawncare needs"
+    },
+    {
+      "text": "Tommie has been mowing our lawn since the summer. He's the best we've had. Very dependable and does an absolutely amazing job!"
+    },
+    {
+      "text": "Hired Tommie’s to trim 15-20 overgrown palm trees on my property. They were efficient, worked fast, and left the property clean when finished."
+    }
+  ],
+  "about_title": "Tommie, right here in Panama City Beach",
+  "about": [
+    "Tommie's Tropical Trimming is based on W Caladium Cir in Panama City Beach.",
+    "Customers say Tommie comes when he says he will and keeps prices fair."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google",
+  "hero": "1642541744624-7a2a89545a32"
+}

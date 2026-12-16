@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "campbells-lawn-service",
+  "template": "a",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Panama City Beach, FL",
+  "name": "Campbell's Lawn Service LLC",
+  "brand": "Campbell's Lawn Service",
+  "tagline": "Lawn Service",
+  "city": "Panama City Beach",
+  "zip": "32413",
+  "area": "Panama City Beach",
+  "address": "300 Cabana Cay Cir, Panama City Beach, FL 32413",
+  "phone": "850-960-9093",
+  "rating": 5.0,
+  "reviews": 13,
+  "owner": "Dwayne",
+  "email": "campbelldwayne159@gmail.com",
+  "kicker": "Lawn care in Panama City Beach",
+  "headline": "Honest, dependable lawn care for your home.",
+  "sub": "Dwayne mows front and back yards, keeps shrub beds tidy and puts in new grass when it's needed, all around Panama City Beach.",
+  "services_lede": "Reliable, consistent yard care at a fair price.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Front and back yards cut and looking good."
+    },
+    {
+      "key": "mulch",
+      "chip": "Shrub beds",
+      "title": "Shrub bed care",
+      "text": "Shrub beds kept neat and managed."
+    },
+    {
+      "key": "sod",
+      "chip": "New grass",
+      "title": "New grass",
+      "text": "New grass installed when the lawn needs it."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "If you want an honest, reliable and consistent yard and lawn maintenance business and professional you choose this one."
+    },
+    {
+      "text": "Dwayne is a hard worker, listens to what people want, and he’s also a visionary for what will look good for your yard."
+    },
+    {
+      "text": "Very dependable and affordable lawn service including shrub bed management AND new grass installation when needed."
+    }
+  ],
+  "about_title": "Dwayne, right here in Panama City Beach",
+  "about": [
+    "Campbell's Lawn Service is based on Cabana Cay Cir in Panama City Beach.",
+    "Customers describe Dwayne as honest, hardworking and easy to work with."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google"
+}

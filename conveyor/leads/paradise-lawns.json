@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "paradise-lawns",
+  "template": "c",
+  "facebook": true,
+  "source": "Google Maps: lawn care near Panama City, FL",
+  "name": "Paradise Lawns LLC",
+  "brand": "Paradise Lawns",
+  "tagline": "Lawn & Landscape",
+  "city": "Panama City",
+  "zip": "32409",
+  "area": "Panama City and Panama City Beach",
+  "address": "8616 Resota Beach Rd, Panama City, FL 32409",
+  "phone": "850-340-3408",
+  "rating": 5.0,
+  "reviews": 16,
+  "owner": "Brandon",
+  "email": "paradiselawnspcb@gmail.com",
+  "kicker": "Lawn care in Panama City",
+  "headline": "Dependable lawn care, even on beach time.",
+  "sub": "Brandon and his crew handle weekly lawn care, sod, tree and shrub trimming, tree removal and new backyard spaces from Panama City to the beach.",
+  "services_lede": "Lawn care and landscape projects from one crew you can trust with your keys.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Cheerful, efficient visits that leave drives and walks clean."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "St. Augustine sod",
+      "text": "Dirt patches turned into a full lawn."
+    },
+    {
+      "key": "trees",
+      "chip": "Trees and shrubs",
+      "title": "Tree and shrub trimming",
+      "text": "Crepe myrtles, hedges and trees trimmed, or removed."
+    },
+    {
+      "key": "design",
+      "chip": "Backyards",
+      "title": "New backyard spaces",
+      "text": "Backyard projects planned with you, with attention to detail."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "So glad we found Paradise Lawns. Great lawn care, excellent customer service and very dependable! Something that’s so often hard to find when everyone works on beach time here in PCB."
+    },
+    {
+      "text": "Brandon and his crew put down 5 pallets of St. Augustine grass in our backyard. He listened beforehand to our job request and was every bit spot on with the installation."
+    },
+    {
+      "text": "Great service, they came out and game me a quote same day and had the work done that week."
+    }
+  ],
+  "about_title": "Brandon, based in Panama City",
+  "about": [
+    "Paradise Lawns works out of Resota Beach Rd in Panama City.",
+    "Customers say Brandon is on time, honest and asks if anything else needs doing."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google",
+  "hero": "1773427617774-d9ce7493b3d8"
+}

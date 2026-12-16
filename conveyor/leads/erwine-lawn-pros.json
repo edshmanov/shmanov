@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-16",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-16",
+  "state": "FL",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "erwine-lawn-pros",
+  "template": "c",
+  "facebook": true,
+  "source": "Google Maps: lawn care near New Port Richey, FL",
+  "name": "Erwine Lawn Pros LLC",
+  "brand": "Erwine Lawn Pros",
+  "tagline": "Lawn Care",
+  "city": "Port Richey",
+  "zip": "34668",
+  "area": "Port Richey and New Port Richey",
+  "address": "9201 Ledgestone Ln, Port Richey, FL 34668",
+  "phone": "727-505-2965",
+  "rating": 5.0,
+  "reviews": 23,
+  "owner": "Jason",
+  "email": "erwinelawnpros@gmail.com",
+  "kicker": "Lawn care in Port Richey",
+  "headline": "Cut, edged and trimmed like it's his own lawn.",
+  "sub": "Jason mows, edges, trims and cleans up yards around Port Richey every week, and takes on the big overgrown jobs too.",
+  "services_lede": "Weekly lawn care from one careful owner-operator.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Weekly mowing",
+      "text": "A fantastic job every week, on time."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging and trimming",
+      "title": "Edging and trimming",
+      "text": "Clean edges and trimming, even on a steep hill."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Yards that haven't been serviced in ages, brought back."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Jason has been cutting my lawn for years. Fantastic job every week. Great price. He takes pride in how your lawn looks like it was his own."
+    },
+    {
+      "text": "Jason is very detailed oriented and knowledgeable in all manners of yard care. He shows up on time, completes work in a timely manner and bonus is the prices are very reasonable."
+    },
+    {
+      "text": "We were in serious need of some major yard work done before we sold our house and Jason out did himself. He is hardworking, reliable, and easy to work with."
+    }
+  ],
+  "about_title": "Jason, right here in Port Richey",
+  "about": [
+    "Erwine Lawn Pros is based on Ledgestone Ln in Port Richey.",
+    "Neighbors recommend Jason to each other, and one even came to him from a lawn service that retired."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars on Google",
+  "hero": "1773427663260-8418a314f0ee"
+}
