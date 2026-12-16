@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "lawn-squad-lawn-care",
-  "template": "a",
+  "template": "d",
   "source": "Google Maps: lawn care in Belleview, FL",
   "website_check": "Maps shows no website; web search finds only directory listings (HomeAdvisor, Angi)",
   "name": "Lawn Squad Lawn Care LLC",
@@ -75,5 +75,7 @@
   ],
   "big_number": "32",
   "big_number_label": "Google reviews, rated 4.8",
-  "email": "lawnsquadlawncare@gmail.com"
+  "email": "lawnsquadlawncare@gmail.com",
+  "pal": 2,
+  "hero": "1458245201577-fc8a130b8829"
 }

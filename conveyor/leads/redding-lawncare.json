@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "redding-lawncare",
-  "template": "b",
+  "template": "c",
   "source": "Google Maps: lawn care in Wauchula, FL",
   "website_check": "Maps shows no website (Add website); web search finds only directory and job listings",
   "name": "Redding Lawncare & Landscaping",
@@ -64,5 +64,6 @@
   "big_number": "12",
   "big_number_label": "five-star reviews on Google",
   "email": "reddinglandscaping@yahoo.com",
-  "hero": "1458245201577-fc8a130b8829"
+  "hero": "1773427663260-8418a314f0ee",
+  "pal": 1
 }

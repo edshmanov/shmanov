@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
   "slug": "oorah-lawn-care",
-  "template": "b",
+  "template": "c",
   "source": "Google Maps: lawn care in Clermont, FL",
   "name": "OORAH Lawn Care LLC",
   "brand": "OORAH Lawn Care",
@@ -69,5 +69,7 @@
   ],
   "big_number": "55",
   "big_number_label": "five-star reviews on Google",
-  "email": "oorahlawncare3074@gmail.com"
+  "email": "oorahlawncare3074@gmail.com",
+  "pal": 3,
+  "hero": "1773427663260-8418a314f0ee"
 }

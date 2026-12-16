@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "butlers-landscapes",
-  "template": "c",
+  "template": "b",
   "source": "Google Maps: lawn care in Fort Walton Beach, FL",
   "website_check": "Maps shows no website (Add website); web search finds only directory listings",
   "name": "Butler's Landscapes LLC",
@@ -82,5 +82,7 @@
   ],
   "big_number": "28",
   "big_number_label": "five-star reviews on Google",
-  "email": "butlerslandscapes@gmail.com"
+  "email": "butlerslandscapes@gmail.com",
+  "pal": 2,
+  "hero": "1642541744624-7a2a89545a32"
 }

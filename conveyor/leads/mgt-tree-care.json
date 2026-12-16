@@ -8,7 +8,7 @@
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "facebook": true,
   "slug": "mgt-tree-care",
-  "template": "c",
+  "template": "d",
   "source": "Google Maps: lawn service near Starke, FL",
   "name": "MGT Tree Care",
   "brand": "MGT Tree Care",
@@ -63,5 +63,7 @@
     "Customers come back again and again, and many were sent by a friend."
   ],
   "big_number": "5.0",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 3,
+  "hero": "1689728318937-17d24bc0a65c"
 }

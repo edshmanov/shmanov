@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "paradise-lawns",
-  "template": "c",
+  "template": "a",
   "facebook": true,
   "source": "Google Maps: lawn care near Panama City, FL",
   "name": "Paradise Lawns LLC",
@@ -70,5 +70,5 @@
   ],
   "big_number": "5.0",
   "big_number_label": "stars on Google",
-  "hero": "1773427617774-d9ce7493b3d8"
+  "pal": 2
 }

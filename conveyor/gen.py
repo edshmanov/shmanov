@@ -66,14 +66,26 @@ PH = {
     "pressure": "1581883579507-019c44b711cb", "edge": "1689728318937-17d24bc0a65c", "leaf": "1764969370921-7c8df49171cd",
 }
 HERO = {"b": ["1764969370921-7c8df49171cd", "1734303023491-db8037a21f09", "1642541744624-7a2a89545a32"],
-        "c": ["1773427663260-8418a314f0ee", "1773427617774-d9ce7493b3d8", "1792716543476-0758eee6f6b8"]}
+        "c": ["1773427663260-8418a314f0ee", "1773427617774-d9ce7493b3d8", "1792716543476-0758eee6f6b8"],
+        "d": ["1458245201577-fc8a130b8829", "1689728318937-17d24bc0a65c", "1740823434562-e81d21a4f5c2"],
+        "e": ["1780419748459-075ce111534a", "1779636489740-6077a4198be6", "1760954100850-63e8a6d72453"]}
 CREW = ["1779636489740-6077a4198be6", "1734303023491-db8037a21f09", "1780419748459-075ce111534a"]
 PAL_B = [dict(deep="#1D4D2B", turf="#2F7A3D", sun="#F4C430", mist="#EEF4EA"),
          dict(deep="#1B3B4F", turf="#2C6A86", sun="#F59E2A", mist="#EAF2F6"),
          dict(deep="#33291C", turf="#5E7A2E", sun="#E9C46A", mist="#F3F1EA")]
 PAL_C = [dict(ink="#13294B", sign="#C8362E", sky="#E6EFF6"),
          dict(ink="#1F3A24", sign="#2E7D32", sky="#EAF3E6"),
-         dict(ink="#2B2B30", sign="#D9692A", sky="#F2EEE8")]
+         dict(ink="#2B2B30", sign="#D9692A", sky="#F2EEE8"),
+         dict(ink="#3A1F4A", sign="#7B3FA0", sky="#F1EAF5"),
+         dict(ink="#0E3B3A", sign="#0F8A7E", sky="#E3F3F1")]
+PAL_D = [dict(paper="#F6F1E6", ink="#2A2418", acc="#B4532A", soft="#ECE3D0"),
+         dict(paper="#F3F2EA", ink="#1E2A22", acc="#3E6B3A", soft="#E3E6D6"),
+         dict(paper="#F5F0EA", ink="#22263A", acc="#2F4C8C", soft="#E7E2DA"),
+         dict(paper="#F7EFE8", ink="#3A2320", acc="#9E2B3A", soft="#EEDFD6")]
+PAL_E = [dict(bg="#0F1712", card="#1B2620", acc="#C6F04D", on="#0F1712"),
+         dict(bg="#121216", card="#1F1F26", acc="#FF8A3D", on="#121216"),
+         dict(bg="#0D1622", card="#18243A", acc="#5EE0C6", on="#0D1622"),
+         dict(bg="#18120E", card="#271E18", acc="#F7C948", on="#18120E")]
 
 
 def uimg(pid, w=900):
@@ -185,6 +197,12 @@ def build(lead_path):
         band.append(["Free quotes", "Send a few photos, get a price"])
 
     brand = lead.get("brand") or lead["name"]
+    pi = lead.get("pal", h % 3)
+    qs = [q["text"] for q in lead.get("quotes", [])]
+    short = [q for q in qs if len(q) <= 150]
+    hero_quote = lead.get("hero_quote") or (min(short, key=lambda q: abs(len(q) - 110)) if short else (qs[0] if qs else ""))
+    words = brand.split()
+    name_main, name_tail = (" ".join(words[:-1]), words[-1]) if len(words) > 1 else (brand, "")
     subject = f"Website for {brand}"
     body = f"Hi Ed, I saw the website you made for {brand}. "
     og = f"https://shmanov.com/demo/{slug}/og.png" if os.path.exists(os.path.join(ROOT, "demo", slug, "og.png")) else None
@@ -226,8 +244,14 @@ def build(lead_path):
         mail_body=quote(body),
         og_image=og,
         fonts=open(os.path.join(HERE, "assets", "fonts.html")).read(),
-        pb=PAL_B[h % 3],
-        pc=PAL_C[h % 3],
+        pb=PAL_B[pi % len(PAL_B)],
+        pc=PAL_C[pi % len(PAL_C)],
+        pd=PAL_D[pi % len(PAL_D)],
+        pe=PAL_E[pi % len(PAL_E)],
+        hero_quote=hero_quote,
+        name_main=name_main,
+        name_tail=name_tail,
+        owner_or_we=lead.get("owner") or "We",
         hero_photo=uimg(hero_id, 1800),
         about_photo=uimg(crew_id, 1000),
     )

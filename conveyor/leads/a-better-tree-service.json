@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "a-better-tree-service",
-  "template": "b",
+  "template": "a",
   "source": "Google Maps: lawn care in Okeechobee, FL",
   "name": "A Better Tree Service LLC",
   "brand": "A Better Tree Service",
@@ -63,5 +63,6 @@
   ],
   "big_number": "107",
   "big_number_label": "five-star reviews on Google",
-  "email": "abettertreeservicellc@yahoo.com"
+  "email": "abettertreeservicellc@yahoo.com",
+  "pal": 1
 }

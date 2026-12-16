@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "allens-fam-landscaping",
-  "template": "a",
+  "template": "c",
   "facebook": true,
   "source": "Google Maps: lawn care near Destin, FL",
   "name": "ALLEN'S FAM LANDSCAPING",
@@ -75,5 +75,7 @@
     "Customers say Chris listens, keeps in touch and starts jobs quickly."
   ],
   "big_number": "5.0",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 4,
+  "hero": "1773427663260-8418a314f0ee"
 }

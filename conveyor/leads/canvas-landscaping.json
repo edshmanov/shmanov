@@ -8,7 +8,7 @@
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "facebook": true,
   "slug": "canvas-landscaping",
-  "template": "b",
+  "template": "a",
   "source": "Google Maps: lawn service near Starke, FL",
   "name": "Canvas Landscaping",
   "brand": "Canvas Landscaping",
@@ -75,5 +75,6 @@
     "Customers say Chad explains the work and how to care for the yard between visits."
   ],
   "big_number": "4.6",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 0
 }

@@ -5,7 +5,7 @@
   "found": "2026-12-12",
   "email_source": "Facebook page contact info",
   "channel": "email draft 2026-12-12",
-  "template": "c",
+  "template": "e",
   "source": "Google Maps: lawn care in Leesburg, FL",
   "name": "MIO Lawn Care",
   "brand": "MIO Lawn Care",
@@ -68,5 +68,7 @@
   ],
   "big_number": "40",
   "big_number_label": "Google reviews, 4.7 average",
-  "email": "miolawncare@gmail.com"
+  "email": "miolawncare@gmail.com",
+  "pal": 2,
+  "hero": "1760954100850-63e8a6d72453"
 }

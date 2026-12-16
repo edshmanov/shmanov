@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "jv-magic-touch",
-  "template": "b",
+  "template": "c",
   "facebook": true,
   "source": "Google Maps: lawn care near Tarpon Springs, FL",
   "name": "JV Magic Touch Inc. Landscape Services",
@@ -76,5 +76,6 @@
   ],
   "big_number": "63",
   "big_number_label": "Google reviews, 4.7 stars",
-  "hero": "1764969370921-7c8df49171cd"
+  "hero": "1792716543476-0758eee6f6b8",
+  "pal": 3
 }

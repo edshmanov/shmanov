@@ -8,7 +8,7 @@
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "facebook": true,
   "slug": "5-pages-lawncare",
-  "template": "c",
+  "template": "d",
   "source": "Google Maps: lawn service near Pace, FL",
   "name": "5 Pages' Lawncare LLC",
   "brand": "5 Pages' Lawncare",
@@ -70,5 +70,7 @@
     "Many customers have kept Frank for years, for their homes, rentals and businesses."
   ],
   "big_number": "4.9",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 0,
+  "hero": "1740823434562-e81d21a4f5c2"
 }

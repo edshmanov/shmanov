@@ -8,7 +8,7 @@
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "facebook": true,
   "slug": "timms-lawns-and-landscaping",
-  "template": "a",
+  "template": "e",
   "source": "Google Maps: lawn service near Perry, FL",
   "name": "Timms Lawns And Landscaping",
   "brand": "Timms Lawns & Landscaping",
@@ -69,5 +69,7 @@
     "Customers say Keith communicates well and keeps their property looking its best."
   ],
   "big_number": "4.6",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 3,
+  "hero": "1779636489740-6077a4198be6"
 }

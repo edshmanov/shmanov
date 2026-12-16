@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "cason-outdoor-services",
-  "template": "b",
+  "template": "d",
   "source": "Google Maps: lawn care in Wildwood, FL",
   "name": "Cason Outdoor Services",
   "brand": "Cason Outdoor Services",
@@ -70,5 +70,7 @@
   ],
   "big_number": "31",
   "big_number_label": "reviews on Google",
-  "email": "reesecasoninc@gmail.com"
+  "email": "reesecasoninc@gmail.com",
+  "pal": 0,
+  "hero": "1689728318937-17d24bc0a65c"
 }

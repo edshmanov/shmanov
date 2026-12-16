@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "mikes-landscaping-marianna",
-  "template": "c",
+  "template": "a",
   "source": "Google Maps: lawn care in Marianna, FL",
   "website_check": "Maps shows no website (Add website); web search finds only directory listings",
   "name": "Mike’s Landscaping & Maintenance Services",
@@ -76,5 +76,6 @@
   ],
   "big_number": "54",
   "big_number_label": "Google reviews, rated 4.9",
-  "email": "mikemaintenancee@gmail.com"
+  "email": "mikemaintenancee@gmail.com",
+  "pal": 2
 }

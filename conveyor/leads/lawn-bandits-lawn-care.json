@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "lawn-bandits-lawn-care",
-  "template": "c",
+  "template": "e",
   "source": "Google Maps: lawn care in St. Augustine, FL",
   "name": "Lawn Bandits Lawn Care",
   "brand": "Lawn Bandits",
@@ -62,5 +62,7 @@
   ],
   "big_number": "400",
   "big_number_label": "acres at one RV resort they cared for",
-  "email": "lawnbandits@yahoo.com"
+  "email": "lawnbandits@yahoo.com",
+  "pal": 0,
+  "hero": "1779636489740-6077a4198be6"
 }

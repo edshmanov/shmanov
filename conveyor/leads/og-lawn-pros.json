@@ -5,7 +5,7 @@
   "found": "2026-12-12",
   "email_source": "Facebook page contact info",
   "channel": "email draft 2026-12-12",
-  "template": "c",
+  "template": "e",
   "source": "Google Maps: lawn care in Haines City, FL",
   "name": "O.G Lawn Pros inc",
   "brand": "O.G Lawn Pros",
@@ -68,5 +68,7 @@
   ],
   "big_number": "196",
   "big_number_label": "Google reviews, 5.0 average",
-  "email": "obedgarcia53@gmail.com"
+  "email": "obedgarcia53@gmail.com",
+  "pal": 3,
+  "hero": "1780419748459-075ce111534a"
 }

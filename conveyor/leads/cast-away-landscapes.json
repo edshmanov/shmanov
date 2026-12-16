@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "cast-away-landscapes",
-  "template": "b",
+  "template": "e",
   "source": "Google Maps: lawn care in Fort Walton Beach, FL",
   "website_check": "Maps shows no website (Add website); web search finds only directory listings",
   "name": "Cast Away Landscapes LLC",
@@ -75,5 +75,7 @@
   ],
   "big_number": "34",
   "big_number_label": "five-star reviews on Google",
-  "email": "castawaylandscapesllc@gmail.com"
+  "email": "castawaylandscapesllc@gmail.com",
+  "pal": 1,
+  "hero": "1760954100850-63e8a6d72453"
 }

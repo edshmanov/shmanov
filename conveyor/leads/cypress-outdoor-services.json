@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "cypress-outdoor-services",
-  "template": "b",
+  "template": "e",
   "facebook": true,
   "source": "Google Maps: lawn care near Winter Garden, FL",
   "name": "Cypress Outdoor Services Inc",
@@ -76,5 +76,6 @@
   ],
   "big_number": "4.9",
   "big_number_label": "stars from 54 Google reviews",
-  "hero": "1734303023491-db8037a21f09"
+  "hero": "1760954100850-63e8a6d72453",
+  "pal": 0
 }

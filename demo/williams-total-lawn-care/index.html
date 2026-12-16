@@ -5,200 +5,214 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Williams Total Lawn Care | Lawn Care in Monticello, FL</title>
 <meta name="description" content="Williams Total Lawn Care: lawn care in Monticello, FL. Free quotes. Call 850-524-0126.">
-<meta name="theme-color" content="#1B3B4F">
+<meta name="theme-color" content="#0D1622">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Williams Total Lawn Care: website concept">
 <meta property="og:description" content="A website made for Williams Total Lawn Care in Monticello, FL.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <style>
-  /* "Fresh cut": the striped lawn photo is the hero, the business name set huge in condensed type like lettering on a work truck.
-     One family (Archivo) used at two widths. Colors from mower livery: deep turf green + safety yellow. */
-  :root{--deep:#1B3B4F;--turf:#2C6A86;--sun:#F59E2A;--ink:#0F1A12;--paper:#FFFFFF;--mist:#EAF2F6;--muted:#56635A;--line:#DCE3DA;--g:16px}
+  /* "Crew truck": a dark, loud page that reads like the side of a work truck.
+     One chunky grotesque, a dark ground, one bright accent. Services are photo tiles, reviews slide sideways. */
+  :root{--bg:#0D1622;--card:#18243A;--acc:#5EE0C6;--on:#0D1622;--txt:#F2F1EA;--muted:#A9B0A6;--line:rgba(255,255,255,.12);--g:16px}
   *{box-sizing:border-box}
   [hidden]{display:none!important}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Archivo",system-ui,sans-serif;font-stretch:100%;-webkit-font-smoothing:antialiased}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.55 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+  :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   .wrap{max-width:1160px;margin:0 auto;padding:0 var(--g)}
-  h1,h2,h3{margin:0;font-stretch:62%;font-weight:800;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
-  h2{font-size:clamp(44px,11vw,80px)}
-  h3{font-size:28px;line-height:1}
+  h1,h2,h3{margin:0;font-weight:800;line-height:.92;letter-spacing:-.03em;text-wrap:balance}
+  h2{font-size:clamp(40px,10vw,76px)}
+  h2 span{color:var(--acc)}
   p{margin:0}
-  .concept{background:var(--ink);color:#B8C2B9;font-size:13px;text-align:center;padding:8px var(--g);line-height:1.35}
-  .concept b{color:#fff}
-  .concept a{color:var(--sun);font-weight:700}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 24px;border:0;border-radius:6px;font:800 18px/1 "Archivo",sans-serif;font-stretch:85%;text-decoration:none;cursor:pointer;white-space:nowrap}
-  .btn-sun{background:var(--sun);color:var(--ink)}
-  .btn-sun:hover{filter:brightness(.95)}
-  .btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
-  .btn-deep{background:var(--deep);color:#fff}
+  .concept{background:var(--acc);color:var(--on);font-size:13px;text-align:center;padding:8px var(--g);line-height:1.35;font-weight:500}
+  .concept a{font-weight:800}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 24px;border:0;border-radius:14px;font:800 18px/1 "Bricolage Grotesque",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-acc{background:var(--acc);color:var(--on)}
+  .btn-acc:hover{filter:brightness(1.06)}
+  .btn-ghost{box-shadow:inset 0 0 0 2px var(--line);color:var(--txt);background:transparent}
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;height:64px}
+  .mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;min-width:0}
+  .mark i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--acc);color:var(--on);font-style:normal;font-size:15px}
+  .mark span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .navcall{flex:none;font-weight:700;text-decoration:none;white-space:nowrap;font-size:15px;padding:9px 14px;border-radius:999px;background:var(--card)}
 
-  /* hero */
-  .hero{position:relative;min-height:min(92svh,860px);display:grid;align-items:end;color:#fff;background:var(--deep) center/cover no-repeat}
-  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,12,.55) 0%,rgba(8,20,12,0) 28%,rgba(8,20,12,.25) 52%,rgba(8,20,12,.86) 100%)}
-  .hero .top{position:absolute;top:0;left:0;right:0;z-index:2}
-  .hero .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px}
-  .tag{font-weight:700;font-size:15px;font-stretch:85%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .call{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:6px;padding:9px 14px;font-weight:700;text-decoration:none;font-size:15px}
-  .hero .in{position:relative;z-index:1;padding-top:120px;padding-bottom:34px}
-  .name{font-stretch:62%;font-weight:900;font-size:clamp(62px,19vw,168px);line-height:.84;letter-spacing:-.01em;text-transform:none}
-  .hero h1{font-size:clamp(24px,5.6vw,40px);font-stretch:75%;font-weight:700;line-height:1.08;margin-top:14px;max-width:24ch;color:#F3F6F1}
+  .hero{padding:18px 0 28px}
+  .hero .tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--muted)}
+  .hero .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+  .hero .name{font-size:clamp(52px,15vw,150px);font-weight:800;line-height:.86;letter-spacing:-.045em;margin-top:12px;overflow-wrap:break-word}
+  .hero .name em{font-style:normal;color:var(--acc)}
+  .hero h1{font-size:clamp(22px,5.4vw,34px);font-weight:500;letter-spacing:-.01em;line-height:1.15;margin-top:18px;max-width:26ch;color:#DADDD3}
   .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .proof{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:18px;font-size:15px;color:#DDE6DC}
-  .proof b{color:var(--sun)}
+  .shot{position:relative;margin-top:26px;border-radius:22px;overflow:hidden}
+  .shot img{display:block;width:100%;height:clamp(260px,64vw,560px);object-fit:cover}
+  .sticker{position:absolute;left:14px;bottom:14px;background:var(--acc);color:var(--on);border-radius:16px;padding:12px 16px;transform:rotate(-3deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .sticker b{display:block;font-size:40px;line-height:.9;letter-spacing:-.03em}
+  .sticker span{font-size:13px;font-weight:700}
+  .sample{position:absolute;right:12px;top:12px;font-size:12px;background:rgba(0,0,0,.45);padding:4px 9px;border-radius:999px}
 
-  /* stripes: mown-lawn bands used as the section divider */
-  .stripes{height:18px;background:repeating-linear-gradient(90deg,var(--turf) 0 48px,var(--deep) 48px 96px)}
+  .steps{padding:56px 0 20px}
+  .steps ol{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
+  .steps li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:16px}
+  .steps li b{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:var(--bg);color:var(--acc);font-size:28px}
+  .steps li strong{display:block;font-size:20px}
+  .steps li span{color:var(--muted);font-size:15px}
 
-  /* services: tall photo tiles, swipe on phones */
-  .svc{padding:64px 0 56px}
-  .svc .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px;margin-bottom:24px}
-  .svc .head p{color:var(--muted);max-width:42ch}
-  .tiles{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 8px;margin:0 calc(-1*var(--g));scrollbar-width:none}
-  .tiles::-webkit-scrollbar{display:none}
-  .tile{scroll-snap-align:start;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:3/4;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:end}
+  .svc{padding:56px 0}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+  .tile{position:relative;border-radius:18px;overflow:hidden;min-height:200px;background:var(--card)}
+  .tile:first-child{grid-column:1/-1;min-height:250px}
   .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(5,15,8,.88) 100%)}
-  .tile .t{position:relative;z-index:1;padding:18px}
-  .tile p{font-size:15px;color:#E1E8E0;margin-top:8px;line-height:1.45}
-  .swipe{font-size:14px;color:var(--muted);margin-top:8px}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.82))}
+  .tile div{position:absolute;left:14px;right:14px;bottom:14px;z-index:1}
+  .tile h3{font-size:clamp(22px,5.6vw,30px)}
+  .tile p{font-size:14px;color:#D9DCD3;margin-top:6px;line-height:1.35}
+  .tile:nth-child(n+2) p{display:none}
+  .svc .lede{color:var(--muted);margin-top:12px;max-width:44ch}
 
-  /* reviews */
-  .rev{background:var(--deep);color:#fff;padding:64px 0}
-  .rev .score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-  .rev .score b{font-stretch:62%;font-weight:900;font-size:clamp(84px,24vw,150px);line-height:.8;color:var(--sun)}
-  .rev .score span{font-size:18px;color:#CFE0D2;max-width:20ch}
-  .quotes{display:grid;gap:26px;margin-top:34px}
-  .quotes blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.3;font-weight:500}
-  .quotes figure{margin:0;padding-top:18px;border-top:2px solid rgba(255,255,255,.18)}
-  .quotes figcaption{margin-top:10px;font-size:14px;color:#A9C2AE}
+  .rev{padding:30px 0 60px}
+  .rev .top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+  .rev .big{font-size:clamp(64px,18vw,120px);font-weight:800;line-height:.8;color:var(--acc);letter-spacing:-.05em}
+  .rev .big small{display:block;font-size:15px;color:var(--muted);letter-spacing:0;font-weight:600;margin-top:8px}
+  .slide{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:24px;padding-bottom:6px;scrollbar-width:none}
+  .slide::-webkit-scrollbar{display:none}
+  .card{scroll-snap-align:start;margin:0;background:var(--txt);color:#141A15;border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:220px}
+  .card blockquote{margin:0;font-size:clamp(19px,4.8vw,22px);line-height:1.3;font-weight:500}
+  .card figcaption{font-size:13px;font-weight:700;display:flex;justify-content:space-between;color:#5A6158}
+  .card .st{color:#E0A21B;letter-spacing:2px}
+  .hint{font-size:13px;color:var(--muted);margin-top:10px}
 
-  /* about */
-  .about{padding:64px 0}
-  .about .wrap{display:grid;gap:26px}
-  .about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
-  .about p{color:#3B463E;max-width:58ch}
-  .about p+p{margin-top:14px}
-  .about h2{margin-bottom:16px}
+  .about{padding:60px 0;border-top:1px solid var(--line)}
+  .about .wrap{display:grid;gap:24px}
+  .about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
+  .about p{color:#C9CEC4;max-width:56ch}
+  .about p+p{margin-top:12px}
+  .about h2{margin-bottom:16px;font-size:clamp(36px,8.5vw,60px)}
 
-  /* quote form */
-  .quote{background:var(--mist);padding:64px 0}
-  .quote .wrap{display:grid;gap:28px}
-  .quote .side p{color:var(--muted)}
-  .bigphone{display:block;margin-top:22px;font-stretch:62%;font-weight:900;font-size:clamp(46px,13vw,76px);line-height:.9;text-decoration:none;color:var(--deep)}
-  .side small{display:block;margin-top:8px;color:var(--muted);font-size:15px}
-  form{display:grid;gap:14px;background:#fff;border-radius:10px;padding:20px;border:1px solid var(--line)}
+  .quote{padding:60px 0;background:var(--card)}
+  .quote .wrap{display:grid;gap:26px}
+  .quote .lead p{color:var(--muted);margin-top:12px}
+  .quote .ph{display:block;margin-top:18px;font-weight:800;font-size:clamp(42px,12vw,72px);line-height:.95;letter-spacing:-.03em;text-decoration:none;color:var(--acc)}
+  .quote small{display:block;color:var(--muted);margin-top:8px;font-size:15px}
+  form{display:grid;gap:14px;background:var(--bg);border-radius:20px;padding:20px}
   fieldset{border:0;margin:0;padding:0;min-width:0}
-  legend,label{font-size:14px;font-weight:700;color:#334036}
+  legend,label{font-size:14px;font-weight:700;color:#DADDD3}
   legend{margin-bottom:8px;padding:0}
   label{display:grid;gap:6px}
-  input,select,textarea{font:500 17px "Archivo",sans-serif;color:var(--ink);background:#F7F9F6;border:2px solid #E1E7DF;border-radius:6px;padding:11px 12px;min-height:50px;width:100%}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--turf);background:#fff}
-  input[aria-invalid="true"]{border-color:#D2553A}
+  input,select,textarea{font:500 17px "Bricolage Grotesque",sans-serif;color:var(--txt);background:var(--card);border:2px solid transparent;border-radius:12px;padding:11px 12px;min-height:50px;width:100%}
+  input::placeholder,textarea::placeholder{color:#7D857B}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
+  input[aria-invalid="true"]{border-color:#FF7A59}
   textarea{min-height:90px;resize:vertical}
   .picks{display:flex;flex-wrap:wrap;gap:6px}
   .picks input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
-  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:6px;background:#EEF2EC;font-size:15px;font-weight:700;cursor:pointer}
-  .picks input:checked+label{background:var(--deep);color:#fff}
-  .picks input:focus-visible+label{outline:3px solid var(--sun);outline-offset:2px}
-  .err{color:#B23A22;font-size:14px;font-weight:700}
-  .ok{background:#EEF6EA;border-left:4px solid var(--turf);padding:14px 16px;border-radius:6px}
-  .ok b{display:block}
-  .ok small{color:var(--muted)}
+  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:12px;background:var(--card);font-size:15px;cursor:pointer}
+  .picks input:checked+label{background:var(--acc);color:var(--on)}
+  .picks input:focus-visible+label{outline:3px solid var(--acc);outline-offset:2px}
+  .err{color:#FF9A80;font-size:14px;font-weight:700}
+  .ok{background:var(--card);border-radius:12px;padding:14px 16px}
+  .ok b{display:block}.ok small{color:var(--muted)}
 
-  footer{background:var(--ink);color:#9FAAA1;padding:30px 0;font-size:15px}
-  footer .wrap{display:grid;gap:6px}
-  footer b{font-stretch:62%;font-size:34px;color:#fff;line-height:1}
-  .offer{background:var(--ink);padding:6px 0 calc(110px + env(safe-area-inset-bottom))}
-  .offer .box{background:var(--sun);color:var(--ink);border-radius:10px;padding:24px;display:grid;gap:12px}
-  .offer h2{font-size:clamp(40px,10vw,64px)}
-  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px}
-  .offer .price{font-stretch:62%;font-weight:900;font-size:44px;line-height:1}
-  .offer .price small{font-stretch:100%;font-size:16px;font-weight:600}
-  .offer .fine{font-size:14px}
-  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:var(--ink)}
+  footer{padding:30px 0;font-size:15px;color:var(--muted)}
+  footer .wrap{display:grid;gap:4px}
+  footer b{font-size:28px;color:var(--txt);letter-spacing:-.02em}
+  .offer{padding:0 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{background:var(--acc);color:var(--on);border-radius:22px;padding:24px;display:grid;gap:14px}
+  .offer h2{font-size:clamp(34px,8vw,54px)}
+  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px;font-weight:500}
+  .offer .price{font-size:46px;font-weight:800;line-height:1;letter-spacing:-.03em}
+  .offer .price small{font-size:16px;font-weight:600;letter-spacing:0}
+  .offer .btn{background:var(--on);color:var(--acc)}
+  .offer .fine{font-size:14px;font-weight:500}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:rgba(10,14,11,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
   .bar .btn{width:100%;min-height:48px}
-  @media (max-width:699px){.call{display:none}}
-  @media (min-width:700px){
-    .tiles{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}
-    .swipe{display:none}
-    .quotes{grid-template-columns:repeat(3,1fr)}
+  @media (min-width:760px){
+    .steps ol{grid-template-columns:repeat(3,1fr)}
+    .tiles{grid-template-columns:repeat(3,1fr)}
+    .tile:first-child{grid-column:span 2;grid-row:span 2}
+    .slide{grid-auto-columns:calc((100% - 24px)/3)}
+    .hint{display:none}
   }
   @media (min-width:960px){
-    .bar{display:none}.offer{padding-bottom:48px}
-    .about .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:56px}
+    .bar{display:none}.offer{padding-bottom:56px}
+    .hero{padding-top:36px}
+    .about .wrap{grid-template-columns:.9fr 1.1fr;align-items:center;gap:56px}
     .quote .wrap{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
     form{grid-template-columns:1fr 1fr;padding:28px}
     form .full{grid-column:1/-1}
-    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:34px 38px}
+    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:36px 40px}
   }
 </style>
 </head>
 <body>
 <div class="concept"><b>Website concept</b> made for Williams Total Lawn Care by Ed Shmanov. Sample photos, yours go here. <a href="#offer">How to make it yours</a></div>
 
-<header class="hero" style="background-image:url('https://images.unsplash.com/photo-1642541744624-7a2a89545a32?w=1800&amp;q=75&amp;auto=format&amp;fit=crop')">
-  <div class="top"><div class="wrap"><span class="tag">Lawn Care · Monticello, FL</span><a class="call" href="tel:+18505240126">Call 850-524-0126</a></div></div>
-  <div class="wrap in">
-    <div class="name">Williams Total Lawn Care</div>
-    <h1>A quote the same evening. A lawn on schedule after.</h1>
-    <div class="ctas"><a class="btn btn-sun" href="#quote">Get a free quote</a><a class="btn btn-ghost" href="tel:+18505240126">Call 850-524-0126</a></div>
-    <div class="proof"><span><b>5.0 ★</b> from 25 Google reviews</span></div>
-  </div>
-</header>
-<div class="stripes" aria-hidden="true"></div>
+<header class="nav"><div class="wrap"><a class="mark" href="#top"><i>WT</i><span>Williams Total Lawn Care</span></a><a class="navcall" href="tel:+18505240126">850-524-0126</a></div></header>
 
-<main>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">Lawn care in Monticello</span>
+      <div class="name">Williams Total Lawn <em>Care</em></div>
+      <h1>A quote the same evening. A lawn on schedule after.</h1>
+      <div class="ctas"><a class="btn btn-acc" href="#quote">Get a free quote</a><a class="btn btn-ghost" href="tel:+18505240126">Call 850-524-0126</a></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?w=1800&amp;q=75&amp;auto=format&amp;fit=crop" alt="A well-kept lawn"><span class="sample">Sample photo</span><div class="sticker"><b>5.0★</b><span>25 Google reviews</span></div></div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="wrap">
+      <h2>Easy as <span>1, 2, 3.</span></h2>
+      <ol>
+        <li><b>1</b><div><strong>Send a few photos</strong><span>Use the form below or just call.</span></div></li>
+        <li><b>2</b><div><strong>Get a free quote</strong><span>David looks at the yard and gives you a price.</span></div></li>
+        <li><b>3</b><div><strong>Enjoy the yard</strong><span>The crew does the work and cleans up.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
   <section class="svc" id="services">
     <div class="wrap">
-      <div class="head"><h2>What we do</h2><p>David Williams mows and edges yards around Monticello, big lots included. He answers calls and texts, shows up on time and keeps to the schedule.</p></div>
-      <div class="tiles">
-        <article class="tile"><img src="https://images.unsplash.com/photo-1780419748459-075ce111534a?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Mowing</h3><p>Yards up to an acre and more, mowed on a steady schedule.</p></div></article><article class="tile"><img src="https://images.unsplash.com/photo-1784641337536-329644723325?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Edging and weed eating</h3><p>Edges weed eaten clean before every mow.</p></div></article><article class="tile"><img src="https://images.unsplash.com/photo-1760954100850-63e8a6d72453?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div class="t"><h3>Messy yard cleanups</h3><p>Yards left a mess by the last owner brought back.</p></div></article>
-      </div>
-      <p class="swipe">Swipe to see more</p>
+      <h2>What we <span>do.</span></h2>
+      <p class="lede">Small business lawn care for Monticello and Jefferson County.</p>
+      <div class="tiles"><div class="tile"><img src="https://images.unsplash.com/photo-1780419748459-075ce111534a?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Mowing</h3><p>Yards up to an acre and more, mowed on a steady schedule.</p></div></div><div class="tile"><img src="https://images.unsplash.com/photo-1784641337536-329644723325?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Edging and weed eating</h3><p>Edges weed eaten clean before every mow.</p></div></div><div class="tile"><img src="https://images.unsplash.com/photo-1760954100850-63e8a6d72453?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Messy yard cleanups</h3><p>Yards left a mess by the last owner brought back.</p></div></div></div>
     </div>
   </section>
 
   
   <section class="rev" id="reviews">
     <div class="wrap">
-      <div class="score"><b>5.0</b><span>average from 25 reviews on Google</span></div>
-      <div class="quotes"><figure><blockquote>“David gets out there and weed eats the edges then comes in and mows the yard. He keeps it on great schedule and sticks to it.”</blockquote><figcaption>Google review</figcaption></figure><figure><blockquote>“We called Williams Total Lawn Care for a quote and Mr. Williams arrived to the property in 45 minutes and we had a quote (reasonable rates) that evening!”</blockquote><figcaption>Google review</figcaption></figure><figure><blockquote>“Mr. David Williams was responsive to all my calls and txt&#39;s. Arrived on time and he kept his word.”</blockquote><figcaption>Google review</figcaption></figure></div>
+      <div class="top"><h2>Real <span>reviews.</span></h2><div class="big">5.0<small>out of 5 · 25 on Google</small></div></div>
+      <div class="slide"><figure class="card"><blockquote>David gets out there and weed eats the edges then comes in and mows the yard. He keeps it on great schedule and sticks to it.</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure><figure class="card"><blockquote>We called Williams Total Lawn Care for a quote and Mr. Williams arrived to the property in 45 minutes and we had a quote (reasonable rates) that evening!</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure><figure class="card"><blockquote>Mr. David Williams was responsive to all my calls and txt&#39;s. Arrived on time and he kept his word.</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure></div>
+      <p class="hint">Swipe for more →</p>
     </div>
   </section>
   
 
   <section class="about">
     <div class="wrap">
-      <img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?w=1000&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?w=1000&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy">
       <div><h2>David Williams</h2><p>Williams Total Lawn Care is David&#39;s small business in Monticello.</p><p>He gives a heads up before he comes, so you can put the dogs up.</p></div>
     </div>
   </section>
 
   <section class="quote" id="quote">
     <div class="wrap">
-      <div class="side">
-        <h2>Free quote</h2>
-        <p style="margin-top:14px">Tell us what the yard needs. A couple of photos help us give you a better price.</p>
-        <a class="bigphone" href="tel:+18505240126">850-524-0126</a>
-        <small>Serving Monticello and Jefferson County</small>
-      </div>
+      <div class="lead"><h2>Free <span>quote.</span></h2><p>Tell us what the yard needs. Photos help us give you a better price.</p><a class="ph" href="tel:+18505240126">850-524-0126</a><small>Serving Monticello and Jefferson County</small></div>
       <form id="qForm" novalidate>
         <fieldset class="full"><legend>What do you need?</legend>
           <div class="picks"><input type="checkbox" id="q-mow"><label for="q-mow">Mowing</label><input type="checkbox" id="q-trim"><label for="q-trim">Edges</label><input type="checkbox" id="q-cleanup"><label for="q-cleanup">Cleanups</label></div>
         </fieldset>
         <label>Your name<input id="qName" autocomplete="name"></label>
         <label>Phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
-        <label>Address<input id="qAddr" autocomplete="street-address"></label>
-        <label>How often?<select id="qFreq"><option>Every week</option><option>Every 2 weeks</option><option>Just once</option><option>Not sure yet</option></select></label>
+        <label class="full">Address<input id="qAddr" autocomplete="street-address"></label>
         <label class="full">Anything else?<textarea id="qNotes" placeholder="Front yard is overgrown and the hedges need a cut. About 1/4 acre."></textarea></label>
         <label class="full">Photos of the yard (optional)<input type="file" accept="image/*" multiple></label>
         <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can call you back.</p>
-        <button class="btn btn-deep full" type="submit">Send for a free quote</button>
+        <button class="btn btn-acc full" type="submit">Send for a free quote</button>
         <div class="ok full" id="qDone" role="status" hidden><b>Sent. David will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
       </form>
     </div>
@@ -209,10 +223,10 @@
 
 <div class="offer" id="offer"><div class="wrap"><div class="box">
   <div><h2>This site is ready for you.</h2><ul style="margin-top:12px"><li>On your own .com, with your name on it</li><li>Quote requests land in your email, with the photos</li><li>I host it, keep it running and make changes when you ask</li></ul></div>
-  <div style="display:grid;gap:10px"><div class="price">$800 <small>once, then $29/month</small></div><a class="btn btn-deep" href="mailto:edshmanov@gmail.com?subject=Website%20for%20Williams%20Total%20Lawn%20Care&body=Hi%20Ed%2C%20I%20saw%20the%20website%20you%20made%20for%20Williams%20Total%20Lawn%20Care.%20">Email Ed</a><p class="fine">Ed Shmanov · edshmanov@gmail.com</p></div>
+  <div style="display:grid;gap:10px"><div class="price">$800 <small>once, then $29/month</small></div><a class="btn" href="mailto:edshmanov@gmail.com?subject=Website%20for%20Williams%20Total%20Lawn%20Care&body=Hi%20Ed%2C%20I%20saw%20the%20website%20you%20made%20for%20Williams%20Total%20Lawn%20Care.%20">Email Ed</a><p class="fine">Ed Shmanov · edshmanov@gmail.com</p></div>
 </div></div></div>
 
-<div class="bar"><a class="btn btn-ghost" href="tel:+18505240126">Call</a><a class="btn btn-sun" href="#quote">Free quote</a></div>
+<div class="bar"><a class="btn btn-ghost" href="tel:+18505240126">Call</a><a class="btn btn-acc" href="#quote">Free quote</a></div>
 
 <script>
 (function(){

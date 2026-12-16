@@ -5,7 +5,7 @@
   "found": "2026-12-12",
   "email_source": "Facebook page contact info",
   "channel": "email draft 2026-12-12",
-  "template": "b",
+  "template": "d",
   "source": "Google Maps: lawn care in Leesburg, FL",
   "name": "Danny Ray's Tree Service",
   "brand": "Danny Ray's",
@@ -70,5 +70,7 @@
   ],
   "big_number": "67",
   "big_number_label": "Google reviews, 4.8 average",
-  "email": "dannyraystrees@gmail.com"
+  "email": "dannyraystrees@gmail.com",
+  "pal": 2,
+  "hero": "1740823434562-e81d21a4f5c2"
 }

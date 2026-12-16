@@ -8,7 +8,7 @@
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "facebook": true,
   "slug": "live-oak-lawn-care-chipley",
-  "template": "b",
+  "template": "a",
   "source": "Google Maps: lawn service near Chipley, FL",
   "name": "Live Oak Lawn Care & Landscaping LLC",
   "brand": "Live Oak Lawn Care",
@@ -69,5 +69,6 @@
     "They care for homes and local businesses around town."
   ],
   "big_number": "5.0",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 1
 }

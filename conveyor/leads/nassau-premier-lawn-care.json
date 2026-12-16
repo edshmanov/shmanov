@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "nassau-premier-lawn-care",
-  "template": "b",
+  "template": "c",
   "source": "Google Maps: lawn care in Fernandina Beach, FL",
   "website_check": "Maps shows no website (Add website); web search finds only directory listings",
   "name": "Nassau Premier Lawn Care",
@@ -64,5 +64,7 @@
   ],
   "big_number": "5.0",
   "big_number_label": "stars on Google",
-  "email": "nassaupremierlawncare@gmail.com"
+  "email": "nassaupremierlawncare@gmail.com",
+  "pal": 0,
+  "hero": "1792716543476-0758eee6f6b8"
 }

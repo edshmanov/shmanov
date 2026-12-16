@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "campbells-lawn-service",
-  "template": "a",
+  "template": "d",
   "facebook": true,
   "source": "Google Maps: lawn care near Panama City Beach, FL",
   "name": "Campbell's Lawn Service LLC",
@@ -63,5 +63,7 @@
     "Customers describe Dwayne as honest, hardworking and easy to work with."
   ],
   "big_number": "5.0",
-  "big_number_label": "stars on Google"
+  "big_number_label": "stars on Google",
+  "pal": 1,
+  "hero": "1458245201577-fc8a130b8829"
 }

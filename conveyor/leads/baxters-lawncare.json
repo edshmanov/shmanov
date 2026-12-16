@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "baxters-lawncare",
-  "template": "c",
+  "template": "a",
   "source": "Google Maps: lawn care in Zephyrhills, FL",
   "name": "Baxter's Lawncare",
   "brand": "Baxter's Lawncare",
@@ -61,5 +61,6 @@
   ],
   "big_number": "4.6",
   "big_number_label": "stars on Google",
-  "email": "baxterslc@gmail.com"
+  "email": "baxterslc@gmail.com",
+  "pal": 0
 }

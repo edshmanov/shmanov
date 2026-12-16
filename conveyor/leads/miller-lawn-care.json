@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "miller-lawn-care",
-  "template": "c",
+  "template": "d",
   "source": "Google Maps: lawn care in Okeechobee, FL",
   "name": "Eric Miller's Lawn Care LLC",
   "brand": "Miller Lawn Care",
@@ -63,5 +63,7 @@
   ],
   "big_number": "15",
   "big_number_label": "reviews on Google",
-  "email": "ericmillerlawn@gmail.com"
+  "email": "ericmillerlawn@gmail.com",
+  "pal": 1,
+  "hero": "1740823434562-e81d21a4f5c2"
 }

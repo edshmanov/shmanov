@@ -7,7 +7,7 @@
   "state": "FL",
   "website_check": "No website on Google Maps; web search finds only directory listings",
   "slug": "fritz-infinite-services",
-  "template": "a",
+  "template": "b",
   "source": "Google Maps: lawn care in St. Augustine, FL",
   "name": "Fritz Infinite Services, LLC",
   "brand": "Fritz Infinite Services",
@@ -62,5 +62,7 @@
   ],
   "big_number": "4.7",
   "big_number_label": "stars on Google",
-  "email": "fritzinfiniteservices@gmail.com"
+  "email": "fritzinfiniteservices@gmail.com",
+  "pal": 1,
+  "hero": "1734303023491-db8037a21f09"
 }

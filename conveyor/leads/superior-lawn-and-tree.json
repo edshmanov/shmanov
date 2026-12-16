@@ -7,7 +7,7 @@
   "state": "FL",
   "facebook": true,
   "slug": "superior-lawn-and-tree",
-  "template": "c",
+  "template": "b",
   "source": "Google Maps: lawn care in Dade City, FL",
   "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
   "name": "Superior Lawn&Tree LLC",
@@ -76,5 +76,7 @@
   ],
   "big_number": "21",
   "big_number_label": "Google reviews, rated 4.8",
-  "email": "superiorlawnsllc@outlook.com"
+  "email": "superiorlawnsllc@outlook.com",
+  "pal": 0,
+  "hero": "1764969370921-7c8df49171cd"
 }
