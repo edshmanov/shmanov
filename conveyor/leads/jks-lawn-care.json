@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "jks-lawn-care",
+  "template": "c",
+  "hero": "1773427617774-d9ce7493b3d8",
+  "pal": 2,
+  "state": "SC",
+  "source": "Google Maps: lawn care in Summerville, SC",
+  "name": "JKS Lawn Care",
+  "brand": "JKS Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Summerville",
+  "zip": "29483",
+  "area": "Summerville",
+  "address": "131 Barshay Dr, Summerville, SC 29483",
+  "phone": "843-568-9119",
+  "rating": 5.0,
+  "reviews": 18,
+  "owner": "James",
+  "email": "jkslawns.2020@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 6:00 PM",
+    "Tuesday: 7:00 AM – 6:00 PM",
+    "Wednesday: 7:00 AM – 6:00 PM",
+    "Thursday: 7:00 AM – 6:00 PM",
+    "Friday: 7:00 AM – 6:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Summerville",
+  "headline": "James and his son keep Summerville lawns sharp.",
+  "sub": "Mowing, weed eating, pine straw, shrub and tree work, even pressure washing. On time, fair prices, and the neighbors notice.",
+  "services_lede": "A family crew that pays attention to the details.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing & weed eating",
+      "text": "Regular cuts and trimming, done with real attention to detail."
+    },
+    {
+      "key": "mulch",
+      "chip": "Pine straw",
+      "title": "Fresh pine straw",
+      "text": "Beds topped with fresh pine straw for a clean look."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs & trees",
+      "title": "Trees and shrubs",
+      "text": "Shrubs and trees cut back along with the lawn."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard work",
+      "title": "Yard work",
+      "text": "Overgrown yards brought back, even on short notice."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Siding washed so the house matches the lawn."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "James has been taking care of my lawn for the past couple of years now, and we really appreciate his care and attention to detail!!!"
+    },
+    {
+      "text": "JKS Lawn Care did an AMAZING job on 1 day notice after we were ghosted by multiple other local companies and 1 national brand."
+    },
+    {
+      "text": "Excellent attention to detail! James always leaves the yard looking amazing. JKS also assisted with some pressure washing that left the siding on our house in great condition."
+    }
+  ],
+  "about_title": "James, based in Summerville",
+  "about": [
+    "JKS Lawn Care is a Summerville crew run by James, often working alongside his son.",
+    "Customers mention the same things: on time, reasonable prices and a lawn the neighbors compliment."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 18 Google reviews"
+}

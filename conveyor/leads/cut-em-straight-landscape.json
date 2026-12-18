@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "cut-em-straight-landscape",
+  "template": "b",
+  "hero": "1642541744624-7a2a89545a32",
+  "pal": 0,
+  "state": "AL",
+  "source": "Google Maps: lawn care in Enterprise, AL",
+  "name": "Cut em straight landscape",
+  "brand": "Cut Em Straight",
+  "tagline": "Landscape & Lawn Care",
+  "city": "Daleville",
+  "zip": "36322",
+  "area": "Daleville and the surrounding area",
+  "address": "120 Hillside Dr, Daleville, AL 36322",
+  "phone": "334-547-5035",
+  "rating": 5.0,
+  "reviews": 88,
+  "owner": "Jesse and Amanda",
+  "email": "cutemstraightlandscape@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 7:00 PM",
+    "Tuesday: 7:00 AM – 7:00 PM",
+    "Wednesday: 7:00 AM – 7:00 PM",
+    "Thursday: 7:00 AM – 7:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping and lawn care in Daleville",
+  "headline": "Sharp lines. No mess left behind.",
+  "sub": "Jesse and Amanda's crew mows, edges and cleans up every other week, and builds new flower and garden beds. Quick estimates and fair prices.",
+  "services_lede": "Every-other-week upkeep and bigger landscape jobs.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Bi-weekly lawn care",
+      "text": "Cut, edge and clean up, leaving the property looking great."
+    },
+    {
+      "key": "design",
+      "chip": "Garden beds",
+      "title": "Flower & garden beds",
+      "text": "New beds measured, planned with you and built until they're right."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Overgrown yards cleared, wild bushes and small trees cut down."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging",
+      "title": "Edging & trimming",
+      "text": "Curbs and driveways edged with clean, straight lines."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "We have them come every other week and they pull up, cut, edge, and clean up leaving the property looking great."
+    },
+    {
+      "text": "They gave us a very high end garden bed and they worked to have it done for us before the new years."
+    },
+    {
+      "text": "Jesse and Amanda run Cut Em Straight Landscaping, and it shows. This isn’t weekend-warrior work."
+    }
+  ],
+  "about_title": "Jesse and Amanda",
+  "about": [
+    "Cut Em Straight is a husband-and-wife landscape company based in Daleville.",
+    "Reviewers say they answer fast, show up rain or shine and don't leave clippings behind."
+  ],
+  "big_number": "88",
+  "big_number_label": "Google reviews, 5.0 average"
+}

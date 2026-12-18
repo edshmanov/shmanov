@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "going-green-lawn-care-lexington",
+  "template": "e",
+  "hero": "1779636489740-6077a4198be6",
+  "pal": 2,
+  "state": "SC",
+  "source": "Google Maps: lawn care in Lexington, SC",
+  "name": "Going Green Lawn Care & Landscaping",
+  "brand": "Going Green",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Lexington",
+  "zip": "29072",
+  "area": "Lexington",
+  "address": "15 Rocky Cove Rd, Lexington, SC 29072",
+  "phone": "803-518-4090",
+  "rating": 4.9,
+  "reviews": 15,
+  "owner": "Chip",
+  "email": "gionggreen15.sc@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care and landscaping in Lexington",
+  "headline": "Chip's crew handles the whole property.",
+  "sub": "Mowing, edging, irrigation, mulch and pine straw, new sod and landscape design around Lexington. Customers have stayed with Going Green for years.",
+  "services_lede": "Weekly upkeep and full yard makeovers from the same team.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Mowing, trimming, edging, weeding and blowing, week after week."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "New sod",
+      "text": "Sod installed right, even on a full front and back yard redo."
+    },
+    {
+      "key": "design",
+      "chip": "Design",
+      "title": "Landscape design",
+      "text": "Chip helps shape the plan, then the crew builds it."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch & straw",
+      "title": "Mulch and pine straw",
+      "text": "Beds sculpted and topped with mulch or pine straw."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation",
+      "text": "Watering systems put in and looked after."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Going Green has been our go-to for several years. The professionalism and attention to detail is unmatched."
+    },
+    {
+      "text": "He was very knowledgeable especially when it came to installing our sod which was very important to us, since we were redoing our entire front and back yard."
+    },
+    {
+      "text": "Chip and his team get the job done. He saw my vision for what I wanted and even helped with the design of my yard."
+    }
+  ],
+  "about_title": "Chip and the Going Green team",
+  "about": [
+    "Going Green Lawn Care & Landscaping is run by Chip in Lexington.",
+    "Several reviewers have kept the same crew on their property for five years or more."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 15 Google reviews"
+}

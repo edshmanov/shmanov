@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "hoyles-landscaping",
+  "template": "c",
+  "hero": "1773427663260-8418a314f0ee",
+  "pal": 3,
+  "state": "AL",
+  "source": "Google Maps: lawn care in Opelika, AL",
+  "name": "Hoyle's Landscaping and Handyman Services",
+  "brand": "Hoyle's Landscaping",
+  "tagline": "Landscaping & Handyman Services",
+  "city": "Opelika",
+  "zip": "36804",
+  "area": "Opelika and Auburn",
+  "address": "804 Williamson Ave, Opelika, AL 36804",
+  "phone": "334-497-2671",
+  "rating": 5.0,
+  "reviews": 25,
+  "owner": "Brandon",
+  "email": "hoyleslandscaping1942@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 5:00 PM",
+    "Tuesday: 7:00 AM – 5:00 PM",
+    "Wednesday: 7:00 AM – 5:00 PM",
+    "Thursday: 7:00 AM – 5:00 PM",
+    "Friday: 7:00 AM – 5:00 PM",
+    "Saturday: 7:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping in Opelika",
+  "headline": "Drainage fixed, sod down, yard cleaned up.",
+  "sub": "Brandon and his crew put in French drains and catch basins, lay sod, clean up yards, repair irrigation and take down trees around Opelika.",
+  "services_lede": "The jobs other landscapers pass on, done and cleaned up after.",
+  "services": [
+    {
+      "key": "irrigation",
+      "chip": "Drainage",
+      "title": "Drainage solutions",
+      "text": "French drains, catch basins and regrading to move water out of the yard."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod & grading",
+      "text": "Eroded spots smoothed with topsoil and new sod laid."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Overgrown corners cleared and the yard left neat."
+    },
+    {
+      "key": "trees",
+      "chip": "Trees",
+      "title": "Tree removal",
+      "text": "Fallen and unwanted trees taken down and hauled off."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Ongoing lawn care once the big work is done."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They installed French drains to move water out of my yard. I am happy with the results."
+    },
+    {
+      "text": "Brandon came out to check out the house the same day I called him and was able to come out and knock out the job within the next couple weeks."
+    },
+    {
+      "text": "Brandon Hoyle is the person that we refer our irrigation repair jobs to."
+    }
+  ],
+  "about_title": "Brandon and his crew",
+  "about": [
+    "Hoyle's Landscaping and Handyman Services is Brandon's company in Opelika.",
+    "Besides yard work, the crew takes on handyman repairs, with a quote before anything starts."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 25 Google reviews"
+}

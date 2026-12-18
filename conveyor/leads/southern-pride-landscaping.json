@@ -1,0 +1,96 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "southern-pride-landscaping",
+  "template": "b",
+  "hero": "1764969370921-7c8df49171cd",
+  "pal": 2,
+  "state": "AL",
+  "source": "Google Maps: lawn care in Opelika, AL",
+  "name": "Southern Pride Landscaping",
+  "brand": "Southern Pride",
+  "tagline": "Landscaping & Maintenance",
+  "city": "Opelika",
+  "zip": "36801",
+  "area": "Opelika and Auburn",
+  "address": "200 N 13th St, Opelika, AL 36801",
+  "phone": "334-332-1690",
+  "rating": 4.5,
+  "reviews": 30,
+  "owner": "Wes",
+  "email": "ce.southernpridelandscaping@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping and maintenance in Opelika",
+  "headline": "More than mow and go.",
+  "sub": "Wes and his team cut, edge and weed, trim shrubs, lay pine straw, handle weed control and fertilizer, fix irrigation and build new backyards.",
+  "services_lede": "A family-owned crew that knows what your yard needs and when.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Maintenance",
+      "title": "Lawn maintenance",
+      "text": "Cut, weed and edge on every visit."
+    },
+    {
+      "key": "fert",
+      "chip": "Weed control",
+      "title": "Weed control & fertilizer",
+      "text": "Weed control and fertilizer handled on schedule."
+    },
+    {
+      "key": "mulch",
+      "chip": "Pine straw",
+      "title": "Pine straw",
+      "text": "Pine straw laid and refreshed through the year."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub trimming",
+      "text": "Shrubs trimmed at the right time of year."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation repair",
+      "text": "Sprinkler systems repaired and kept running."
+    },
+    {
+      "key": "design",
+      "chip": "Design",
+      "title": "Landscape design",
+      "text": "Backyard redesigns, planned by Wes and built by the team."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They know when to trim shrubs, take care of pine straw, manage weed control and fertilizer, and have helped us with several special projects over the years."
+    },
+    {
+      "text": "Southern Pride has maintained our yard over the last several years. They are honest and deliver excellent service every time they come to cut, weed, edge etc at our house."
+    },
+    {
+      "text": "Wes and his crew do a great job. They listen to what you need and deliver - we have been very pleased!"
+    }
+  ],
+  "about_title": "A family-owned team",
+  "about": [
+    "Southern Pride Landscaping is a small, family-owned company on N 13th St in Opelika, led by Wes.",
+    "Some customers have kept them on for about seven years."
+  ],
+  "big_number": "30",
+  "big_number_label": "Google reviews, 4.5 average"
+}

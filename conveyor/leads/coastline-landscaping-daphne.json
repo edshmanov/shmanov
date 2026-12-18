@@ -1,0 +1,91 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "coastline-landscaping-daphne",
+  "template": "c",
+  "hero": "1792716543476-0758eee6f6b8",
+  "pal": 0,
+  "state": "AL",
+  "source": "Google Maps: lawn care in Daphne, AL",
+  "name": "Coastline Landscaping LLC",
+  "brand": "Coastline Landscaping",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Daphne",
+  "zip": "36526",
+  "area": "Daphne and the Eastern Shore",
+  "address": "27821 State Hwy 181 Unit 1002, Daphne, AL 36526",
+  "phone": "251-524-9177",
+  "rating": 4.8,
+  "reviews": 36,
+  "owner": "Josh",
+  "email": "coastlinelandscaping22@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 5:00 PM",
+    "Tuesday: 7:00 AM – 5:00 PM",
+    "Wednesday: 7:00 AM – 5:00 PM",
+    "Thursday: 7:00 AM – 5:00 PM",
+    "Friday: 7:00 AM – 5:00 PM",
+    "Saturday: 7:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping and lawn care in Daphne",
+  "headline": "Yard care, drainage fixes and grading, done right.",
+  "sub": "Josh's crew handles bi-weekly mowing, mulch and shrub trimming, French drains and grading, and pressure washing around Daphne.",
+  "services_lede": "From the weekly cut to fixing where the water goes.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Yards kept cut, edged and blown on a regular schedule."
+    },
+    {
+      "key": "sod",
+      "layer": "sod",
+      "chip": "Drainage",
+      "title": "Drainage & grading",
+      "text": "French drains repaired and backyards regraded so water runs off."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub trimming",
+      "text": "Shrubs trimmed up, with advice on the right time to prune."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Fresh mulch",
+      "text": "New mulch in the beds to freshen up the yard."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Driveways, sidewalks and patios washed clean."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Josh with Coastline Landscaping did an awesome job repairing our French drain."
+    },
+    {
+      "text": "I can absolutely say my backyard grading is level and no more drainage issues."
+    },
+    {
+      "text": "Coastline did a great job keeping my yard cut, edged, and blown. I would highly recommend them. Honest and easy to work with."
+    }
+  ],
+  "about_title": "Josh, the owner",
+  "about": [
+    "Coastline Landscaping is owned by Josh and based on Highway 181 in Daphne.",
+    "Customers mention fast written estimates, on-time crews and fair prices."
+  ],
+  "big_number": "36",
+  "big_number_label": "Google reviews, 4.8 average"
+}

@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "the-yard-doctor-enterprise",
+  "template": "d",
+  "hero": "1689728318937-17d24bc0a65c",
+  "pal": 1,
+  "state": "AL",
+  "source": "Google Maps: lawn care in Enterprise, AL",
+  "name": "The Yard Doctor",
+  "brand": "The Yard Doctor",
+  "tagline": "Lawn Care",
+  "city": "Enterprise",
+  "zip": "36330",
+  "area": "Enterprise",
+  "address": "103 Springdale Drive Apt. 7A, Enterprise, AL 36330",
+  "phone": "334-797-9199",
+  "rating": 5.0,
+  "reviews": 43,
+  "owner": "David",
+  "email": "davidelee2486@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 7:00 PM",
+    "Tuesday: 7:00 AM – 7:00 PM",
+    "Wednesday: 7:00 AM – 7:00 PM",
+    "Thursday: 7:00 AM – 7:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: 8:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Enterprise",
+  "headline": "Set it up bi-weekly. They will show up.",
+  "sub": "David and his crew mow, edge, trim and clean up yards across Enterprise, and bring overgrown properties back to life.",
+  "services_lede": "Reliable lawn care, no chasing anyone down.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing & edging",
+      "text": "Mowing, edging, line trimming and clean-up on a set schedule."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Overgrowth cleanups",
+      "text": "Neglected yards cleared out and everything hauled away."
+    },
+    {
+      "key": "trees",
+      "chip": "Trees",
+      "title": "Tree trimming",
+      "text": "Trees groomed and branches kept off the fence."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulching",
+      "text": "Beds mulched to finish off the yard."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Irrigation fixes",
+      "title": "Irrigation repair",
+      "text": "Irrigation lines fixed when others won't take the job."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "If you set up bi weekly, they WILL show up. You don’t need to worry about chasing these guys down."
+    },
+    {
+      "text": "David and his team came out within the week and completely transformed the landscape, bringing it back to life."
+    },
+    {
+      "text": "Mowing, edging, line trimming and clean-up are all top notch."
+    }
+  ],
+  "about_title": "David, the Yard Doctor",
+  "about": [
+    "The Yard Doctor is David's lawn crew in Enterprise.",
+    "Reviewers mention fair fixed prices, quick replies and yards left with no clippings in the road."
+  ],
+  "big_number": "43",
+  "big_number_label": "Google reviews, all 5 stars"
+}

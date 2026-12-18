@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-18",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-18",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "linhale-landscaping",
+  "template": "b",
+  "hero": "1734303023491-db8037a21f09",
+  "pal": 1,
+  "state": "SC",
+  "source": "Google Maps: lawn care in Florence, SC",
+  "name": "Linhale Landscaping & Lawn Care",
+  "brand": "Linhale Landscaping",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Florence",
+  "zip": "29501",
+  "area": "Florence and the Pee Dee",
+  "address": "3557 Cherrywood Rd, Florence, SC 29501",
+  "phone": "843-616-3511",
+  "rating": 5.0,
+  "reviews": 26,
+  "owner": "Josh",
+  "email": "linhalecompany@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 9:00 PM",
+    "Tuesday: 7:00 AM – 9:00 PM",
+    "Wednesday: 7:00 AM – 9:00 PM",
+    "Thursday: 7:00 AM – 9:00 PM",
+    "Friday: 7:00 AM – 9:00 PM",
+    "Saturday: 7:00 AM – 9:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping and lawn care in Florence",
+  "headline": "Flower beds redone. Lawn kept sharp.",
+  "sub": "Josh and his team mow, rebuild flower beds with mulch or river rock, and put in sprinkler systems around Florence. One call and they follow through.",
+  "services_lede": "Weekly mowing and the bigger projects, from one crew that calls you back.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing & upkeep",
+      "text": "Regular cuts that leave the yard looking good every time."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower bed makeovers",
+      "text": "Old beds cleaned out and reworked, from pine straw to river rock."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulch & weed barrier",
+      "text": "New weed barrier down and fresh mulch on top."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler systems",
+      "text": "Sprinkler systems installed, even on a sizable yard."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Landscaping",
+      "title": "Landscape projects",
+      "text": "New plantings and installs, planned with you first."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I am happy with the work performed.  They were punctual. Landscaped, cleaned my flower beds and put down new weed barrier and reapplied new mulch."
+    },
+    {
+      "text": "…they changed them over to river rock which was an amazing upgrade!!! They are very dependable & very professional."
+    },
+    {
+      "text": "Josh and his team are very professional and punctual! My yard always looks soo good when they are done."
+    }
+  ],
+  "about_title": "Josh and his team",
+  "about": [
+    "Linhale Landscaping & Lawn Care works out of Cherrywood Road in Florence.",
+    "Customers say Josh calls back, shows up on time and doesn't try to oversell."
+  ],
+  "big_number": "26",
+  "big_number_label": "Google reviews, all 5 stars"
+}
