@@ -1,0 +1,75 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "southern-green-lawn-care",
+  "template": "e",
+  "hero": "1740822399239-6f0eb5cabc76",
+  "pal": 0,
+  "state": "GA",
+  "source": "Google Maps: lawn care near Statesboro, GA",
+  "name": "Southern Green Lawn Care",
+  "brand": "Southern Green Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Statesboro",
+  "zip": "30461",
+  "area": "Statesboro and Bulloch County",
+  "address": "3623 Zettwell Rd, Statesboro, GA 30461",
+  "phone": "561-537-0742",
+  "rating": 4.9,
+  "reviews": 44,
+  "owner": "Billy",
+  "email": "sglcga@gmail.com",
+  "kicker": "Lawn care in Statesboro",
+  "headline": "No more weekend yard duty.",
+  "sub": "Billy and his crew mow, edge and trim lawns, make over flower beds, clean up yards and take on landscaping projects for homes and businesses around Statesboro.",
+  "services_lede": "Lawn care, beds and bigger projects from one Statesboro crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Mowing, edging and weed eating, with a walk-around at the end."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds and landscaping",
+      "text": "Tired beds made over and new landscaping put in."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub trimming",
+      "text": "Shrubbery trimmed and shaped."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Backyards cleaned up and grounds kept neat all year."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Billy and his team have been keeping me from weekend yard work duty for years. They are timely, and professional."
+    },
+    {
+      "text": "I recently asked them for help in our flower beds which were in much need of a makeover. What a difference."
+    },
+    {
+      "text": "They not only do lawn care, but will be a valuable partner when taking on landscape design projects too."
+    }
+  ],
+  "about_title": "Billy, based in Statesboro",
+  "about": [
+    "Southern Green Lawn Care works out of Zettwell Rd in Statesboro.",
+    "Customers say Billy answers fast, listens to what they want and keeps prices fair."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 44 Google reviews"
+}

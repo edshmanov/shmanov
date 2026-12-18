@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Southern Green Lawn Care | Lawn Care &amp; Landscaping in Statesboro, GA</title>
+<meta name="description" content="Southern Green Lawn Care: lawn care &amp; landscaping in Statesboro, GA. Free quotes. Call 561-537-0742.">
+<meta name="theme-color" content="#0F1712">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Southern Green Lawn Care: website concept">
+<meta property="og:description" content="A website made for Southern Green Lawn Care in Statesboro, GA.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+  /* "Crew truck": a dark, loud page that reads like the side of a work truck.
+     One chunky grotesque, a dark ground, one bright accent. Services are photo tiles, reviews slide sideways. */
+  :root{--bg:#0F1712;--card:#1B2620;--acc:#C6F04D;--on:#0F1712;--txt:#F2F1EA;--muted:#A9B0A6;--line:rgba(255,255,255,.12);--g:16px}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.55 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 var(--g)}
+  h1,h2,h3{margin:0;font-weight:800;line-height:.92;letter-spacing:-.03em;text-wrap:balance}
+  h2{font-size:clamp(40px,10vw,76px)}
+  h2 span{color:var(--acc)}
+  p{margin:0}
+  .concept{background:var(--acc);color:var(--on);font-size:13px;text-align:center;padding:8px var(--g);line-height:1.35;font-weight:500}
+  .concept a{font-weight:800}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 24px;border:0;border-radius:14px;font:800 18px/1 "Bricolage Grotesque",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-acc{background:var(--acc);color:var(--on)}
+  .btn-acc:hover{filter:brightness(1.06)}
+  .btn-ghost{box-shadow:inset 0 0 0 2px var(--line);color:var(--txt);background:transparent}
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;height:64px}
+  .mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;min-width:0}
+  .mark i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--acc);color:var(--on);font-style:normal;font-size:15px}
+  .mark span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .navcall{flex:none;font-weight:700;text-decoration:none;white-space:nowrap;font-size:15px;padding:9px 14px;border-radius:999px;background:var(--card)}
+
+  .hero{padding:18px 0 28px}
+  .hero .tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--muted)}
+  .hero .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+  .hero .name{font-size:clamp(52px,15vw,150px);font-weight:800;line-height:.86;letter-spacing:-.045em;margin-top:12px;overflow-wrap:break-word}
+  .hero .name.l{font-size:clamp(46px,12.5vw,130px)}.hero .name.xl{font-size:clamp(40px,10.6vw,116px)}
+  .hero .name em{font-style:normal;color:var(--acc)}
+  .hero h1{font-size:clamp(22px,5.4vw,34px);font-weight:500;letter-spacing:-.01em;line-height:1.15;margin-top:18px;max-width:26ch;color:#DADDD3}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .shot{position:relative;margin-top:26px;border-radius:22px;overflow:hidden}
+  .shot img{display:block;width:100%;height:clamp(260px,64vw,560px);object-fit:cover}
+  .sticker{position:absolute;left:14px;bottom:14px;background:var(--acc);color:var(--on);border-radius:16px;padding:12px 16px;transform:rotate(-3deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .sticker b{display:block;font-size:40px;line-height:.9;letter-spacing:-.03em}
+  .sticker span{font-size:13px;font-weight:700}
+  .sample{position:absolute;right:12px;top:12px;font-size:12px;background:rgba(0,0,0,.45);padding:4px 9px;border-radius:999px}
+
+  .steps{padding:56px 0 20px}
+  .steps ol{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
+  .steps li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:16px}
+  .steps li b{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:var(--bg);color:var(--acc);font-size:28px}
+  .steps li strong{display:block;font-size:20px}
+  .steps li span{color:var(--muted);font-size:15px}
+
+  .svc{padding:56px 0}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+  .tile{position:relative;border-radius:18px;overflow:hidden;min-height:200px;background:var(--card)}
+  .tile:first-child{grid-column:1/-1;min-height:250px}
+  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.82))}
+  .tile div{position:absolute;left:14px;right:14px;bottom:14px;z-index:1}
+  .tile h3{font-size:clamp(22px,5.6vw,30px)}
+  .tile p{font-size:14px;color:#D9DCD3;margin-top:6px;line-height:1.35}
+  .tile:nth-child(n+2) p{display:none}
+  .svc .lede{color:var(--muted);margin-top:12px;max-width:44ch}
+
+  .rev{padding:30px 0 60px}
+  .rev .top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+  .rev .big{font-size:clamp(64px,18vw,120px);font-weight:800;line-height:.8;color:var(--acc);letter-spacing:-.05em}
+  .rev .big small{display:block;font-size:15px;color:var(--muted);letter-spacing:0;font-weight:600;margin-top:8px}
+  .slide{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:24px;padding-bottom:6px;scrollbar-width:none}
+  .slide::-webkit-scrollbar{display:none}
+  .card{scroll-snap-align:start;margin:0;background:var(--txt);color:#141A15;border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:220px}
+  .card blockquote{margin:0;font-size:clamp(19px,4.8vw,22px);line-height:1.3;font-weight:500}
+  .card figcaption{font-size:13px;font-weight:700;display:flex;justify-content:space-between;color:#5A6158}
+  .card .st{color:#E0A21B;letter-spacing:2px}
+  .hint{font-size:13px;color:var(--muted);margin-top:10px}
+
+  .about{padding:60px 0;border-top:1px solid var(--line)}
+  .about .wrap{display:grid;gap:24px}
+  .about img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
+  .about p{color:#C9CEC4;max-width:56ch}
+  .about p+p{margin-top:12px}
+  .about h2{margin-bottom:16px;font-size:clamp(36px,8.5vw,60px)}
+
+  .quote{padding:60px 0;background:var(--card)}
+  .quote .wrap{display:grid;gap:26px}
+  .quote .lead p{color:var(--muted);margin-top:12px}
+  .quote .ph{display:block;margin-top:18px;font-weight:800;font-size:clamp(42px,12vw,72px);line-height:.95;letter-spacing:-.03em;text-decoration:none;color:var(--acc)}
+  .quote small{display:block;color:var(--muted);margin-top:8px;font-size:15px}
+  form{display:grid;gap:14px;background:var(--bg);border-radius:20px;padding:20px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend,label{font-size:14px;font-weight:700;color:#DADDD3}
+  legend{margin-bottom:8px;padding:0}
+  label{display:grid;gap:6px}
+  input,select,textarea{font:500 17px "Bricolage Grotesque",sans-serif;color:var(--txt);background:var(--card);border:2px solid transparent;border-radius:12px;padding:11px 12px;min-height:50px;width:100%}
+  input::placeholder,textarea::placeholder{color:#7D857B}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
+  input[aria-invalid="true"]{border-color:#FF7A59}
+  textarea{min-height:90px;resize:vertical}
+  .picks{display:flex;flex-wrap:wrap;gap:6px}
+  .picks input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:12px;background:var(--card);font-size:15px;cursor:pointer}
+  .picks input:checked+label{background:var(--acc);color:var(--on)}
+  .picks input:focus-visible+label{outline:3px solid var(--acc);outline-offset:2px}
+  .err{color:#FF9A80;font-size:14px;font-weight:700}
+  .ok{background:var(--card);border-radius:12px;padding:14px 16px}
+  .ok b{display:block}.ok small{color:var(--muted)}
+
+  footer{padding:30px 0;font-size:15px;color:var(--muted)}
+  footer .wrap{display:grid;gap:4px}
+  footer b{font-size:28px;color:var(--txt);letter-spacing:-.02em}
+  .offer{padding:0 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{background:var(--acc);color:var(--on);border-radius:22px;padding:24px;display:grid;gap:14px}
+  .offer h2{font-size:clamp(34px,8vw,54px)}
+  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px;font-weight:500}
+  .offer .price{font-size:46px;font-weight:800;line-height:1;letter-spacing:-.03em}
+  .offer .price small{font-size:16px;font-weight:600;letter-spacing:0}
+  .offer .btn{background:var(--on);color:var(--acc)}
+  .offer .fine{font-size:14px;font-weight:500}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:rgba(10,14,11,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .bar .btn{width:100%;min-height:48px}
+  @media (min-width:760px){
+    .steps ol{grid-template-columns:repeat(3,1fr)}
+    .tiles{grid-template-columns:repeat(3,1fr)}
+    .tile:first-child{grid-column:span 2;grid-row:span 2}
+    .slide{grid-auto-columns:calc((100% - 24px)/3)}
+    .hint{display:none}
+  }
+  @media (min-width:960px){
+    .bar{display:none}.offer{padding-bottom:56px}
+    .hero{padding-top:36px}
+    .about .wrap{grid-template-columns:.9fr 1.1fr;align-items:center;gap:56px}
+    .quote .wrap{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+    form{grid-template-columns:1fr 1fr;padding:28px}
+    form .full{grid-column:1/-1}
+    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:36px 40px}
+  }
+</style>
+</head>
+<body>
+<div class="concept"><b>Website concept</b> made for Southern Green Lawn Care by Ed Shmanov. Sample photos, yours go here. <a href="#offer">How to make it yours</a></div>
+
+<header class="nav"><div class="wrap"><a class="mark" href="#top"><i>SG</i><span>Southern Green Lawn Care</span></a><a class="navcall" href="tel:+15615370742">561-537-0742</a></div></header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="tag">Lawn care in Statesboro</span>
+      <div class="name">Southern Green Lawn <em>Care</em></div>
+      <h1>No more weekend yard duty.</h1>
+      <div class="ctas"><a class="btn btn-acc" href="#quote">Get a free quote</a><a class="btn btn-ghost" href="tel:+15615370742">Call 561-537-0742</a></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1740822399239-6f0eb5cabc76?w=1800&amp;q=75&amp;auto=format&amp;fit=crop" alt="A well-kept lawn"><span class="sample">Sample photo</span><div class="sticker"><b>4.9★</b><span>44 Google reviews</span></div></div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="wrap">
+      <h2>Easy as <span>1, 2, 3.</span></h2>
+      <ol>
+        <li><b>1</b><div><strong>Send a few photos</strong><span>Use the form below or just call.</span></div></li>
+        <li><b>2</b><div><strong>Get a free quote</strong><span>Billy looks at the yard and gives you a price.</span></div></li>
+        <li><b>3</b><div><strong>Enjoy the yard</strong><span>The crew does the work and cleans up.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="svc" id="services">
+    <div class="wrap">
+      <h2>What we <span>do.</span></h2>
+      <p class="lede">Lawn care, beds and bigger projects from one Statesboro crew.</p>
+      <div class="tiles"><div class="tile"><img src="https://images.unsplash.com/photo-1780419748459-075ce111534a?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Lawn maintenance</h3><p>Mowing, edging and weed eating, with a walk-around at the end.</p></div></div><div class="tile"><img src="https://images.unsplash.com/photo-1740823434562-e81d21a4f5c2?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Flower beds and landscaping</h3><p>Tired beds made over and new landscaping put in.</p></div></div><div class="tile"><img src="https://images.unsplash.com/photo-1784641337536-329644723325?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Shrub trimming</h3><p>Shrubbery trimmed and shaped.</p></div></div><div class="tile"><img src="https://images.unsplash.com/photo-1760954100850-63e8a6d72453?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><div><h3>Yard cleanups</h3><p>Backyards cleaned up and grounds kept neat all year.</p></div></div></div>
+    </div>
+  </section>
+
+  
+  <section class="rev" id="reviews">
+    <div class="wrap">
+      <div class="top"><h2>Real <span>reviews.</span></h2><div class="big">4.9<small>out of 5 · 44 on Google</small></div></div>
+      <div class="slide"><figure class="card"><blockquote>Billy and his team have been keeping me from weekend yard work duty for years. They are timely, and professional.</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure><figure class="card"><blockquote>I recently asked them for help in our flower beds which were in much need of a makeover. What a difference.</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure><figure class="card"><blockquote>They not only do lawn care, but will be a valuable partner when taking on landscape design projects too.</blockquote><figcaption><span>Google review</span><span class="st" aria-hidden="true">★★★★★</span></figcaption></figure></div>
+      <p class="hint">Swipe for more →</p>
+    </div>
+  </section>
+  
+
+  <section class="about">
+    <div class="wrap">
+      <img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?w=1000&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy">
+      <div><h2>Billy, based in Statesboro</h2><p>Southern Green Lawn Care works out of Zettwell Rd in Statesboro.</p><p>Customers say Billy answers fast, listens to what they want and keeps prices fair.</p></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div class="lead"><h2>Free <span>quote.</span></h2><p>Tell us what the yard needs. Photos help us give you a better price.</p><a class="ph" href="tel:+15615370742">561-537-0742</a><small>Serving Statesboro and Bulloch County</small></div>
+      <form id="qForm" novalidate>
+        <fieldset class="full"><legend>What do you need?</legend>
+          <div class="picks"><input type="checkbox" id="q-mow"><label for="q-mow">Mowing</label><input type="checkbox" id="q-design"><label for="q-design">Flower beds</label><input type="checkbox" id="q-trim"><label for="q-trim">Shrubs</label><input type="checkbox" id="q-cleanup"><label for="q-cleanup">Cleanups</label></div>
+        </fieldset>
+        <label>Your name<input id="qName" autocomplete="name"></label>
+        <label>Phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label class="full">Address<input id="qAddr" autocomplete="street-address"></label>
+        <label class="full">Anything else?<textarea id="qNotes" placeholder="Front yard is overgrown and the hedges need a cut. About 1/4 acre."></textarea></label>
+        <label class="full">Photos of the yard (optional)<input type="file" accept="image/*" multiple></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can call you back.</p>
+        <button class="btn btn-acc full" type="submit">Send for a free quote</button>
+        <div class="ok full" id="qDone" role="status" hidden><b>Sent. Billy will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Southern Green Lawn Care</b><span>Lawn Care &amp; Landscaping in Statesboro and Bulloch County</span><span>3623 Zettwell Rd, Statesboro, GA 30461</span><span><a href="tel:+15615370742">561-537-0742</a></span></div></footer>
+
+<div class="offer" id="offer"><div class="wrap"><div class="box">
+  <div><h2>This site is ready for you.</h2><ul style="margin-top:12px"><li>On your own .com, with your name on it</li><li>Quote requests land in your email, with the photos</li><li>I host it, keep it running and make changes when you ask</li></ul></div>
+  <div style="display:grid;gap:10px"><div class="price">$800 <small>once, then $29/month</small></div><a class="btn" href="mailto:edshmanov@gmail.com?subject=Website%20for%20Southern%20Green%20Lawn%20Care&body=Hi%20Ed%2C%20I%20saw%20the%20website%20you%20made%20for%20Southern%20Green%20Lawn%20Care.%20">Email Ed</a><p class="fine">Ed Shmanov · edshmanov@gmail.com</p></div>
+</div></div></div>
+
+<div class="bar"><a class="btn btn-ghost" href="tel:+15615370742">Call</a><a class="btn btn-acc" href="#quote">Free quote</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('qForm'),err=document.getElementById('qErr'),done=document.getElementById('qDone');
+  f.addEventListener('submit',function(e){e.preventDefault();var req=[document.getElementById('qName'),document.getElementById('qPhone')];var miss=req.filter(function(i){return !i.value.trim()});req.forEach(function(i){i.setAttribute('aria-invalid',miss.indexOf(i)>-1?'true':'false')});if(miss.length){err.hidden=false;miss[0].focus();return;}err.hidden=true;done.hidden=false;});
+})();
+</script>
+</body>
+</html>

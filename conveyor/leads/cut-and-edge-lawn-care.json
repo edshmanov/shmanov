@@ -1,0 +1,81 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "cut-and-edge-lawn-care",
+  "template": "c",
+  "hero": "1770664945615-52203ab54c88",
+  "pal": 4,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Royal Palm Beach, FL",
+  "name": "Cut & Edge Lawn Care",
+  "brand": "Cut & Edge Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Royal Palm Beach",
+  "zip": "33411",
+  "area": "Royal Palm Beach and La Mancha",
+  "address": "308 La Mancha Ave, Royal Palm Beach, FL 33411",
+  "phone": "561-808-3127",
+  "rating": 5.0,
+  "reviews": 14,
+  "owner": "Paul",
+  "email": "cutandedgelawncarellc@gmail.com",
+  "kicker": "Lawn care in Royal Palm Beach",
+  "headline": "The lawn the neighbors ask about.",
+  "sub": "Paul mows, fertilizes, trims trees and puts in new landscaping around Royal Palm Beach, and shows up fast when a tree comes down or a storm is on the way.",
+  "services_lede": "Steady upkeep from an owner who treats the lawn like his own.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing and edging that never feels rushed."
+    },
+    {
+      "key": "fert",
+      "chip": "Fertilizing",
+      "title": "Fertilizing",
+      "text": "Feeding that keeps the lawn healthy and green."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees kept properly trimmed and neat year-round."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "New landscaping",
+      "text": "New beds and plants, with tips to keep them looking good."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulching",
+      "text": "Fresh mulch in the beds."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I called Paul because my last lawn care experience was pitiful… I cannot get over the difference he made. I can’t remember the last time it looked so good."
+    },
+    {
+      "text": "He does great quality work, prompt, communicates well, and shows up whenever an issues arises, like a fallen tree or hurricane prep."
+    },
+    {
+      "text": "They also fertilize my lawn and provide a host of other services. Pricing is fair and honestly at this point I wouldn’t go anywhere else."
+    }
+  ],
+  "about_title": "Paul, based in Royal Palm Beach",
+  "about": [
+    "Cut & Edge Lawn Care is on La Mancha Ave in Royal Palm Beach.",
+    "Some customers have kept Paul as their landscaper for five years."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 14 Google reviews"
+}

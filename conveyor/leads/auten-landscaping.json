@@ -1,0 +1,83 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "auten-landscaping",
+  "template": "b",
+  "hero": "1458245201577-fc8a130b8829",
+  "pal": 0,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Seminole, FL",
+  "name": "Auten Landscaping LLC",
+  "brand": "Auten Landscaping",
+  "tagline": "Landscaping",
+  "city": "Seminole",
+  "zip": "33772",
+  "area": "Seminole and Pinellas County",
+  "address": "10548 86th Ave North, Seminole, FL 33772",
+  "phone": "727-808-6123",
+  "rating": 5.0,
+  "reviews": 19,
+  "owner": "Ryan",
+  "email": "autenlandscaping@gmail.com",
+  "kicker": "Landscaping in Seminole",
+  "headline": "Backyards that flood, rebuilt into yards you love.",
+  "sub": "Ryan and Chantelle plan and build new landscaping around Seminole: fresh sod, paver patios, rock and mulch beds, and regrading with French drains where the water sits.",
+  "services_lede": "A family-owned crew that plans the yard with you, then builds it.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Landscape design",
+      "title": "Landscape design and install",
+      "text": "Plans and suggestions that are practical, then the plants and beds put in."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "New sod",
+      "text": "Old sod pulled and the whole front and back resodded."
+    },
+    {
+      "key": "drainage",
+      "layer": "cleanup",
+      "chip": "Drainage",
+      "title": "Grading and French drains",
+      "text": "Yards regraded and French drains added to stop flooding."
+    },
+    {
+      "key": "patio",
+      "layer": "pressure",
+      "chip": "Paver patios",
+      "title": "Paver patios and walkways",
+      "text": "New paver patios, pads and front entry walkways."
+    },
+    {
+      "key": "mulch",
+      "chip": "Rock and mulch",
+      "title": "Rock, shell and mulch",
+      "text": "Rock or shell around the pool and fresh mulch in the side yards."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Ryan came up with a plan to regrade the front and back, and add French drains to stop the flooding. We also resodded the entire front and back, did an entire new paver patio, and added landscaping."
+    },
+    {
+      "text": "The plans and suggestions they made for our yard were practical, economical and beautiful. They are the most hard working people you will ever meet."
+    },
+    {
+      "text": "Ryan is a pleasure to work with. He is professional, easy to work with, and I am delighted with the work he carried out for me over three days."
+    }
+  ],
+  "about_title": "Ryan and Chantelle, based in Seminole",
+  "about": [
+    "Auten Landscaping is a family-owned business on 86th Ave North in Seminole.",
+    "Customers say Ryan answers his phone, shows up on time and meets with them to plan the job, even on a Sunday."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 19 Google reviews"
+}

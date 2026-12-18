@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "mulligans-lawn-landscaping",
+  "template": "a",
+  "pal": 1,
+  "state": "GA",
+  "source": "Google Maps: lawn care near Kingsland, GA",
+  "name": "Mulligan's Lawn & Landscaping",
+  "brand": "Mulligan's Lawn & Landscaping",
+  "tagline": "Lawn & Landscaping",
+  "city": "Woodbine",
+  "zip": "31569",
+  "area": "Woodbine, Kingsland and Camden County",
+  "address": "58 Manchester Ct, Woodbine, GA 31569",
+  "phone": "912-464-1916",
+  "rating": 4.6,
+  "reviews": 20,
+  "owner": "Ty",
+  "email": "ty.n.mulligan@gmail.com",
+  "kicker": "Lawn care in Camden County",
+  "headline": "Overgrown yard? Ty can usually come out fast.",
+  "sub": "Ty mows, trims hedges and trees, weeds and mulches flower beds around Woodbine and Kingsland, and often fits new customers in within a day or two.",
+  "services_lede": "One-time rescues and monthly upkeep from a local crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Mowing and edging, one time or on a regular schedule."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Overgrown yards",
+      "title": "Overgrown yard cleanup",
+      "text": "Yards that got away from you, brought back to looking new."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges and trees",
+      "title": "Hedge and tree trimming",
+      "text": "Hedges, shrubs and trees trimmed and cleared around."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Flower beds and mulch",
+      "text": "Beds weeded, mulched and kept up month to month."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I inquired last Friday, and had my grass mowed by the following Tuesday. Cannot recommend this company enough."
+    },
+    {
+      "text": "Ty was professional and highly efficient. He had my yard looking 1000 times better in 2 hours."
+    },
+    {
+      "text": "They don't just cut and trim, rather they ask you what your needs and expectations are, and then exceed expectations."
+    }
+  ],
+  "about_title": "Ty, based in Woodbine",
+  "about": [
+    "Mulligan's Lawn & Landscaping works out of Manchester Ct in Woodbine.",
+    "Customers say Ty shows up on time, prices fairly and finishes before the deadline he sets."
+  ],
+  "big_number": "4.6",
+  "big_number_label": "stars from 20 Google reviews"
+}

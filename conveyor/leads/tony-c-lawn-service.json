@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "tony-c-lawn-service",
+  "template": "a",
+  "pal": 2,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Immokalee, FL",
+  "name": "Tony C. Lawn Service LLC",
+  "brand": "Tony C. Lawn Service",
+  "tagline": "Lawn Service",
+  "city": "Immokalee",
+  "zip": "34142",
+  "area": "Immokalee and Collier County",
+  "address": "1509 Immokalee Dr, Immokalee, FL 34142",
+  "phone": "239-675-8720",
+  "rating": 4.8,
+  "reviews": 18,
+  "owner": "Tony",
+  "email": "tonyslawn1108@gmail.com",
+  "kicker": "Lawn care in Immokalee",
+  "headline": "From Amazon to tropical, on a steady schedule.",
+  "sub": "Tony mows, trims trees and bushes, cleans up yards and handles storm damage around Immokalee, and sends photos when the job is done.",
+  "services_lede": "Reliable lawn care that shows up when it says it will.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Mowing on a regular route, weekly or twice a month."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Bush and flower trimming",
+      "text": "Trees, bushes and flowers kept nicely trimmed."
+    },
+    {
+      "key": "trees",
+      "chip": "Trees",
+      "title": "Tree help",
+      "text": "Tree problems handled fast, even right after a hurricane."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanup",
+      "text": "Overgrown yards cut back and cleaned up."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He makes our yard go from m Amazon to tropical. His prices are reasonable and he is professional, always on time and provides great services."
+    },
+    {
+      "text": "Called Tony. He answered his phone in the aftermath of the hurricane. Handled my tree problem the very next day."
+    },
+    {
+      "text": "Tony did our lawn as well as kept our trees and bushes nicely trimmed up all for a great price."
+    }
+  ],
+  "about_title": "Tony, based in Immokalee",
+  "about": [
+    "Tony C. Lawn Service works out of Immokalee Dr in Immokalee.",
+    "Customers say Tony answers calls and texts, keeps his weekly route and sends pictures of the finished work."
+  ],
+  "big_number": "4.8",
+  "big_number_label": "stars from 18 Google reviews"
+}

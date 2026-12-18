@@ -1,0 +1,76 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "ret-lawn-service",
+  "template": "c",
+  "hero": "1734079692079-aae7e24a7035",
+  "pal": 1,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Winter Springs, FL",
+  "name": "RET Lawn service and landscaping",
+  "brand": "RET Lawn Service",
+  "tagline": "Lawn Service & Landscaping",
+  "city": "Winter Springs",
+  "zip": "32708",
+  "area": "Winter Springs and Seminole County",
+  "address": "344 San Rafael St, Winter Springs, FL 32708",
+  "phone": "407-912-7481",
+  "rating": 5.0,
+  "reviews": 17,
+  "owner": "Raul",
+  "email": "rulo072304@gmail.com",
+  "kicker": "Lawn care in Winter Springs",
+  "headline": "A father and son who sweat the details.",
+  "sub": "Raul and his dad mow, edge and trim lawns around Winter Springs, pick up every stick and pine cone before they leave, and take on yard projects too.",
+  "services_lede": "Regular lawn care from a family crew that takes its time.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Mowing on a regular schedule, with a heads-up when rain changes the day."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging",
+      "title": "Edging and trimming",
+      "text": "Careful edging and weed eating along every bed, walk and fence."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanup",
+      "text": "Litter, sticks and pine cones picked up so the yard looks finished."
+    },
+    {
+      "key": "projects",
+      "layer": "design",
+      "chip": "Yard projects",
+      "title": "Yard projects",
+      "text": "Old rocks and roots cleared out and patios and beds refreshed."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I’ve never had a lawn crew take the time to walk around my yard with a garbage bag to pick up litter, sticks, pine cones—everything. That alone impressed me."
+    },
+    {
+      "text": "Raul has been servicing our lawn and landscaping for about two years now and he really takes pride and the work that he does."
+    },
+    {
+      "text": "Family business, friendly and always ontime. Great letting us know if it is raining when they will be over."
+    }
+  ],
+  "about_title": "Father and son in Winter Springs",
+  "about": [
+    "RET Lawn Service and Landscaping is a family business on San Rafael St in Winter Springs.",
+    "Customers say Raul and his dad are flexible with schedules, polite and fairly priced."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 17 Google reviews"
+}

@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "dcs-landscaping",
+  "template": "b",
+  "hero": "1780419748459-075ce111534a",
+  "pal": 1,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Port Charlotte, FL",
+  "name": "Dc's landscaping and trees service LLC",
+  "brand": "DC's Landscaping",
+  "tagline": "Landscaping & Tree Service",
+  "city": "Port Charlotte",
+  "zip": "33952",
+  "area": "Port Charlotte and Charlotte County",
+  "address": "3325 S Tamiami Trl, Port Charlotte, FL 33952",
+  "phone": "941-623-3971",
+  "rating": 5.0,
+  "reviews": 26,
+  "owner": "Daniel",
+  "email": "dcslandscaping87@gmail.com",
+  "kicker": "Landscaping in Port Charlotte",
+  "headline": "Rock, pavers and curbing, done the right way.",
+  "sub": "Daniel and his crew lay rock and pavers, put in curbing and sod, level and grade yards and trim around Port Charlotte, and ask you to look over the work before they go.",
+  "services_lede": "A small company that skips the shortcuts.",
+  "services": [
+    {
+      "key": "rock",
+      "layer": "mulch",
+      "chip": "Rock",
+      "title": "Rock landscaping",
+      "text": "Rock around the house, with the price adjusted if fewer rocks are needed."
+    },
+    {
+      "key": "patio",
+      "layer": "pressure",
+      "chip": "Pavers",
+      "title": "Pavers and patios",
+      "text": "Paver pads and patios on ground leveled first."
+    },
+    {
+      "key": "curbing",
+      "layer": "design",
+      "chip": "Curbing",
+      "title": "Curbing and beds",
+      "text": "Landscape curbing, weed removal and new beds."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod and grading",
+      "title": "Sod and grading",
+      "text": "Lots cleared, graded and sodded."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming",
+      "text": "Trimming and general landscaping upkeep."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He does everything the right way and no shortcuts. He always wants you to inspect his work to make sure you are satisfied."
+    },
+    {
+      "text": "Daniel and his cousin did curbing, weed removal , paver pad and rock placement for us. So pleased with everything…"
+    },
+    {
+      "text": "They did a great job. And they are honest. Less rocks were needed than originally quoted and the adjusted the price."
+    }
+  ],
+  "about_title": "Daniel, based in Port Charlotte",
+  "about": [
+    "DC's Landscaping and Trees Service is on S Tamiami Trl in Port Charlotte.",
+    "Customers say Daniel answers questions fast, prices fairly and works hard alongside his crew."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 26 Google reviews"
+}

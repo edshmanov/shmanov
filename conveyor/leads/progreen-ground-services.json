@@ -1,0 +1,82 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-17",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-17",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "progreen-ground-services",
+  "template": "d",
+  "hero": "1764421175587-f1fe472c411d",
+  "pal": 2,
+  "state": "FL",
+  "source": "Google Maps: lawn care near Apopka, FL",
+  "name": "ProGreen Ground Services, LLC.",
+  "brand": "ProGreen Ground Services",
+  "tagline": "Irrigation & Lawn Care",
+  "city": "Apopka",
+  "zip": "32712",
+  "area": "Apopka and Central Florida",
+  "address": "581 N Park Ave, Apopka, FL 32712",
+  "phone": "407-459-3317",
+  "rating": 4.8,
+  "reviews": 37,
+  "owner": "Ken",
+  "email": "progreengroundservices@gmail.com",
+  "kicker": "Irrigation and lawn care in Apopka",
+  "headline": "Sprinkler leak? Ken is often there the same day.",
+  "sub": "Ken and his team fix and install irrigation systems and pumps around Apopka, and keep lawns mowed, sodded and trimmed for homes and businesses.",
+  "services_lede": "Sprinklers that work and a lawn that gets cared for, from one local team.",
+  "services": [
+    {
+      "key": "irrigation",
+      "chip": "Irrigation",
+      "title": "Irrigation repair",
+      "text": "Leaks, broken valves, dead zones and pumps found and fixed, often the same day."
+    },
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing and upkeep for homes and commercial properties."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod",
+      "text": "New sod put down where the lawn needs it."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge trimming",
+      "text": "Long rows of tall shrubs cut back, with the cleanup done."
+    },
+    {
+      "key": "rock",
+      "layer": "mulch",
+      "chip": "Rock",
+      "title": "Rock and landscaping",
+      "text": "Old rock removed and new rock laid to finish the property."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Ken was at my house within an hour after answering my phone call directly. Fixed the problem correctly the first time and diagnosed and fixed a second problem that I've had for years with another zone."
+    },
+    {
+      "text": "They have taken care of mowing our lawn regularly, putting down sod, and some other lawn maintenance."
+    },
+    {
+      "text": "Needed hedge trimming for a long line of tall shrubbery along a private drive. Service was scheduled just a few days from my call, and the work was excellent…"
+    }
+  ],
+  "about_title": "Ken, based in Apopka",
+  "about": [
+    "ProGreen Ground Services works out of N Park Ave in Apopka.",
+    "Customers say Ken answers the phone himself, explains the problem and gives an estimate before the work."
+  ],
+  "big_number": "4.8",
+  "big_number_label": "stars from 37 Google reviews"
+}
