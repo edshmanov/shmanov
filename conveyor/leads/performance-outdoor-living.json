@@ -1,0 +1,77 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "performance-outdoor-living",
+  "template": "c",
+  "hero": "1792716543476-0758eee6f6b8",
+  "pal": 0,
+  "state": "TX",
+  "source": "Google Maps: lawn care in Orange, TX",
+  "name": "Performance Outdoor Living",
+  "brand": "Performance Outdoor Living",
+  "tagline": "Landscaping",
+  "city": "Port Arthur",
+  "zip": "77642",
+  "area": "Port Arthur and Orange",
+  "address": "8747 9th Ave, Port Arthur, TX 77642",
+  "phone": "409-550-6188",
+  "rating": 4.7,
+  "reviews": 21,
+  "email": "performancelandscapeservices@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: 8:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping in Port Arthur",
+  "headline": "Call today. Quote today. Done tomorrow.",
+  "sub": "A landscaping crew in Port Arthur that lays sod, weeds and mulches beds and moves plants, usually the day after you call.",
+  "services_lede": "Quick, fair-priced landscaping.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "Pallets of grass laid for a full lawn right away."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "New landscaping",
+      "text": "Beds planned, planted and finished."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Beds and mulch",
+      "text": "Flower beds weeded, plants moved and fresh mulch put down."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Came out gave me a reasonable quote & had the job done the next day!!"
+    },
+    {
+      "text": "We had 3 pallets of grass laid and a flower bed weeded, plants moved and mulch. Great work!"
+    },
+    {
+      "text": "Did a great job at a fair price for my landscaping."
+    }
+  ],
+  "about_title": "The crew",
+  "about": [
+    "Performance Outdoor Living is a landscaping crew based in Port Arthur.",
+    "They bid the job, then come back and finish it fast, and come back again if a plant needs replanting."
+  ],
+  "big_number": "4.7",
+  "big_number_label": "stars from 21 Google reviews"
+}

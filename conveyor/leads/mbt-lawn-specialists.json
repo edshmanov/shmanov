@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "mbt-lawn-specialists",
+  "template": "b",
+  "hero": "1764969370921-7c8df49171cd",
+  "pal": 2,
+  "state": "TX",
+  "source": "Google Maps: lawn care in Huntsville, TX",
+  "name": "MBT Lawn Specialists",
+  "brand": "MBT Lawn Specialists",
+  "tagline": "Lawn & Landscape",
+  "city": "Huntsville",
+  "zip": "77340",
+  "area": "Huntsville",
+  "address": "1368 Elkins Lake, Huntsville, TX 77340",
+  "phone": "936-714-7243",
+  "rating": 4.6,
+  "reviews": 45,
+  "owner": "Derek",
+  "email": "mbtlawn@yahoo.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 5:00 PM",
+    "Tuesday: 7:00 AM – 5:00 PM",
+    "Wednesday: 7:00 AM – 5:00 PM",
+    "Thursday: 7:00 AM – 5:00 PM",
+    "Friday: 7:00 AM – 5:00 PM",
+    "Saturday: 10:00 AM – 4:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn & landscape in Huntsville",
+  "headline": "Mowing, retaining walls, drainage. One crew.",
+  "sub": "Derek and his crew handle routine mowing and the bigger projects around Huntsville: retaining walls, sod, rock beds, patios and erosion fixes.",
+  "services_lede": "From the weekly cut to the project you keep putting off.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Routine residential mowing, with extra visits when you have an event."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Drainage",
+      "title": "Drainage & erosion",
+      "text": "Functional landscaping that moves water away and holds the soil."
+    },
+    {
+      "key": "design",
+      "chip": "Walls & patios",
+      "title": "Retaining walls & patios",
+      "text": "Retaining walls, pea gravel patios and rock flower beds."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod",
+      "text": "New sod laid where the lawn needs it."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Beds",
+      "text": "Pruning, weeding and mulching beds."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Derek and his team installed a beautiful retaining wall and sod next to my drive way."
+    },
+    {
+      "text": "Have used MBT Lawn Specialist for 10 years! Derek is conscientious and works as hard as his crew."
+    },
+    {
+      "text": "Someone responds quickly by text with such requests. Can’t beat this Crew!"
+    }
+  ],
+  "about_title": "Derek and the MBT crew",
+  "about": [
+    "MBT Lawn Specialists is Derek's company in Huntsville.",
+    "Derek keeps customers posted on every project, and the crew also works out toward Trinity."
+  ],
+  "big_number": "4.6",
+  "big_number_label": "stars from 45 Google reviews"
+}

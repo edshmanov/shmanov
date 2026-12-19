@@ -1,0 +1,91 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "cuttin-cajun-houma",
+  "template": "c",
+  "hero": "1773427617774-d9ce7493b3d8",
+  "pal": 4,
+  "state": "LA",
+  "source": "Google Maps: lawn care in Houma, LA",
+  "name": "Cuttin’ Cajun LLC",
+  "brand": "Cuttin’ Cajun",
+  "tagline": "Lawn Care",
+  "city": "Houma",
+  "zip": "70360",
+  "area": "Houma",
+  "address": "306 Wayside Dr, Houma, LA 70360",
+  "phone": "985-772-2641",
+  "rating": 5.0,
+  "reviews": 18,
+  "owner": "Ralph",
+  "email": "cuttincajunllc@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 7:00 PM",
+    "Tuesday: 7:00 AM – 7:00 PM",
+    "Wednesday: 7:00 AM – 7:00 PM",
+    "Thursday: 7:00 AM – 7:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: 7:00 AM – 12:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Houma",
+  "headline": "A text the day before. Photos after every cut.",
+  "sub": "Ralph mows, trims, weeds and mulches yards around Houma, and you never have to chase him down.",
+  "services_lede": "Steady lawn care with real communication.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Cut and trimmed exactly how you ask, with clean mow lines and tight edges."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Flower beds",
+      "text": "Overgrown beds cleared out, weeded and mulched."
+    },
+    {
+      "key": "trees",
+      "chip": "Limbs",
+      "title": "Limb trimming",
+      "text": "Low limbs cut back and cleaned up."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Porches and walks washed clean."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Gutters",
+      "title": "Gutters & extras",
+      "layer": "cleanup",
+      "text": "Gutters and the odd jobs you think of along the way."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He sends me pictures of every property after he cuts it and always lets me know the day before I’m due for another cut."
+    },
+    {
+      "text": "Excellent work with a personal touch. I consider Ralph a friend. He even does the mow lines."
+    },
+    {
+      "text": "Ralph had everything cleared out, mulched, and looking good in record time."
+    }
+  ],
+  "about_title": "Ralph runs it",
+  "about": [
+    "Cuttin’ Cajun is Ralph's lawn business in Houma.",
+    "He confirms the date and time before each visit and takes his time around flower beds."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 18 Google reviews"
+}

@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "uppercut-lawn-care-kerrville",
+  "template": "c",
+  "hero": "1773427663260-8418a314f0ee",
+  "pal": 1,
+  "state": "TX",
+  "source": "Google Maps: lawn care in Kerrville, TX",
+  "name": "Uppercut Lawn Care LLC",
+  "brand": "Uppercut Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Kerrville",
+  "zip": "78028",
+  "area": "Kerrville",
+  "address": "199 Shalako Dr, Kerrville, TX 78028",
+  "phone": "308-631-5317",
+  "rating": 4.9,
+  "reviews": 36,
+  "owner": "Jerod",
+  "email": "uppercutlawncare45@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Kerrville",
+  "headline": "Weeds up to your shoulders? Call Jerod.",
+  "sub": "Jerod and his crew mow, clear overgrown brush and lay sod around Kerrville, and turn jungles back into yards.",
+  "services_lede": "Regular mowing and the overgrown jobs, done fast.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Neat, clean cuts with real attention to detail."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Brush clearing",
+      "title": "Overgrown yards",
+      "text": "Brush and unwanted small trees cleared to open up the yard."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid, and plants looked after if a storm hits."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming",
+      "text": "Weed eating and trimming along every edge."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I think Jared and his team doubled the size of our backyard. They tackled a jungle of overgrown brush and unwanted trees and turned it into a clean, usable yard."
+    },
+    {
+      "text": "I even had some weeds up to my shoulders which was very discouraging for this over 60 yo lady. They came in and totally transformed it to something beautiful at a reasonable cost."
+    },
+    {
+      "text": "Jerod really does a great job on our lawn. A lot of attention to detail which we really appreciate."
+    }
+  ],
+  "about_title": "Jerod and his crew",
+  "about": [
+    "Uppercut Lawn Care is Jerod's company in Kerrville.",
+    "He answers texts and calls quickly and gives estimates before the work starts."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 36 Google reviews"
+}

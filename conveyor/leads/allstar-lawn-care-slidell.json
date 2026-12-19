@@ -1,0 +1,81 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "allstar-lawn-care-slidell",
+  "template": "b",
+  "hero": "1734303023491-db8037a21f09",
+  "pal": 0,
+  "state": "LA",
+  "source": "Google Maps: lawn care in Slidell, LA",
+  "name": "Allstar Lawn Care Solutions LLC",
+  "brand": "Allstar Lawn Care",
+  "tagline": "Lawn Care Solutions",
+  "city": "Slidell",
+  "zip": "70460",
+  "area": "Slidell",
+  "address": "1321 Greenlawn Dr, Slidell, LA 70460",
+  "phone": "985-285-3062",
+  "rating": 4.9,
+  "reviews": 40,
+  "owner": "Josh",
+  "email": "allstarlawncarellc@hotmail.com",
+  "kicker": "Lawn care in Slidell",
+  "headline": "The yard the neighbors compare to a golf course.",
+  "sub": "Josh mows, trims hedges, clears out old beds and pressure washes around Slidell, and shows up when he says he will.",
+  "services_lede": "Regular mowing, plus the big cleanups nobody else wants.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Mowed and trimmed on a set schedule, on time every visit."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Years of built-up leaves and debris cleared and hauled off."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge trimming",
+      "text": "Hedges and bushes cut back and shaped."
+    },
+    {
+      "key": "design",
+      "chip": "Beds",
+      "title": "Bed makeovers",
+      "text": "Old bushes and plants dug out to make room for something new."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "House and walks washed so the whole place looks new."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Now company compares our lawns to golf courses."
+    },
+    {
+      "text": "Josh is very professional & detail oriented. My yard ALWAYS looks like the best on the block. He’s always on time and neat about everything."
+    },
+    {
+      "text": "He dug up many bushes and plants, pressure wash the house and mowed the yard. He also removed all the old plants, bushes and debris."
+    }
+  ],
+  "about_title": "Josh and his crew",
+  "about": [
+    "Allstar Lawn Care Solutions is Josh's company in Slidell, and many customers have kept him for years.",
+    "Payment is easy to send over the phone, and the schedule works around yours."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 40 Google reviews"
+}

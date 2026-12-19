@@ -1,0 +1,77 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "all-about-lawns-lufkin",
+  "template": "e",
+  "hero": "1779636489740-6077a4198be6",
+  "pal": 3,
+  "state": "TX",
+  "source": "Google Maps: lawn care in Lufkin, TX",
+  "name": "All About Lawns",
+  "brand": "All About Lawns",
+  "tagline": "Lawn Care",
+  "city": "Lufkin",
+  "zip": "75949",
+  "area": "Lufkin and Huntington",
+  "address": "450 County Rd 212 A, Huntington, TX 75949",
+  "phone": "936-671-9359",
+  "rating": 4.9,
+  "reviews": 46,
+  "email": "allaboutlawns19@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 5:30 PM",
+    "Tuesday: 7:00 AM – 5:30 PM",
+    "Wednesday: 7:00 AM – 5:30 PM",
+    "Thursday: 7:00 AM – 5:30 PM",
+    "Friday: 7:00 AM – 5:30 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Lufkin",
+  "headline": "A written quote when they say. A mowing day you can count on.",
+  "sub": "Mike, Aidan and the crew mow bi-weekly, clear leaves and clean up whole yards around Lufkin, even in the winter months.",
+  "services_lede": "Lawn service on a schedule, big yards included.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Bi-weekly mowing",
+      "text": "Lawns mowed on a set day, acreage included."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Full cleanups, leaves cleared even when the grass is buried."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping advice",
+      "text": "Pointers on upkeep and on updating the landscaping within your budget."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "This morning they were here and the grass was buried in leaves, literally. When they left, it looked amazing!"
+    },
+    {
+      "text": "They promised a written quote, which I received exactly when they said I would."
+    },
+    {
+      "text": "…they show up on a certain scheduled mowing day and contact me if there is ever a reschedule due to bad weather"
+    }
+  ],
+  "about_title": "Mike, Aidan and the crew",
+  "about": [
+    "All About Lawns has mowed some of its customers' yards around Lufkin for years.",
+    "They answer emails quickly and send a written quote before work starts."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 46 Google reviews"
+}

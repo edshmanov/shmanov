@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "gator-lawn-services",
+  "template": "b",
+  "hero": "1642541744624-7a2a89545a32",
+  "pal": 1,
+  "state": "LA",
+  "source": "Google Maps: lawn care in Covington, LA",
+  "name": "Gator Lawn Services",
+  "brand": "Gator Lawn Services",
+  "tagline": "Lawn & Garden",
+  "city": "Madisonville",
+  "zip": "70447",
+  "area": "Madisonville and Covington",
+  "address": "70097 Hirson Ct, Madisonville, LA 70447",
+  "phone": "985-467-9787",
+  "rating": 5.0,
+  "reviews": 14,
+  "owner": "Randy",
+  "email": "gatorlawnservicesllc1@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 7:00 PM",
+    "Tuesday: 7:00 AM – 7:00 PM",
+    "Wednesday: 7:00 AM – 7:00 PM",
+    "Thursday: 7:00 AM – 7:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: 9:00 AM – 3:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care around Madisonville",
+  "headline": "From the laughing stock of the street to the best yard on it.",
+  "sub": "Randy keeps lawns cut every week and weeds, mulches and redoes flower gardens around Madisonville and Covington.",
+  "services_lede": "Weekly lawns and gardens that stay simple to keep.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Weekly lawn care",
+      "text": "Yards cut and kept fresh every week."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch & straw",
+      "title": "Mulch and pine straw",
+      "text": "Beds weeded, trimmed up and covered with fresh mulch or pine straw."
+    },
+    {
+      "key": "design",
+      "chip": "Gardens",
+      "title": "Flower garden redo",
+      "text": "Simple, pretty, low-maintenance gardens built the way you ask."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Garden cleanups",
+      "text": "Overgrown gardens cleaned up and brought back."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "My lawn and garden was the laughing stock of my street! Randy did a wonderful job weeding, mulching and getting everything looking fantastic."
+    },
+    {
+      "text": "We wanted simple, pretty, low maintenance and they did exactly what we asked."
+    },
+    {
+      "text": "Our yard is freshly maintained each week, and he also added new pine straw to our flowerbeds in the front yard."
+    }
+  ],
+  "about_title": "Randy and his crew",
+  "about": [
+    "Gator Lawn Services is Randy's company in Madisonville.",
+    "Customers start with a garden cleanup and stay for the weekly service."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 14 Google reviews"
+}

@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-19",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-19",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "busy-bs-lawncare-mandeville",
+  "template": "d",
+  "hero": "1740823434562-e81d21a4f5c2",
+  "pal": 2,
+  "state": "LA",
+  "source": "Google Maps: lawn care in Covington, LA",
+  "name": "Busy b's lawncare llc",
+  "brand": "Busy B's Lawncare",
+  "tagline": "Lawn Care",
+  "city": "Mandeville",
+  "zip": "70448",
+  "area": "Mandeville and Covington",
+  "address": "1275 Labarre St, Mandeville, LA 70448",
+  "phone": "504-491-4782",
+  "rating": 4.8,
+  "reviews": 31,
+  "owner": "Josh",
+  "email": "busybs_lawncare@yahoo.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 8:00 PM",
+    "Tuesday: 7:00 AM – 8:00 PM",
+    "Wednesday: 7:00 AM – 8:00 PM",
+    "Thursday: 7:00 AM – 8:00 PM",
+    "Friday: 7:00 AM – 8:00 PM",
+    "Saturday: 7:00 AM – 8:00 PM",
+    "Sunday: 7:00 AM – 8:00 PM"
+  ],
+  "kicker": "Lawn care in Mandeville",
+  "headline": "A quote within 24 hours. A text before every visit.",
+  "sub": "Josh, Ashley and their team cut, edge and clean up lawns around Mandeville, and freshen up beds and lay sod when you need it.",
+  "services_lede": "Fast answers, careful work, fair prices.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Cut, trimmed, edged and blown off, weekly or every other week."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Overgrown back yards cleared and left neat."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Garden beds",
+      "text": "Beds weeded, cleaned up and freshened."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "New sod",
+      "text": "Fresh sod laid where the lawn has thinned out."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Josh was very responsive & had a reasonable quote to me within 24 hours."
+    },
+    {
+      "text": "On the day of service they text prior to coming over which allows me time to unlock the back gate and bring the dogs inside."
+    },
+    {
+      "text": "…they should advertise themselves as lawn manicures because they do an exceptional job of manicuring my lawn and caring for my gardens."
+    }
+  ],
+  "about_title": "Josh, Ashley and the team",
+  "about": [
+    "Busy B's Lawncare is run by Josh and Ashley in Mandeville.",
+    "Several customers have used them for years, and some moved all their properties over."
+  ],
+  "big_number": "4.8",
+  "big_number_label": "stars from 31 Google reviews"
+}
