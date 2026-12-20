@@ -1,0 +1,84 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "bentleys-lawn-care-jacksonville",
+  "template": "e",
+  "hero": "1779636489740-6077a4198be6",
+  "pal": 0,
+  "source": "Google Maps: lawn care in Jacksonville, TX",
+  "name": "Bentley's Lawn Care and Maintenance",
+  "brand": "Bentley's Lawn Care",
+  "tagline": "Lawn Care & Maintenance",
+  "city": "Jacksonville",
+  "zip": "75766",
+  "area": "Jacksonville",
+  "address": "8600 TX-110 N, Jacksonville, TX 75766",
+  "phone": "903-721-5474",
+  "rating": 5.0,
+  "reviews": 10,
+  "owner": "James",
+  "email": "bentleyslawnservices@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care in Jacksonville",
+  "headline": "Always on time. Always done right.",
+  "sub": "James Bentley's crew keeps homes and rental properties in Jacksonville mowed, trimmed and cleaned up.",
+  "services_lede": "Full lawn care for homes and rentals.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing",
+      "text": "Careful mowing with real attention to detail."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming and shrubs",
+      "text": "Edges, shrubs and borders kept neat."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Rental and neglected yards cleaned up, plus spring and fall leaf cleanups."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds",
+      "title": "Flower beds and mulch",
+      "text": "Beds kept tidy and freshly mulched."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Their attention to detail when mowing and trimming was superb."
+    },
+    {
+      "text": "I have two rental property's in Jacksonville. Bentley's Lawn Care did a great job cleaning up the yards."
+    },
+    {
+      "text": "Always on time! Always done with excellence! Customer service is exceptional! My property has never looked better!"
+    }
+  ],
+  "about_title": "Run by James Bentley",
+  "about": [
+    "Bentley's is James Bentley's lawn company in Jacksonville. Real estate people use him for listings and rentals.",
+    "Customers call the prices fair and the work above other services they've tried."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 10 Google reviews"
+}

@@ -1,0 +1,78 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "turf-cat-terrell",
+  "template": "d",
+  "hero": "1689728318937-17d24bc0a65c",
+  "pal": 1,
+  "source": "Google Maps: lawn care in Terrell, TX",
+  "name": "TURF CAT- Mowing and Landscape",
+  "brand": "Turf Cat",
+  "tagline": "Mowing & Landscape",
+  "city": "Terrell",
+  "zip": "75161",
+  "area": "Terrell",
+  "address": "1328 Co Rd 136A, Terrell, TX 75161",
+  "phone": "469-387-7092",
+  "rating": 4.8,
+  "reviews": 20,
+  "owner": "Josh",
+  "email": "turfcatmowingandlandscape@yahoo.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 6:00 PM",
+    "Tuesday: 7:00 AM – 6:00 PM",
+    "Wednesday: 7:00 AM – 6:00 PM",
+    "Thursday: 7:00 AM – 6:00 PM",
+    "Friday: 7:00 AM – 6:00 PM",
+    "Saturday: 7:00 AM – 6:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Mowing and landscaping in Terrell",
+  "headline": "Get your weekend back. Josh shows up like clockwork.",
+  "sub": "Mowing, leaf cleanups, flower beds and stone pathways for homes and businesses in Terrell.",
+  "services_lede": "Steady mowing, plus the projects you've been putting off.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing on a schedule",
+      "text": "Mowed and weed eaten on a set schedule, so you never have to think about it."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaves",
+      "title": "Leaf and limb cleanup",
+      "text": "Fallen leaves and limbs cleared out of the whole yard."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Beds and walkways",
+      "text": "Flower beds and flagstone pathways built to your ideas."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They have me on their schedule so I do not have to worry about my yard, they show up like clockwork."
+    },
+    {
+      "text": "Joshua was able to transform a poorly designed and shabbily constructed walkway … into the flagstone pathway of my dreams!"
+    },
+    {
+      "text": "I use Turf Cat at my place of business and our flower beds and lawn have never looked better!"
+    }
+  ],
+  "about_title": "Josh runs Turf Cat",
+  "about": [
+    "Turf Cat is Josh's mowing and landscape company in Terrell. Some customers have used him for five years.",
+    "They say he listens, pays attention to detail and keeps his prices reasonable."
+  ],
+  "big_number": "4.8",
+  "big_number_label": "stars from 20 Google reviews"
+}

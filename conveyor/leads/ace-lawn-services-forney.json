@@ -1,0 +1,69 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "ace-lawn-services-forney",
+  "template": "c",
+  "hero": "1773427617774-d9ce7493b3d8",
+  "pal": 4,
+  "source": "Google Maps: lawn care in Terrell, TX",
+  "name": "Ace Lawn Services",
+  "brand": "Ace Lawn Services",
+  "tagline": "Lawn Care",
+  "city": "Forney",
+  "zip": "75126",
+  "area": "Forney",
+  "address": "9100 Bald Cypress St, Forney, TX 75126",
+  "phone": "469-833-0749",
+  "rating": 4.9,
+  "reviews": 17,
+  "owner": "Thomas",
+  "email": "acelawnservicesforney@gmail.com",
+  "kicker": "Lawn care in Forney",
+  "headline": "The lawn crew that actually shows up.",
+  "sub": "Thomas mows, edges and blows off every walk in Forney, on a biweekly schedule, with texts along the way.",
+  "services_lede": "Consistent lawn care with real communication.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Biweekly mowing",
+      "text": "Put on a regular schedule and never missed."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging",
+      "title": "Edging and blowing",
+      "text": "Edges cut clean and clippings blown off walks and driveways."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Overgrown yards brought back to looking like the neighbors'."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They mowed, edged and blew the clippings off the walkways and driveways. 100% recommend."
+    },
+    {
+      "text": "Best service I have ever had for my home, always on time never misses an appointment."
+    },
+    {
+      "text": "My lawn looks wonderful and the communication with Ace Lawn Services through text and email was outstanding."
+    }
+  ],
+  "about_title": "Thomas and crew",
+  "about": [
+    "Ace Lawn Services is Thomas's lawn care business in Forney.",
+    "One customer who travels for work has trusted them with the yard for three years."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 17 Google reviews"
+}

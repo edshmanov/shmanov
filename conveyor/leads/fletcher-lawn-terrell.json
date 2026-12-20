@@ -1,0 +1,78 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "fletcher-lawn-terrell",
+  "template": "b",
+  "hero": "1642541744624-7a2a89545a32",
+  "pal": 2,
+  "source": "Google Maps: lawn care in Terrell, TX",
+  "name": "Fletcher Lawn & Landscaping",
+  "brand": "Fletcher Lawn & Landscaping",
+  "tagline": "Lawn & Landscaping",
+  "city": "Terrell",
+  "zip": "75160",
+  "area": "Kaufman, Van Zandt and Hunt counties",
+  "address": "1041 Gate Ln, Terrell, TX 75160",
+  "phone": "214-536-3124",
+  "rating": 5.0,
+  "reviews": 10,
+  "owner": "Herbert",
+  "email": "herbertfletcher1988@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care around Terrell",
+  "headline": "Big properties mowed right by Herbert and his sons.",
+  "sub": "Mowing for one-acre to four-acre properties, plus dead tree removal and stump grinding around Terrell.",
+  "services_lede": "A family crew for acreage and everyday yards.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing for acreage",
+      "text": "One acre or four, mowed and weed eaten all season."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Dead tree removal",
+      "text": "Large dead trees cut down, stumps ground and debris hauled off."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming",
+      "text": "Weed eating along fences, beds and edges."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Herbert is highly reliable, friendly, and professional. He and his crew always do an outstanding job with my one acre property."
+    },
+    {
+      "text": "Herbert and his team always do a great job on my 4 acres in Terrell."
+    },
+    {
+      "text": "Fletcher Lawn & Landscaping has great prices without compromising service!"
+    }
+  ],
+  "about_title": "Herbert and his sons",
+  "about": [
+    "Fletcher Lawn & Landscaping is Herbert Fletcher's family business. His sons work alongside him.",
+    "Customers call them dependable, trustworthy and fairly priced."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 10 Google reviews"
+}

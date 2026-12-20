@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "cm-landscape-joshua",
+  "template": "b",
+  "hero": "1734303023491-db8037a21f09",
+  "pal": 1,
+  "source": "Google Maps: lawn care in Cleburne, TX",
+  "name": "C&M Landscape LLC",
+  "brand": "C&M Landscape",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Joshua",
+  "zip": "76058",
+  "area": "Joshua, Cleburne and Johnson County",
+  "address": "830 Ranchette Dr, Joshua, TX 76058",
+  "phone": "817-202-5340",
+  "rating": 5.0,
+  "reviews": 26,
+  "owner": "Chris",
+  "email": "cmlandscape2024@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: 8:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn care and landscaping in Johnson County",
+  "headline": "A family crew that doesn't rush the job.",
+  "sub": "Chris and Mandy handle lawn care, flower beds, sod and tree removal around Joshua and Cleburne.",
+  "services_lede": "Lawn care and landscaping from one family company.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular yard care that keeps the lawn healthy."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds",
+      "text": "Worn-out beds replaced and front gardens redone."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Dirt work and sod",
+      "text": "Ground prepped and new sod laid, checked again after."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead and dangerous trees taken down."
+    },
+    {
+      "key": "fert",
+      "chip": "Weed control",
+      "title": "Weed control",
+      "text": "A real fix for weeds, not a temporary one."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "What makes them stand out is that they don’t rush their work, and it shows! It’s been a very long time that our lawn looks as healthy as it does."
+    },
+    {
+      "text": "They recently completed dirt work and sod installation for me, and the entire experience was outstanding from start to finish."
+    },
+    {
+      "text": "Very impressed with C&M Landscaping. From their quick initial response & quote to the outstanding work on our much needed flower beds."
+    }
+  ],
+  "about_title": "Chris and Mandy",
+  "about": [
+    "C&M Landscape is a family company run by Chris and Mandy. Chris leads the crew, Mandy keeps customers in the loop.",
+    "Customers keep them for years and call them first when something new needs doing."
+  ],
+  "big_number": "26",
+  "big_number_label": "Google reviews, 5.0 average"
+}

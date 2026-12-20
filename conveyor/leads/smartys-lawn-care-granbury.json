@@ -1,0 +1,81 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "smartys-lawn-care-granbury",
+  "template": "b",
+  "hero": "1764969370921-7c8df49171cd",
+  "pal": 0,
+  "source": "Google Maps: lawn care in Granbury, TX",
+  "name": "Smarty's Lawn Care and Services",
+  "brand": "Smarty's Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Granbury",
+  "zip": "76048",
+  "area": "Granbury and Hood County",
+  "address": "4887 Glen Rose Hwy Ste 202, Granbury, TX 76048",
+  "phone": "254-803-7007",
+  "rating": 5.0,
+  "reviews": 14,
+  "owner": "Justin",
+  "email": "smartyslawncare@yahoo.com",
+  "kicker": "Lawn care and landscaping in Granbury",
+  "headline": "Call Justin today. Quote in hours, job done tomorrow.",
+  "sub": "Mowing, tree work, flower beds and lawn treatments around Granbury, with before and after photos.",
+  "services_lede": "One crew for the mowing and the bigger projects.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and upkeep",
+      "text": "Yards and acreage mowed and trimmed on a schedule you can count on."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree work",
+      "title": "Tree trimming and removal",
+      "text": "Trees trimmed back, dead trees taken down and hauled off."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds",
+      "text": "Old beds remade and new beds put in."
+    },
+    {
+      "key": "fert",
+      "chip": "Treatments",
+      "title": "Lawn treatments",
+      "text": "Lawn applications, with reminders when the next one is due."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard cleanups",
+      "text": "Dead shrubs out, overgrowth cleared, the yard back in shape."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "With a first phone call to Justin, within a couple hours he visited my property and sent me recommendation and a fair quote to do the job. The next day the job was completed to my satisfaction with before and after photos for reference."
+    },
+    {
+      "text": "Justin communicates promptly every time, sends pictures when we aren’t in town, and reminds us of treatments needed to take the best care of our yard."
+    },
+    {
+      "text": "These guys are on deck. Show up when they say and do what they say. Starting my 3rd year with Smarty's."
+    }
+  ],
+  "about_title": "Justin and his crew",
+  "about": [
+    "Smarty's is Justin Smart's lawn and landscape crew in Granbury, from small yards to lake houses and a few acres.",
+    "People mention the same things: a fast quote, a crew that shows up on time, and photos when the job is done."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 14 Google reviews"
+}

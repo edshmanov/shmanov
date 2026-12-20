@@ -1,0 +1,70 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "liberty-tree-service-waxahachie",
+  "template": "c",
+  "hero": "1773427663260-8418a314f0ee",
+  "pal": 3,
+  "source": "Google Maps: lawn care in Waxahachie, TX",
+  "name": "Liberty Tree Service",
+  "brand": "Liberty Tree Service",
+  "tagline": "Tree Service",
+  "city": "Waxahachie",
+  "zip": "75167",
+  "area": "Waxahachie and Ellis County",
+  "address": "5236 E FM 875, Waxahachie, TX 75167",
+  "phone": "972-937-8733",
+  "rating": 5.0,
+  "reviews": 47,
+  "owner": "TJ",
+  "email": "libertytreeservices@hotmail.com",
+  "kicker": "Tree service in Waxahachie",
+  "headline": "Big trees down safely. Yard left spotless.",
+  "sub": "TJ and his crew trim and remove trees around Waxahachie, at the price they quoted.",
+  "services_lede": "Tree work from a local family-owned crew.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Oaks and cedars trimmed with care, the way the tree needs."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "layer": "trees",
+      "text": "Dead and rotting trees taken down, even near power lines and roofs."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub removal",
+      "text": "Dying bushes pulled out and the debris cleaned up."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I had very large dead tree and another dead tree precariously close to power lines on my property. … He took them down with care and precision."
+    },
+    {
+      "text": "TJ and his crew did an awesome job on both our front and backyard—they were quick, efficient, and left everything spotless."
+    },
+    {
+      "text": "They do what they say they will do every time and stick to the quoted price."
+    }
+  ],
+  "about_title": "TJ and Ashley",
+  "about": [
+    "Liberty Tree Service is a local, family-owned business. TJ climbs and works with the crew himself; Ashley runs the office.",
+    "People call them again and again, and say the price is always the one they were quoted."
+  ],
+  "big_number": "47",
+  "big_number_label": "Google reviews, 5.0 average"
+}

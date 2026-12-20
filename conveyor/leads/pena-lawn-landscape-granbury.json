@@ -1,0 +1,90 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-20",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-20",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "pena-lawn-landscape-granbury",
+  "template": "c",
+  "hero": "1792716543476-0758eee6f6b8",
+  "pal": 2,
+  "source": "Google Maps: lawn care in Granbury, TX",
+  "name": "Peña Lawn and Landscape Services",
+  "brand": "Peña Lawn & Landscape",
+  "tagline": "Lawn & Landscape",
+  "city": "Granbury",
+  "zip": "76049",
+  "area": "Granbury",
+  "address": "304 Kathy Ln, Granbury, TX 76049",
+  "phone": "682-333-2309",
+  "rating": 5.0,
+  "reviews": 20,
+  "owner": "Robert",
+  "email": "robert.pena122475@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:00 PM",
+    "Tuesday: 8:00 AM – 5:00 PM",
+    "Wednesday: 8:00 AM – 5:00 PM",
+    "Thursday: 8:00 AM – 5:00 PM",
+    "Friday: 8:00 AM – 5:00 PM",
+    "Saturday: 9:00 AM – 5:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping in Granbury",
+  "headline": "Beds, sod, sprinklers and fences, done in days.",
+  "sub": "Robert and his crew rebuild Granbury yards: new beds, fresh sod, irrigation repairs and tree trimming.",
+  "services_lede": "The bigger yard projects, start to finish.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds",
+      "text": "Beds cleared, rebuilt and planted, with tree rings to match."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid, pallets at a time."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Irrigation repairs",
+      "text": "Sprinkler systems and main lines fixed."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Weed block and mulch",
+      "text": "Dead bushes out, weed block down, fresh mulch on top."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Major trimming done fast, with the debris hauled away."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Robert is truly a master of his craft. We had a pool put in and Robert was able to add 11 pallets of sod, irrigation, built an amazing fence around the pool equipment and fixed our irrigation main line in three days and it looks amazing!"
+    },
+    {
+      "text": "Robert and team were phenomenal. The transformation of our beds was spectacular."
+    },
+    {
+      "text": "They removed 6 dead bushes, cleaned out my front flowerbed , added weed block and mulch! They were right on time and completed everything as discussed on my quote."
+    }
+  ],
+  "about_title": "Robert's crew",
+  "about": [
+    "Peña Lawn and Landscape is Robert Peña's crew in Granbury. Besides beds and sod, they also build fences and decks.",
+    "Reviews say they start when they say, work all day, and keep you posted the whole way."
+  ],
+  "big_number": "20",
+  "big_number_label": "Google reviews, 5.0 average"
+}

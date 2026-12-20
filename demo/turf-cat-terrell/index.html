@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Turf Cat | Mowing &amp; Landscape in Terrell, TX</title>
+<meta name="description" content="Turf Cat: mowing &amp; landscape in Terrell, TX. Free quotes. Call 469-387-7092.">
+<meta name="theme-color" content="#F3F2EA">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Turf Cat: website concept">
+<meta property="og:description" content="A website made for Turf Cat in Terrell, TX.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* "Field notes": a quiet, editorial page. Cream paper, a serif with character, thin rules, numbered services.
+     The first thing a visitor reads is what a real customer said. One accent color per business. */
+  :root{--paper:#F3F2EA;--ink:#1E2A22;--acc:#3E6B3A;--soft:#E3E6D6;--muted:#6B6558;--line:rgba(40,34,20,.16);--g:20px}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 var(--g)}
+  h1,h2,h3{margin:0;font-family:"Fraunces",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+  h2{font-size:clamp(34px,8vw,56px)}
+  h2 em{font-style:italic;color:var(--acc)}
+  p{margin:0}
+  .kick{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .concept{border-bottom:1px solid var(--line);font-size:13px;text-align:center;padding:9px var(--g);line-height:1.35;color:var(--muted)}
+  .concept b{color:var(--ink)}.concept a{font-weight:600}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 24px;border:0;border-radius:4px;font:600 17px/1 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+  .btn-acc{background:var(--acc);color:#fff}
+  .btn-acc:hover{filter:brightness(.93)}
+  .btn-line{box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent;color:var(--ink)}
+  .btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(3px)}
+
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:22px;padding-bottom:18px}
+  .mark{font-family:"Fraunces",serif;font-size:22px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mark i{color:var(--acc)}
+  .navcall{font-weight:600;text-decoration:none;white-space:nowrap;font-size:15px;border-bottom:1.5px solid var(--acc)}
+
+  /* hero: the review is the headline */
+  .hero{padding:34px 0 40px}
+  .hero .kick{display:flex;gap:10px;align-items:center}
+  .hero .kick .st{color:var(--acc);letter-spacing:2px;font-size:14px}
+  .hero blockquote{margin:18px 0 0;font-family:"Fraunces",serif;font-style:italic;font-weight:400;font-size:clamp(30px,7.4vw,58px);line-height:1.1;letter-spacing:-.015em;max-width:20ch;text-wrap:balance}
+  .hero blockquote::before{content:"\201C";color:var(--acc)}
+  .hero blockquote::after{content:"\201D";color:var(--acc)}
+  .hero .src{margin-top:14px;font-size:15px;color:var(--muted)}
+  .hero h1{font-family:"Instrument Sans",sans-serif;font-weight:500;font-size:clamp(19px,4.6vw,22px);line-height:1.45;margin-top:26px;max-width:40ch;letter-spacing:0}
+  .hero h1 b{font-weight:700}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .plate{margin-top:40px;position:relative}
+  .plate img{display:block;width:100%;height:clamp(240px,58vw,520px);object-fit:cover;border-radius:2px}
+  .plate figcaption{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin-top:8px}
+
+  /* ledger: facts in a ruled row */
+  .ledger{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
+  .ledger div{padding:18px 0}
+  .ledger div:nth-child(2n){padding-left:18px;border-left:1px solid var(--line)}
+  .ledger div:nth-child(n+3){border-top:1px solid var(--line)}
+  .ledger b{display:block;font-family:"Fraunces",serif;font-weight:400;font-size:34px;line-height:1}
+  .ledger span{font-size:14px;color:var(--muted)}
+
+  /* services: numbered, like a contents page */
+  .svc{padding:72px 0 40px}
+  .svc .lede{color:var(--muted);margin-top:12px;max-width:44ch}
+  .list{list-style:none;margin:30px 0 0;padding:0;counter-reset:s}
+  .list li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:6px 14px;padding:22px 0;border-top:1px solid var(--line)}
+  .list li:last-child{border-bottom:1px solid var(--line)}
+  .list li::before{content:counter(s,decimal-leading-zero);font-family:"Fraunces",serif;font-style:italic;font-size:22px;color:var(--acc);line-height:1.2}
+  .list h3{font-size:clamp(26px,6vw,34px)}
+  .list p{grid-column:2;color:var(--muted);max-width:52ch}
+  .list img{display:none}
+
+  /* strip of photos */
+  .strip{display:grid;grid-auto-flow:column;grid-auto-columns:68%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--g) 4px;margin:0 auto;max-width:1080px;scrollbar-width:none}
+  .strip::-webkit-scrollbar{display:none}
+  .strip figure{margin:0;scroll-snap-align:start}
+  .strip img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+  .strip figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+
+  /* reviews */
+  .rev{padding:72px 0}
+  .score{display:flex;align-items:baseline;gap:14px;margin-top:18px}
+  .score b{font-family:"Fraunces",serif;font-weight:400;font-size:clamp(80px,22vw,132px);line-height:.85;color:var(--acc)}
+  .score span{color:var(--muted);max-width:18ch}
+  .qs{margin-top:34px;display:grid;gap:0}
+  .q{margin:0;padding:24px 0;border-top:1px solid var(--line)}
+  .q blockquote{margin:0;font-family:"Fraunces",serif;font-size:clamp(21px,5vw,26px);line-height:1.35}
+  .q figcaption{margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+  .about{background:var(--soft);padding:72px 0}
+  .about .wrap{display:grid;gap:28px}
+  .about img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px;display:block}
+  .about p{max-width:56ch;color:#3F3A2F}
+  .about p+p{margin-top:12px}
+  .about h2{margin:10px 0 16px}
+
+  .quote{padding:72px 0}
+  .quote .wrap{display:grid;gap:30px}
+  .quote .lead p{color:var(--muted);margin-top:12px;max-width:40ch}
+  .quote .big{display:inline-block;margin-top:20px;font-family:"Fraunces",serif;font-size:clamp(38px,10vw,56px);line-height:1;text-decoration:none;border-bottom:2px solid var(--acc)}
+  .quote small{display:block;color:var(--muted);margin-top:12px;font-size:15px}
+  form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  legend,label{font-size:14px;font-weight:600}
+  legend{margin-bottom:10px;padding:0}
+  label{display:grid;gap:6px}
+  input,select,textarea{font:400 17px "Instrument Sans",sans-serif;color:var(--ink);background:var(--paper);border:0;border-bottom:1.5px solid var(--line);border-radius:0;padding:10px 2px;min-height:48px;width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--acc)}
+  input[aria-invalid="true"]{border-bottom-color:#B3402A}
+  textarea{min-height:90px;resize:vertical}
+  .picks{display:flex;flex-wrap:wrap;gap:6px}
+  .picks input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+  .picks label{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:15px;font-weight:500;cursor:pointer}
+  .picks input:checked+label{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .picks input:focus-visible+label{outline:2px solid var(--acc);outline-offset:2px}
+  .err{color:#A23A24;font-size:14px;font-weight:600}
+  .ok{background:var(--soft);padding:14px 16px}
+  .ok b{display:block}.ok small{color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:30px 0;font-size:15px;color:var(--muted)}
+  footer .wrap{display:grid;gap:4px}
+  footer b{font-family:"Fraunces",serif;font-weight:400;font-size:28px;color:var(--ink)}
+  .offer{padding:0 0 calc(110px + env(safe-area-inset-bottom))}
+  .offer .box{background:var(--ink);color:var(--paper);border-radius:4px;padding:26px;display:grid;gap:16px}
+  .offer h2{font-size:clamp(30px,7vw,44px)}
+  .offer ul{margin:0;padding-left:20px;display:grid;gap:5px;opacity:.85}
+  .offer .price{font-family:"Fraunces",serif;font-size:44px;line-height:1}
+  .offer .price small{font-family:"Instrument Sans",sans-serif;font-size:16px;opacity:.75}
+  .offer .fine{font-size:14px;opacity:.7}
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
+  .bar .btn{width:100%;min-height:48px}
+  @media (min-width:760px){
+    .ledger{grid-template-columns:repeat(4,1fr)}
+    .ledger div{padding:20px 18px;border-left:1px solid var(--line)}
+    .ledger div:first-child{border-left:0;padding-left:0}
+    .ledger div:nth-child(n+3){border-top:0}
+    .list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+    .list li:nth-last-child(2){border-bottom:1px solid var(--line)}
+    .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;padding:8px var(--g)}
+    .qs{grid-template-columns:repeat(3,1fr);column-gap:32px}
+  }
+  @media (min-width:960px){
+    .bar{display:none}.offer{padding-bottom:56px}
+    .hero{padding-top:56px}
+    .about .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}
+    .quote .wrap{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+    form{grid-template-columns:1fr 1fr;padding:32px}
+    form .full{grid-column:1/-1}
+    .offer .box{grid-template-columns:1.3fr .7fr;align-items:center;padding:36px 40px}
+  }
+</style>
+</head>
+<body>
+<div class="concept"><b>Website concept</b> made for Turf Cat by Ed Shmanov. Sample photos, yours go here. <a href="#offer">How to make it yours</a></div>
+
+<header class="nav"><div class="wrap"><a class="mark" href="#top">Turf Cat<i>.</i></a><a class="navcall" href="tel:+14693877092">469-387-7092</a></div></header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="kick"><span>Mowing and landscaping in Terrell</span><span class="st" aria-hidden="true">★★★★★</span></div>
+      <blockquote>They have me on their schedule so I do not have to worry about my yard, they show up like clockwork.</blockquote><p class="src">A customer, on Google</p>
+      <h1><b>Get your weekend back. Josh shows up like clockwork.</b> Mowing, leaf cleanups, flower beds and stone pathways for homes and businesses in Terrell.</h1>
+      <div class="ctas"><a class="btn btn-acc" href="#quote">Get a free quote <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-line" href="tel:+14693877092">Call 469-387-7092</a></div>
+    </div>
+    <div class="wrap">
+      <figure class="plate"><img src="https://images.unsplash.com/photo-1689728318937-17d24bc0a65c?w=1800&amp;q=75&amp;auto=format&amp;fit=crop" alt="A well-kept lawn"><figcaption><span>Sample photo</span><span>Terrell</span></figcaption></figure>
+      <div class="ledger">
+        <div><b>4.8</b><span>stars on Google</span></div><div><b>20</b><span>Google reviews</span></div>
+        <div><b>3</b><span>services, one crew</span></div>
+        <div><b>Free</b><span>quotes, send photos</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="services">
+    <div class="wrap">
+      <p class="kick">What we do</p>
+      <h2 style="margin-top:10px">The work, <em>start to finish.</em></h2>
+      <p class="lede">Steady mowing, plus the projects you&#39;ve been putting off.</p>
+      <ol class="list"><li><h3>Mowing on a schedule</h3><p>Mowed and weed eaten on a set schedule, so you never have to think about it.</p></li><li><h3>Leaf and limb cleanup</h3><p>Fallen leaves and limbs cleared out of the whole yard.</p></li><li><h3>Beds and walkways</h3><p>Flower beds and flagstone pathways built to your ideas.</p></li></ol>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="Sample photos"><figure><img src="https://images.unsplash.com/photo-1780419748459-075ce111534a?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><figcaption>Mowing</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1760954100850-63e8a6d72453?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><figcaption>Leaves</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1740823434562-e81d21a4f5c2?w=800&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy"><figcaption>Landscaping</figcaption></figure></div>
+
+  
+  <section class="rev" id="reviews">
+    <div class="wrap">
+      <p class="kick">From the neighbors</p>
+      <div class="score"><b>4.8</b><span>average from 20 reviews on Google</span></div>
+      <div class="qs"><figure class="q"><blockquote>They have me on their schedule so I do not have to worry about my yard, they show up like clockwork.</blockquote><figcaption>Google review</figcaption></figure><figure class="q"><blockquote>Joshua was able to transform a poorly designed and shabbily constructed walkway … into the flagstone pathway of my dreams!</blockquote><figcaption>Google review</figcaption></figure><figure class="q"><blockquote>I use Turf Cat at my place of business and our flower beds and lawn have never looked better!</blockquote><figcaption>Google review</figcaption></figure></div>
+    </div>
+  </section>
+  
+
+  <section class="about">
+    <div class="wrap">
+      <img src="https://images.unsplash.com/photo-1779636489740-6077a4198be6?w=1000&amp;q=75&amp;auto=format&amp;fit=crop" alt="" loading="lazy">
+      <div><p class="kick">Who you'll call</p><h2>Josh runs Turf Cat</h2><p>Turf Cat is Josh&#39;s mowing and landscape company in Terrell. Some customers have used him for five years.</p><p>They say he listens, pays attention to detail and keeps his prices reasonable.</p></div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap">
+      <div class="lead"><p class="kick">Free quote</p><h2 style="margin-top:10px">Tell us about <em>your yard.</em></h2><p>A few words and a couple of photos are enough for a fair price.</p><a class="big" href="tel:+14693877092">469-387-7092</a><small>Mon–Sat 7 AM–6 PM · Serving Terrell</small></div>
+      <form id="qForm" novalidate>
+        <fieldset class="full"><legend>What do you need?</legend>
+          <div class="picks"><input type="checkbox" id="q-mow"><label for="q-mow">Mowing</label><input type="checkbox" id="q-cleanup"><label for="q-cleanup">Leaves</label><input type="checkbox" id="q-design"><label for="q-design">Landscaping</label></div>
+        </fieldset>
+        <label>Your name<input id="qName" autocomplete="name"></label>
+        <label>Phone<input id="qPhone" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label class="full">Address<input id="qAddr" autocomplete="street-address"></label>
+        <label class="full">Anything else?<textarea id="qNotes" placeholder="Front yard is overgrown and the hedges need a cut. About 1/4 acre."></textarea></label>
+        <label class="full">Photos of the yard (optional)<input type="file" accept="image/*" multiple></label>
+        <p class="err full" id="qErr" role="alert" hidden>Add your name and phone so we can call you back.</p>
+        <button class="btn btn-acc full" type="submit">Send for a free quote <span class="arr" aria-hidden="true">→</span></button>
+        <div class="ok full" id="qDone" role="status" hidden><b>Sent. Josh will get back to you soon.</b><small>Concept preview: this form isn't connected yet. On the live site, requests and photos go straight to your phone and email.</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><b>Turf Cat</b><span>Mowing &amp; Landscape in Terrell</span><span>1328 Co Rd 136A, Terrell, TX 75161</span><span><a href="tel:+14693877092">469-387-7092</a></span></div></footer>
+
+<div class="offer" id="offer"><div class="wrap"><div class="box">
+  <div><h2>This site is ready for you.</h2><ul style="margin-top:12px"><li>On your own .com, with your name on it</li><li>Quote requests land in your email, with the photos</li><li>I host it, keep it running and make changes when you ask</li></ul></div>
+  <div style="display:grid;gap:10px"><div class="price">$800 <small>once, then $29/month</small></div><a class="btn btn-acc" href="mailto:edshmanov@gmail.com?subject=Website%20for%20Turf%20Cat&body=Hi%20Ed%2C%20I%20saw%20the%20website%20you%20made%20for%20Turf%20Cat.%20">Email Ed</a><p class="fine">Ed Shmanov · edshmanov@gmail.com</p></div>
+</div></div></div>
+
+<div class="bar"><a class="btn btn-line" href="tel:+14693877092">Call</a><a class="btn btn-acc" href="#quote">Free quote</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('qForm'),err=document.getElementById('qErr'),done=document.getElementById('qDone');
+  f.addEventListener('submit',function(e){e.preventDefault();var req=[document.getElementById('qName'),document.getElementById('qPhone')];var miss=req.filter(function(i){return !i.value.trim()});req.forEach(function(i){i.setAttribute('aria-invalid',miss.indexOf(i)>-1?'true':'false')});if(miss.length){err.hidden=false;miss[0].focus();return;}err.hidden=true;done.hidden=false;});
+})();
+</script>
+</body>
+</html>
