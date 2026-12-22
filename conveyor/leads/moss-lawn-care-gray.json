@@ -1,0 +1,82 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "moss-lawn-care-gray",
+  "template": "b",
+  "pal": 2,
+  "source": "Google Maps: lawn care in Milledgeville, GA",
+  "name": "Moss Lawn Care and Pressure Washing LLC",
+  "brand": "Moss Lawn Care",
+  "tagline": "Lawn Care & Pressure Washing",
+  "city": "Gray",
+  "zip": "31032",
+  "area": "Gray and Jones County",
+  "address": "3215 Gray Hwy, Gray, GA 31032",
+  "phone": "478-297-8923",
+  "rating": 4.7,
+  "reviews": 12,
+  "owner": "Curtis",
+  "email": "moss.curtis80@yahoo.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 4:30 PM",
+    "Tuesday: 8:00 AM – 4:30 PM",
+    "Wednesday: 8:00 AM – 4:30 PM",
+    "Thursday: 8:00 AM – 4:30 PM",
+    "Friday: 8:00 AM – 4:30 PM",
+    "Saturday: Closed"
+  ],
+  "kicker": "Lawn care in Gray",
+  "headline": "Dependable yard care, right on time.",
+  "sub": "Curtis Moss mows, trims hedges, mulches beds and pressure washes around Gray.",
+  "services_lede": "Lawn care and pressure washing from one dependable crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Yards cut and edged on schedule."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedge trimming",
+      "title": "Hedges and bushes",
+      "text": "Hedges and bushes trimmed and shaped."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch & pine straw",
+      "title": "Mulch and pine straw",
+      "text": "Beds mulched and pine straw put down."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Driveways, walks and patios washed clean."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "My yard looks terrific! Hedges trimmed, beds mulched and pinestraw in all the right places."
+    },
+    {
+      "text": "Moss lawn care is always dependable, on time, and professional. Highly recommended for pressure washing!"
+    },
+    {
+      "text": "Prompt, Courteous and Professional service each and every time. Yard cut and edged perfectly."
+    }
+  ],
+  "about_title": "Curtis Moss",
+  "about": [
+    "Moss Lawn Care is run by Curtis Moss in Gray.",
+    "Customers call him for regular yard care and for bigger yard projects too."
+  ],
+  "big_number": "4.7",
+  "big_number_label": "average from Google reviews"
+}

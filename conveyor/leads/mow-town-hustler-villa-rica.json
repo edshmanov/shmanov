@@ -1,0 +1,71 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "mow-town-hustler-villa-rica",
+  "template": "b",
+  "pal": 0,
+  "source": "Google Maps: lawn care in Carrollton, GA",
+  "name": "Mow-Town Hustler Lawn Service",
+  "brand": "Mow-Town Hustler",
+  "tagline": "Lawn Service",
+  "city": "Villa Rica",
+  "zip": "30180",
+  "area": "Villa Rica and nearby",
+  "address": "43 Community Square Blvd Unit 1682, Villa Rica, GA 30180",
+  "phone": "678-929-7820",
+  "rating": 5.0,
+  "reviews": 17,
+  "owner": "Byron",
+  "email": "mowtownhustlerlawnservice@gmail.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 6:00 PM",
+    "Tuesday: 8:00 AM – 6:00 PM",
+    "Wednesday: 8:00 AM – 6:00 PM",
+    "Thursday: 8:00 AM – 6:00 PM",
+    "Friday: 8:00 AM – 6:00 PM",
+    "Saturday: 8:00 AM – 3:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Lawn service in Villa Rica",
+  "headline": "The lawn guy who actually calls back.",
+  "sub": "Byron mows and weed-eats lawns around Villa Rica on a steady schedule, often the same day you call.",
+  "services_lede": "Regular lawn care, on a schedule you can count on.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Cut every week or every two weeks, on a steady schedule."
+    },
+    {
+      "key": "trim",
+      "chip": "Weed eating",
+      "title": "Weed eating and edging",
+      "text": "Weed eating along fences, beds and walks so the yard looks finished."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I contacted 3 lawn services, the only one that responded … did the lawn the same day at a reasonable price."
+    },
+    {
+      "text": "Byron shows up on time (every time) and gets the job done. And, he does an awesome job!"
+    },
+    {
+      "text": "Always keeps the lawn on a steady schedule and very dependable."
+    }
+  ],
+  "about_title": "Byron's lawn service",
+  "about": [
+    "Mow-Town Hustler is Byron's lawn service in Villa Rica. Customers say he answers fast and comes out for a free estimate.",
+    "Some have kept him on for a couple of years. You get an invoice when the job is done."
+  ],
+  "big_number": "17",
+  "big_number_label": "Google reviews, 5.0 average"
+}

@@ -1,0 +1,77 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "southern-bleu-landscaping-calhoun",
+  "template": "b",
+  "pal": 1,
+  "source": "Google Maps: lawn care in Calhoun, GA",
+  "name": "Southern Bleu Landscaping LLC",
+  "brand": "Southern Bleu Landscaping",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Calhoun",
+  "zip": "30701",
+  "area": "Calhoun",
+  "address": "683 Fairview Rd NW, Calhoun, GA 30701",
+  "phone": "706-591-0718",
+  "rating": 4.7,
+  "reviews": 13,
+  "owner": "David",
+  "email": "southernbleulandscapingllc1996@gmail.com",
+  "weekday_hours": [
+    "Monday: 7:00 AM – 7:00 PM",
+    "Tuesday: 7:00 AM – 7:00 PM",
+    "Wednesday: 7:00 AM – 7:00 PM",
+    "Thursday: 7:00 AM – 7:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: 7:00 AM – 3:00 PM",
+    "Sunday: Closed"
+  ],
+  "kicker": "Landscaping in Calhoun",
+  "headline": "Takes his time and gets it right.",
+  "sub": "David's crew handles mowing, lawn care and landscaping projects for homes and businesses in Calhoun.",
+  "services_lede": "Lawn care and landscaping, done without rushing.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing",
+      "text": "Regular mowing that keeps the yard neat."
+    },
+    {
+      "key": "fert",
+      "chip": "Top dressing",
+      "title": "Top dressing and lawn care",
+      "text": "Top dressing and care for a healthier lawn."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Landscaping for homes and commercial properties."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They took their time, didn’t rush anything, and treated my yard like it was their own."
+    },
+    {
+      "text": "The crew was professional, on time, and easy to work with, and they left the yard clean when they finished."
+    },
+    {
+      "text": "Excellent quality & service at a great price. We will definitely be back."
+    }
+  ],
+  "about_title": "David and crew",
+  "about": [
+    "Southern Bleu Landscaping is David's company in Calhoun.",
+    "Customers say he works with care and attention to detail, at a reasonable price."
+  ],
+  "big_number": "4.7",
+  "big_number_label": "average from Google reviews"
+}

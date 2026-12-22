@@ -1,0 +1,81 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "southern-pine-landscapes-ailey",
+  "template": "c",
+  "pal": 3,
+  "source": "Google Maps: lawn care in Dublin, GA",
+  "name": "Southern Pine Landscapes & Design",
+  "brand": "Southern Pine Landscapes",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Ailey",
+  "zip": "30410",
+  "area": "Ailey and nearby",
+  "address": "2147 Sawmill Rd, Ailey, GA 30410",
+  "phone": "912-278-2356",
+  "rating": 5.0,
+  "reviews": 17,
+  "owner": "Luis",
+  "email": "southernpinelandscape@yahoo.com",
+  "weekday_hours": [
+    "Monday: 8:00 AM – 5:30 PM",
+    "Tuesday: 8:00 AM – 5:30 PM",
+    "Wednesday: 8:00 AM – 5:30 PM",
+    "Thursday: 8:00 AM – 5:30 PM",
+    "Friday: 8:00 AM – 5:30 PM"
+  ],
+  "kicker": "Landscaping and lawn care in Ailey",
+  "headline": "A yard you never have to worry about.",
+  "sub": "Luis and his crew keep lawns, flower beds and pool areas looking sharp, every other week or whenever you need.",
+  "services_lede": "Lawn maintenance and landscaping from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn maintenance",
+      "title": "Lawn maintenance",
+      "text": "Regular visits, scheduled for you, every other week."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds and plants",
+      "text": "Beds brought back in shape and colorful, low-maintenance plantings."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub care",
+      "text": "Shrubs trimmed and kept neat around the house and pool."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Clearing",
+      "title": "Clearing",
+      "text": "Large overgrown areas cleared out."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I never have to worry about my lawn maintenance because Luis takes care of it."
+    },
+    {
+      "text": "Luis and his crew always provide top notch service. They do a great job in keeping my flower beds and pool area looking great."
+    },
+    {
+      "text": "We asked for something very low maintenance and Luis was there to deliver. My yard has never looked this good."
+    }
+  ],
+  "about_title": "Luis and crew",
+  "about": [
+    "Southern Pine Landscapes & Design is run by Luis.",
+    "He schedules the visits, tells you when it's time to refresh, and works around busy schedules."
+  ],
+  "big_number": "17",
+  "big_number_label": "Google reviews, 5.0 average"
+}

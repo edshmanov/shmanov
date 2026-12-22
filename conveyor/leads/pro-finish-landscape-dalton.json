@@ -1,0 +1,77 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "pro-finish-landscape-dalton",
+  "template": "c",
+  "pal": 0,
+  "source": "Google Maps: lawn care in Dalton, GA",
+  "name": "Pro Finish Landscape & Lawncare LLC",
+  "brand": "Pro Finish",
+  "tagline": "Landscape & Lawncare",
+  "city": "Dalton",
+  "zip": "30720",
+  "area": "Dalton",
+  "address": "433 Cedar St, Dalton, GA 30720",
+  "phone": "706-671-3496",
+  "rating": 4.3,
+  "reviews": 20,
+  "owner": "Morgan",
+  "email": "morgansanchez07@gmail.com",
+  "weekday_hours": [
+    "Monday: 6:00 AM – 7:00 PM",
+    "Tuesday: 6:00 AM – 7:00 PM",
+    "Wednesday: 6:00 AM – 7:00 PM",
+    "Thursday: 6:00 AM – 7:00 PM",
+    "Friday: 6:00 AM – 7:00 PM",
+    "Saturday: 6:00 AM – 7:00 PM",
+    "Sunday: 6:00 AM – 7:00 PM"
+  ],
+  "kicker": "Landscape and lawn care in Dalton",
+  "headline": "New sod, mowing and aeration in Dalton.",
+  "sub": "Morgan and his crew lay sod, mow lawns week to week and aerate tired yards around Dalton.",
+  "services_lede": "Lawn care and sod from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Weekly lawn care",
+      "text": "Lawns mowed week to week."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid, from a small patch to the whole yard."
+    },
+    {
+      "key": "fert",
+      "chip": "Aeration",
+      "title": "Aeration and dethatching",
+      "text": "Core aeration and dethatching for a healthier lawn."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Morgan and his crew are hardworking and did a very nice job with 4500 square feet of sod installation."
+    },
+    {
+      "text": "They laid sod over our whole yard and it turned out beautifully."
+    },
+    {
+      "text": "He dethatched and core aerated my lawn and knew his business. Pricing was very reasonable as well."
+    }
+  ],
+  "about_title": "Morgan and crew",
+  "about": [
+    "Pro Finish Landscape & Lawncare is Morgan's company in Dalton.",
+    "Customers mention quick estimates and same-day starts."
+  ],
+  "big_number": "20",
+  "big_number_label": "Google reviews"
+}

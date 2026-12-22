@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "mejia-lawn-care-calhoun",
+  "template": "e",
+  "pal": 2,
+  "source": "Google Maps: lawn care in Calhoun, GA",
+  "name": "Mejia Lawn Care LLC",
+  "brand": "Mejia Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Calhoun",
+  "zip": "30701",
+  "area": "Calhoun and Dalton",
+  "address": "617 Peters St, Calhoun, GA 30701",
+  "phone": "706-979-0738",
+  "rating": 4.8,
+  "reviews": 20,
+  "email": "mejia.lawncare30@gmail.com",
+  "kicker": "Lawn care in Calhoun",
+  "headline": "Overgrown yards, back in shape.",
+  "sub": "Mejia Lawn Care mows, cleans up leaves and handles landscaping around Calhoun and Dalton.",
+  "services_lede": "Lawn care and landscaping at a fair price.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Regular cuts, and overgrown lawns brought back under control."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Yard and leaf cleanup",
+      "text": "Backyards cleaned up and leaves removed."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Landscaping work planned with you, one on one."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Hands down the best around dalton and Calhoun areas. Shows up on time and has fair pricing, highly recommend!!"
+    },
+    {
+      "text": "They did an excellent job cleaning up our backyard and removing all the leaves in our home in Calhoun, GA."
+    },
+    {
+      "text": "Elias was an excellent communicator and set clear expectations. He does excellent work at a fair price."
+    }
+  ],
+  "about_title": "Local to Calhoun",
+  "about": [
+    "Mejia Lawn Care is a local company in Calhoun.",
+    "Customers mention clear communication, on-time crews and fair prices."
+  ],
+  "big_number": "20",
+  "big_number_label": "Google reviews, 4.8 average"
+}

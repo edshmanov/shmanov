@@ -1,0 +1,76 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "woodman-tree-dexter",
+  "template": "d",
+  "pal": 3,
+  "source": "Google Maps: lawn care in Dublin, GA",
+  "name": "Woodman Tree and Land Services LLC",
+  "brand": "Woodman Tree and Land",
+  "tagline": "Tree Removal & Land Services",
+  "city": "Dexter",
+  "zip": "31019",
+  "area": "Dexter, Dublin and nearby",
+  "address": "1515 Mark Wood Rd, Dexter, GA 31019",
+  "phone": "478-279-4580",
+  "rating": 5.0,
+  "reviews": 58,
+  "owner": "Anthony",
+  "email": "woodmantree@live.com",
+  "kicker": "Tree removal around Dublin and Dexter",
+  "headline": "Big trees down. Nothing else touched.",
+  "sub": "Anthony and his crew take down trees close to houses and pools, grind the stumps and clean up after.",
+  "services_lede": "Tree and land work from a small family business.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large, dead and dangerous trees taken down, even right next to the house."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Limbs cut back and every branch cleaned up."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump grinding",
+      "title": "Stumps and cleanup",
+      "text": "Stumps ground, limbs hauled off and the yard smoothed out."
+    },
+    {
+      "key": "clearing",
+      "layer": "cleanup",
+      "chip": "Land clearing",
+      "title": "Land clearing",
+      "text": "Lots and properties cleared of trees, brush and debris."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They carefully took out a very large pecan tree that was only a few feet away from our new pool without damaging anything."
+    },
+    {
+      "text": "He ground the stumps, cleaned up, and smoothed out the yard all in 1 day."
+    },
+    {
+      "text": "Mr. Wood does what he says he's going to do which in this day and time is enough for 5 stars."
+    }
+  ],
+  "about_title": "Anthony Wood and crew",
+  "about": [
+    "Woodman Tree and Land Services is a small family-owned business run by Anthony Wood.",
+    "They come with a full crew and a bucket truck, and customers say you can't tell a tree was ever there."
+  ],
+  "big_number": "58",
+  "big_number_label": "Google reviews, 5.0 average"
+}

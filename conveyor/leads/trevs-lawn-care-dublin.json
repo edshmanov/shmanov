@@ -1,0 +1,80 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-21",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-21",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "GA",
+  "slug": "trevs-lawn-care-dublin",
+  "template": "c",
+  "pal": 1,
+  "source": "Google Maps: lawn care in Dublin, GA",
+  "name": "Trev's Lawn Care & Tree Service",
+  "brand": "Trev's Lawn Care",
+  "tagline": "Lawn Care & Tree Service",
+  "city": "Dublin",
+  "zip": "31021",
+  "area": "Dublin and surrounding areas",
+  "address": "660 Honeysuckle Rd, Dublin, GA 31021",
+  "phone": "478-331-9728",
+  "rating": 5.0,
+  "reviews": 19,
+  "owner": "Trevor",
+  "email": "trevslawncare496@gmail.com",
+  "kicker": "Lawn care and tree service in Dublin",
+  "headline": "Answers the phone. Shows up. Gets it done.",
+  "sub": "Trevor and his crew handle mowing, tree removal and yard cleanups around Dublin, often within a day of your call.",
+  "services_lede": "Lawn care and tree work from one local crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn cutting",
+      "text": "Regular cuts for homes and businesses, with a spot in the rotation."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large and leaning trees taken down and cleaned up."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanups",
+      "title": "Overgrown yard cleanups",
+      "text": "Neglected yards and properties brought back in shape."
+    },
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Flower beds",
+      "text": "New flower beds dug and existing ones kept neat."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming",
+      "text": "Bushes and edges trimmed so everything looks neat."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Finally! Someone that answers the phone, and actually shows up and gets the job done!"
+    },
+    {
+      "text": "Had Trevor cut a very large tree that was leaning toward my house. Very professional, great price, good people."
+    },
+    {
+      "text": "He consistently goes above and beyond to take care of my yard and all my crazy projects too!"
+    }
+  ],
+  "about_title": "Trevor and Becca",
+  "about": [
+    "Trev's Lawn Care & Tree Service is a local Dublin business run by Trevor and Becca.",
+    "Homes and businesses use them for regular lawn care and for the big jobs, like a tree leaning over the house."
+  ],
+  "big_number": "19",
+  "big_number_label": "Google reviews, 5.0 average"
+}
