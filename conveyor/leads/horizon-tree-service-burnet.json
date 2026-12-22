@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "horizon-tree-service-burnet",
+  "template": "e",
+  "source": "Google Maps: lawn care in Burnet, TX",
+  "name": "Horizon Tree Service and landscaping LLC",
+  "brand": "Horizon Tree Service",
+  "tagline": "Tree Service & Landscaping",
+  "city": "Burnet",
+  "zip": "78611",
+  "area": "Burnet",
+  "address": "103 Co Rd 118B, Burnet, TX 78611",
+  "phone": "512-755-9768",
+  "rating": 4.8,
+  "reviews": 18,
+  "owner": "Nathan",
+  "email": "yatesnathan580@gmail.com",
+  "kicker": "Tree service in Burnet",
+  "headline": "Tree trimming and yard clearing in Burnet.",
+  "sub": "Nathan and his crew trim oaks, take limbs off roofs, clear overgrown fence lines and leave every yard clean.",
+  "services_lede": "Trees, brush and yards from one crew.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Oaks and other trees trimmed, limbs taken off roofs and lines."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Clearing",
+      "title": "Brush and fence-line clearing",
+      "text": "Overgrown bushes and small trees cleared out."
+    },
+    {
+      "key": "mow",
+      "chip": "Yard care",
+      "title": "Lawn care",
+      "text": "Yards knocked out before an event, plus storm cleanup."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Nathan and his team were amazing.  It wasn’t an easy job, overgrown, small trees in fence line and filled with poison ivy!"
+    },
+    {
+      "text": "Nathan Yates did a great job trimming the tree limbs off my roof, at a great price."
+    },
+    {
+      "text": "Nathan was very experienced and patient with all my questions. Him and his guys took care of all the tree trimmings I asked for and left the area clean."
+    }
+  ],
+  "about_title": "Nathan and crew",
+  "about": [
+    "Horizon Tree Service is Nathan's tree and landscaping company in Burnet.",
+    "Customers mention quick replies, next-day work and clean job sites."
+  ],
+  "big_number": "18",
+  "big_number_label": "Google reviews"
+}

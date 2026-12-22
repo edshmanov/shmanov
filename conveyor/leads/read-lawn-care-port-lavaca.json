@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "read-lawn-care-port-lavaca",
+  "template": "b",
+  "source": "Google Maps: lawn care in Port Lavaca, TX",
+  "name": "READ Lawn Care",
+  "brand": "READ Lawn Care",
+  "tagline": "Lawn & Tree Care",
+  "city": "Port Lavaca",
+  "zip": "77979",
+  "area": "Port Lavaca",
+  "address": "113 Linnville Dr, Port Lavaca, TX 77979",
+  "phone": "361-652-5298",
+  "rating": 5.0,
+  "reviews": 16,
+  "owner": "Randy",
+  "email": "readlawncare361@gmail.com",
+  "kicker": "Lawn and tree care in Port Lavaca",
+  "headline": "Lawns mowed and trees trimmed in Port Lavaca.",
+  "sub": "Randy and Aaron mow lots, trim and remove trees, and send before and after photos, even when you live out of town.",
+  "services_lede": "Mowing and tree work from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn and lot mowing",
+      "text": "Lawns and lots mowed, with before and after photos."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees trimmed on small yards and 2-acre lots alike."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dangerous trees taken down with care for the property.",
+      "layer": "trees"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I live out of town. I found Randy's web page on the internet. I called him, ask him if he could mow my lot. He gave me a quote that same day."
+    },
+    {
+      "text": "Randy and Aaron were very professional in every category. They were able to surgically remove an extremely dangerous tree with zero property damage incurred."
+    },
+    {
+      "text": "Aaron did an amazing job on my 2 acres. He trimmed all the trees in one day."
+    }
+  ],
+  "about_title": "Randy and Aaron",
+  "about": [
+    "READ Lawn Care is Randy's company in Port Lavaca.",
+    "Customers mention same-day quotes, fast service and photos of the finished job."
+  ],
+  "big_number": "16",
+  "big_number_label": "five-star Google reviews"
+}

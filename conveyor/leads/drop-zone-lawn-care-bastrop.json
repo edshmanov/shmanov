@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "drop-zone-lawn-care-bastrop",
+  "template": "c",
+  "source": "Google Maps: lawn care in Bastrop, TX",
+  "name": "Drop Zone Lawn Care",
+  "brand": "Drop Zone Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Bastrop",
+  "zip": "78602",
+  "area": "Bastrop",
+  "address": "147 Coleto Tr, Bastrop, TX 78602",
+  "phone": "907-201-2093",
+  "rating": 5.0,
+  "reviews": 10,
+  "owner": "Bryce",
+  "email": "dropzonelc@gmail.com",
+  "kicker": "Veteran-owned lawn care in Bastrop",
+  "headline": "Veteran-owned lawn care that brings yards back in Bastrop.",
+  "sub": "Bryce and his team mow, clear debris and turn neglected acreage back into a green, open yard, often on a same-day call.",
+  "services_lede": "Lawn care and land cleanup from one team.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn care",
+      "text": "Regular mowing and lawn care on a set schedule."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Property cleanup",
+      "text": "Debris and overgrowth cleared in a single day."
+    },
+    {
+      "key": "fert",
+      "chip": "Lawn health",
+      "title": "Lawn recovery",
+      "text": "Dry, dying lawns brought back to green."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Bryce was able to squeeze me in on a same day request, got the work done quick & looking absolutely fantastic!"
+    },
+    {
+      "text": "in a single day they came in and transformed our area back to a beautiful open space that we have not seen for a long time"
+    },
+    {
+      "text": "From what was a dying desert to flush and green yard."
+    }
+  ],
+  "about_title": "Bryce and team",
+  "about": [
+    "Drop Zone Lawn Care is Bryce's veteran-owned company in Bastrop.",
+    "Customers mention same-day help, clear pricing and acreage brought back to life."
+  ],
+  "big_number": "10",
+  "big_number_label": "five-star Google reviews"
+}

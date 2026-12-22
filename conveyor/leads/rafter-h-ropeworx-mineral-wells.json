@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "rafter-h-ropeworx-mineral-wells",
+  "template": "b",
+  "source": "Google Maps: lawn care in Mineral Wells, TX",
+  "name": "Rafter-H Ropeworx & Land Services",
+  "brand": "Rafter-H Ropeworx",
+  "tagline": "Tree & Land Services",
+  "city": "Mineral Wells",
+  "zip": "76067",
+  "area": "Mineral Wells",
+  "address": "2201 Millsap Hwy, Mineral Wells, TX 76067",
+  "phone": "940-452-8889",
+  "rating": 5.0,
+  "reviews": 10,
+  "email": "rafterhropeworx@gmail.com",
+  "kicker": "Tree and land services in Mineral Wells",
+  "headline": "Dead limbs and storm damage handled in Mineral Wells.",
+  "sub": "Tree trimming, removal and stump grinding done safely, with the cleanup included and firewood cut to size if you want it.",
+  "services_lede": "Tree work and land services from one crew.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Pruning and trimming",
+      "text": "Dead and low-hanging branches cut back from roofs and drives."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead and storm-damaged trees taken down safely.",
+      "layer": "trees"
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Cleanup and firewood",
+      "text": "Cleanup afterward, haul-away or wood cut to manageable pieces."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Rafter H was quick to come out and provide a quote and then get us on the schedule in a timely manner."
+    },
+    {
+      "text": "Outstanding service removing a dead tree and trimming several others that had storm damage."
+    },
+    {
+      "text": "The cleanup afterward was great, and you could tell they take pride in their work."
+    }
+  ],
+  "about_title": "Local to Mineral Wells",
+  "about": [
+    "Rafter-H Ropeworx & Land Services does tree and land work around Mineral Wells.",
+    "Customers mention punctual crews, reasonable quotes and clean job sites."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "Google rating"
+}

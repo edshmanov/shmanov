@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "AZ",
+  "slug": "southern-arizona-curb-appeal",
+  "template": "b",
+  "source": "Google Maps: lawn care in Sierra Vista, AZ",
+  "name": "Southern Arizona Curb Appeal LLC",
+  "brand": "Southern Arizona Curb Appeal",
+  "tagline": "Landscape Maintenance",
+  "city": "Sierra Vista",
+  "zip": "85650",
+  "area": "Sierra Vista",
+  "address": "6999 E Canada Dr, Sierra Vista, AZ 85650",
+  "phone": "520-255-7726",
+  "rating": 5.0,
+  "reviews": 12,
+  "owner": "Jeremy",
+  "email": "sazcurbappeal@gmail.com",
+  "kicker": "Landscape maintenance in Sierra Vista",
+  "headline": "Overgrown lots and big yards, cleaned up in Sierra Vista.",
+  "sub": "Jeremy and his crew clear overgrown yards, mow, trim trees and fix drip lines, then come back on a monthly plan.",
+  "services_lede": "Cleanup, mowing, trees and drip lines from one crew.",
+  "services": [
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard and lot cleanups",
+      "text": "Overgrown yards and big lots cleared and cleaned up."
+    },
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and upkeep",
+      "text": "Mowing and regular upkeep, including monthly plans."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees trimmed and the area cleaned up right away."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Drip lines",
+      "title": "Drip and irrigation",
+      "text": "Drip lines hooked up and irrigation rerouted or repaired."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Jimmy and Marco did a great job conquering our overgrown lot. I’m really happy with the before and after difference."
+    },
+    {
+      "text": "Jeremy and his crew did a great job cleaning up my yard and hooking up drip lines!"
+    },
+    {
+      "text": "Reliable, dependable, honest, great work and the price is right!"
+    }
+  ],
+  "about_title": "Jeremy and crew",
+  "about": [
+    "Southern Arizona Curb Appeal is Jeremy's landscape maintenance crew in Sierra Vista.",
+    "Customers mention big yards and fields handled fast, and monthly upkeep plans."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "Google rating"
+}

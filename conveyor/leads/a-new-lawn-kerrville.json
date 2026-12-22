@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "a-new-lawn-kerrville",
+  "template": "c",
+  "source": "Google Maps: lawn care in Fredericksburg, TX",
+  "name": "A New Lawn LLC",
+  "brand": "A New Lawn",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Kerrville",
+  "zip": "78028",
+  "area": "Kerrville and Fredericksburg",
+  "address": "1521 Water St, Kerrville, TX 78028",
+  "phone": "830-377-0640",
+  "rating": 5.0,
+  "reviews": 11,
+  "owner": "Randall",
+  "email": "anewlawnllc2020@gmail.com",
+  "kicker": "Landscaping in Kerrville and Fredericksburg",
+  "headline": "Weekly lawn and landscape care for homes and communities.",
+  "sub": "Randall's crews handle weekly lawn and landscaping maintenance, tree trimming and removals around Kerrville and Fredericksburg.",
+  "services_lede": "Residential and commercial grounds, kept up every week.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Weekly lawn care",
+      "text": "Weekly mowing and landscaping maintenance."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Residential and commercial landscaping projects."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree work",
+      "title": "Tree trimming and removal",
+      "text": "Tree trimming and removals done with care."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Their respectful and professional crew handles our weekly lawn and landscaping maintenance and they consistently do an amazing job."
+    },
+    {
+      "text": "He is very helpful at troubleshooting any landscaping issues we have faced."
+    },
+    {
+      "text": "His crews are hard working and take pride in the job they do."
+    }
+  ],
+  "about_title": "Randall and crew",
+  "about": [
+    "A New Lawn is Randall's landscaping company in Kerrville.",
+    "Apartment and rental communities mention years of reliable weekly service."
+  ],
+  "big_number": "11",
+  "big_number_label": "five-star Google reviews"
+}

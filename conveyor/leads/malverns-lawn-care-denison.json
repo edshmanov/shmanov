@@ -1,0 +1,60 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "malverns-lawn-care-denison",
+  "template": "c",
+  "source": "Google Maps: lawn care in Denison, TX",
+  "name": "Malverns Lawn Care",
+  "brand": "Malvern's Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Denison",
+  "zip": "75021",
+  "area": "Denison",
+  "address": "125 E Johnson St, Denison, TX 75021",
+  "phone": "903-271-7984",
+  "rating": 5.0,
+  "reviews": 16,
+  "email": "derekmalvern111@gmail.com",
+  "kicker": "Lawn care in Denison",
+  "headline": "Same-day lawn care in Denison.",
+  "sub": "Quick quotes, fair prices and lawns that look great every time, all summer long.",
+  "services_lede": "Your lawn, kept sharp all season.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Mowing and edging on a regular schedule."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Cleanup",
+      "text": "A clean cut and the yard left tidy."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Mr Malvern was quick, efficient, and excellent communication."
+    },
+    {
+      "text": "He has taken care of my lawn this summer. It always looks great when he gets finished. Fair prices."
+    },
+    {
+      "text": "Asked for a quote and was taken care of same day!"
+    }
+  ],
+  "about_title": "Local to Denison",
+  "about": [
+    "Malvern's Lawn Care mows and cleans up yards around Denison.",
+    "Customers mention same-day quotes, last-minute visits and fair prices."
+  ],
+  "big_number": "16",
+  "big_number_label": "five-star Google reviews"
+}

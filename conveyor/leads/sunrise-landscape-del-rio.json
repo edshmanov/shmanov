@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-22",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-22",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "state": "TX",
+  "slug": "sunrise-landscape-del-rio",
+  "template": "d",
+  "source": "Google Maps: lawn care in Del Rio, TX",
+  "name": "Sunrise Landscape & Irrigation, LLC",
+  "brand": "Sunrise Landscape & Irrigation",
+  "tagline": "Landscape & Irrigation",
+  "city": "Del Rio",
+  "zip": "78840",
+  "area": "Del Rio",
+  "address": "1003 Veterans Blvd, Del Rio, TX 78840",
+  "phone": "830-719-2048",
+  "rating": 4.7,
+  "reviews": 62,
+  "owner": "Jesus",
+  "email": "sunrisedesign09@gmail.com",
+  "kicker": "Landscaping and irrigation in Del Rio",
+  "headline": "Sprinklers, sod and trees that turn Del Rio yards green.",
+  "sub": "Jesus and his team install sprinkler systems, lay Bermuda sod, plant and trim trees, and design low-maintenance rock yards.",
+  "services_lede": "A whole yard, from the sprinklers up.",
+  "services": [
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler systems",
+      "text": "Sprinkler and drip systems installed and repaired."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Bermuda sod",
+      "text": "Topsoil, tilling and Bermuda sod for a green lawn."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape design",
+      "text": "Rock, local plants, trees and shrubs for front and back yards."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Old oaks and other trees trimmed with care."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They installed our sprinkler system, trees, and grass, and every part of the project was done with professionalism and attention to detail."
+    },
+    {
+      "text": "What was once the ugliest yard on our street now turns heads and is one of greenest Bermuda grass yards in the whole city."
+    },
+    {
+      "text": "I’ve used Sunrise for both my front and back yard. Front: low maintenance landscaping with rocks and local plants. Back: sod."
+    }
+  ],
+  "about_title": "Jesus and team",
+  "about": [
+    "Sunrise Landscape & Irrigation is Jesus's company in Del Rio.",
+    "Customers mention progress photos from the foreman and coming back to fix a leak at no extra charge."
+  ],
+  "big_number": "62",
+  "big_number_label": "Google reviews"
+}
