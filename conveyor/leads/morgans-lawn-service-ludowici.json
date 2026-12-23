@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "morgans-lawn-service-ludowici",
+  "template": "d",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Jesup, GA",
+  "name": "Morgan’s Lawn Service",
+  "brand": "Morgan's Lawn Service",
+  "tagline": "Lawn & Grounds Maintenance",
+  "city": "Ludowici",
+  "zip": "31316",
+  "area": "Ludowici, Jesup and Long County",
+  "address": "2357 US-84, Ludowici, GA 31316",
+  "phone": "912-302-7034",
+  "rating": 5.0,
+  "reviews": 34,
+  "owner": "Eric",
+  "email": "morganslawnservice86@gmail.com",
+  "kicker": "Lawn care in Long County",
+  "headline": "A crew that learns your yard and cuts it right.",
+  "sub": "Eric and his crew mow, bring shrubs back to life, lay sod and finish landscaping around Ludowici and Jesup.",
+  "services_lede": "Residential and commercial lawn and grounds care.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Centipede and other lawns cut cleanly every visit."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub care",
+      "text": "Shrubs trimmed and kept full and healthy."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid where the lawn needs it."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape finishing",
+      "text": "Edging, rubber mulch and pea gravel for beds and pool areas."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Thankfully, Eric and his crew at Morgan's Lawn Service stepped in and completely turned things around."
+    },
+    {
+      "text": "My shrubs haven’t looked this full and healthy in years."
+    },
+    {
+      "text": "They show up when they say they will, they communicate clearly, and they treat your property with respect."
+    }
+  ],
+  "about_title": "Eric and the Morgan's crew",
+  "about": [
+    "Morgan's Lawn Service works out of US-84 in Ludowici.",
+    "Customers mention a crew that knows each yard, clear communication and pride in the work."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 34 Google reviews"
+}

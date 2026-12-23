@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "jh-performance-athens",
+  "template": "b",
+  "state": "AL",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Athens, AL",
+  "name": "JH Performance Lawn care, Maintenance & Pressure washing",
+  "brand": "JH Performance",
+  "tagline": "Lawn Care & Pressure Washing",
+  "city": "Athens",
+  "zip": "35611",
+  "area": "Athens and Limestone County",
+  "address": "Fielding Rd, Athens, AL 35611",
+  "phone": "256-690-7420",
+  "rating": 5.0,
+  "reviews": 30,
+  "owner": "Josh",
+  "email": "jhperformance3@gmail.com",
+  "kicker": "Lawn care in Athens",
+  "headline": "Short notice? Josh can usually fit you in.",
+  "sub": "Josh and his crew lay sod, clear leaves, bush hog land and soft wash homes around Athens.",
+  "services_lede": "Lawn, land and pressure washing from one crew.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "Sod laid around pools and yards, done right."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaves",
+      "title": "Leaf cleanup",
+      "text": "Large piles of leaves cleared from yards and roofs."
+    },
+    {
+      "key": "mow",
+      "chip": "Bush hogging",
+      "title": "Bush hogging",
+      "text": "Overgrown land cut down fast at a fair price."
+    },
+    {
+      "key": "pressure",
+      "chip": "Soft washing",
+      "title": "Pressure and soft washing",
+      "text": "Houses soft washed until they shine."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Josh and his crew did exceptional work laying sod around our pool!"
+    },
+    {
+      "text": "JH Performance soft washed by home and now it shines.  This was an outstanding job."
+    },
+    {
+      "text": "He was able to fit me into his schedule quickly, did exactly what I needed, and you really can’t beat the price."
+    }
+  ],
+  "about_title": "Josh and crew",
+  "about": [
+    "JH Performance is Josh's lawn, land and pressure washing company in Athens.",
+    "Customers mention quick text replies, next-day starts and fair quotes."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 30 Google reviews"
+}

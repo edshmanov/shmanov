@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "mountain-woods-services-toccoa",
+  "template": "c",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Toccoa, GA",
+  "name": "Mountain Woods Services LLC",
+  "brand": "Mountain Woods Services",
+  "tagline": "Tree Service",
+  "city": "Toccoa",
+  "zip": "30577",
+  "area": "Toccoa and Stephens County",
+  "address": "873 Black Mountain Rd, Toccoa, GA 30577",
+  "phone": "706-949-9465",
+  "rating": 5.0,
+  "reviews": 62,
+  "owner": "Miguel",
+  "email": "mountainwoodsservices@gmail.com",
+  "kicker": "Tree service in Toccoa",
+  "headline": "Big trees down safely, stumps ground, yard clean.",
+  "sub": "Miguel and his crew take down large trees, grind stumps, mulch and clean up around Toccoa, with an estimate on the spot.",
+  "services_lede": "Tree removal and cleanup with the right equipment.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large trees dropped safely, even close to the house."
+    },
+    {
+      "key": "cleanup",
+      "layer": "cleanup",
+      "chip": "Stumps",
+      "title": "Stump grinding",
+      "text": "Stumps ground out with a remote-controlled grinder."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulching",
+      "title": "Mulching and cleanup",
+      "text": "Debris mulched and hauled off, yard left cleaner than before."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Two big trees, two large stumps, and several other smaller jobs were handled with precision."
+    },
+    {
+      "text": "Miguel never pushes the upcharge like others do.  He does what you ask for at a reasonable price."
+    },
+    {
+      "text": "Wrote an estimate on the spot, gave a competitive price AND came to do the job when they said they would!"
+    }
+  ],
+  "about_title": "Miguel and crew",
+  "about": [
+    "Mountain Woods Services works out of Black Mountain Road in Toccoa.",
+    "Customers mention honest prices, on-the-spot estimates and careful cleanup."
+  ],
+  "big_number": "62",
+  "big_number_label": "five-star Google reviews"
+}

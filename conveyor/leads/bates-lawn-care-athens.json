@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "bates-lawn-care-athens",
+  "template": "c",
+  "state": "AL",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Athens, AL",
+  "name": "Bates Lawn Care & Services LLC",
+  "brand": "Bates Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Athens",
+  "zip": "35613",
+  "area": "Athens and Limestone County",
+  "address": "17992 Oakdale Rd, Athens, AL 35613",
+  "phone": "256-497-4980",
+  "rating": 4.7,
+  "reviews": 26,
+  "owner": "Blake",
+  "email": "blakebates24@yahoo.com",
+  "kicker": "Lawn care and landscaping in Athens",
+  "headline": "New beds, trimmed hedges, a front yard that looks new.",
+  "sub": "Blake and his crew mow, trim hedges and crape myrtles, and redo flower beds with new plants, weed barrier and mulch around Athens.",
+  "services_lede": "Lawn care and landscaping from one local crew.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Flower beds",
+      "title": "Bed makeovers and planting",
+      "text": "Old shrubs out, new beds and healthy plants in."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge and crape myrtle trimming",
+      "text": "Privacy hedges and crape myrtles cut back and shaped."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Weed barrier and mulch",
+      "text": "Weed barrier laid and fresh mulch spread."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular mowing to keep the yard looking sharp."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I received my quote literally just minutes after the project lead left my property, and the work was completed just a few days later."
+    },
+    {
+      "text": "Blake and his crew came out and knocked out new beds, planted bushes, laid weed barrier, and spread mulch all in one afternoon."
+    },
+    {
+      "text": "They were professional, showed up when they said they would, and paid attention to every detail."
+    }
+  ],
+  "about_title": "Blake and crew",
+  "about": [
+    "Bates Lawn Care is Blake's lawn and landscaping company on Oakdale Road in Athens.",
+    "Customers mention quick quotes, clear communication and clean job sites."
+  ],
+  "big_number": "4.7",
+  "big_number_label": "stars from 26 Google reviews"
+}

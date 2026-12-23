@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "lethgos-luxury-landscapes-statham",
+  "template": "b",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Winder, GA",
+  "name": "Lethgo's Luxury Landscapes",
+  "brand": "Lethgo's Luxury Landscapes",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Statham",
+  "zip": "30666",
+  "area": "Statham, Winder and Barrow County",
+  "address": "1434 Princeton Dr, Statham, GA 30666",
+  "phone": "470-252-2091",
+  "rating": 4.8,
+  "reviews": 55,
+  "owner": "Jake",
+  "email": "lethgosluxurylandscapes@gmail.com",
+  "kicker": "Lawn care in Barrow County",
+  "headline": "Jake's crew often does a bit more than you asked.",
+  "sub": "Mowing, fall cleanups, leaf removal and landscaping projects around Statham and Winder, often fit in the same day.",
+  "services_lede": "Regular lawn care and one-time projects.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Yards trimmed, neat and cleaned up after every visit."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Fall cleanup",
+      "title": "Fall cleanup and leaves",
+      "text": "Leaves and weeds cleared from the whole yard."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Projects finished fast when your schedule gets tight."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I contacted Jake in reference to a one time fall clean up job and he was more than happy to help."
+    },
+    {
+      "text": "Jake is local, easy to get in touch with, and great with communication, which makes everything so simple."
+    },
+    {
+      "text": "Lethgo's Luxury Landscapes have been doing our property for 6 years now."
+    }
+  ],
+  "about_title": "Jake, local to Statham",
+  "about": [
+    "Lethgo's Luxury Landscapes works out of Princeton Drive in Statham.",
+    "Customers mention quick replies, fair quotes and crews that go the extra mile."
+  ],
+  "big_number": "55",
+  "big_number_label": "Google reviews"
+}

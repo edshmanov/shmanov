@@ -1,0 +1,75 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "lands-tree-care-anderson",
+  "template": "b",
+  "state": "SC",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Anderson, SC",
+  "name": "Lands Tree Care",
+  "brand": "Lands Tree Care",
+  "tagline": "Tree Service",
+  "city": "Anderson",
+  "zip": "29621",
+  "area": "Anderson and the Upstate",
+  "address": "2711 Linmar Cir, Anderson, SC 29621",
+  "phone": "864-225-0325",
+  "rating": 5.0,
+  "reviews": 32,
+  "owner": "TJ",
+  "email": "landstreecare@yahoo.com",
+  "kicker": "Tree service in Anderson",
+  "headline": "Big trees down, stumps gone, yard left clean.",
+  "sub": "TJ Land and his crew remove and trim trees, grind stumps, clear brush and mulch land around Anderson, and leave no trace behind.",
+  "services_lede": "Tree work and land clearing from one family crew.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal and trimming",
+      "text": "Large trees taken down safely, smaller ones trimmed up, everything hauled off."
+    },
+    {
+      "key": "cleanup",
+      "layer": "cleanup",
+      "chip": "Stumps",
+      "title": "Stump grinding",
+      "text": "Stumps ground down so the yard is usable again."
+    },
+    {
+      "key": "mulch",
+      "chip": "Land clearing",
+      "title": "Brush clearing and forestry mulching",
+      "text": "Overgrown lots and storm damage cleared and mulched."
+    },
+    {
+      "key": "design",
+      "layer": "sod",
+      "chip": "Grading",
+      "title": "Grading and trenching",
+      "text": "Grading and trenching work with their own equipment."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Came home from vacation to a tree down over my driveway. Responded the same day, priced me varying options and did an excellent job."
+    },
+    {
+      "text": "TJ and a crew of two removed eight very mature Bradford Pear trees for us this week."
+    },
+    {
+      "text": "They removed fallen trees from Helene, took out a few more that were damaged and ran his forestry mulching machine over the rest."
+    }
+  ],
+  "about_title": "TJ Land, family business",
+  "about": [
+    "Lands Tree Care is a family tree service on Linmar Circle in Anderson.",
+    "Customers mention fair prices, same-day response after storms and cleanup that leaves no debris."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 32 Google reviews"
+}

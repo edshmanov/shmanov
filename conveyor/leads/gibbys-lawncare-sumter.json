@@ -1,0 +1,66 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "gibbys-lawncare-sumter",
+  "template": "c",
+  "state": "SC",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Sumter, SC",
+  "name": "Gibbys Lawncare LLC",
+  "brand": "Gibby's Lawncare",
+  "tagline": "Lawn Care",
+  "city": "Sumter",
+  "zip": "29150",
+  "area": "Sumter",
+  "address": "2814 County Rd 43-402, Sumter, SC 29150",
+  "phone": "803-651-1377",
+  "rating": 5.0,
+  "reviews": 23,
+  "email": "gibbysllc@aol.com",
+  "kicker": "Lawn care in Sumter",
+  "headline": "Overgrown yard? Gibby's can often come the same day.",
+  "sub": "Mowing, bush trimming, leaf cleanups and full yard makeovers around Sumter, with biweekly maintenance after.",
+  "services_lede": "One-time rescues and regular upkeep.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Grass cut with precision, then kept up on a biweekly schedule."
+    },
+    {
+      "key": "trim",
+      "chip": "Bushes",
+      "title": "Bush trimming and removal",
+      "text": "Overgrown bushes trimmed back or taken out."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaves",
+      "title": "Leaf and yard cleanup",
+      "text": "Leaves and mess cleared so the yard is neat and clean."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Gibby’s Lawncare was able to come over same day and square my lawn away. Excellent service and excellent price."
+    },
+    {
+      "text": "Was hard to see the grass under all those leaves, but now, the yard is so neat and clean."
+    },
+    {
+      "text": "Completely restored my lawn, great price and great work I’m definitely signing up for the biweekly maintenance!!!"
+    }
+  ],
+  "about_title": "Local to Sumter",
+  "about": [
+    "Gibby's Lawncare is a Sumter lawn care company on County Road 43.",
+    "Customers mention quick replies, same-day estimates and fair prices."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "stars from 23 Google reviews"
+}

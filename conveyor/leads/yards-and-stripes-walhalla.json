@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-23",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-23",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "yards-and-stripes-walhalla",
+  "template": "b",
+  "state": "SC",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Seneca, SC",
+  "name": "Yards and Stripes LLC",
+  "brand": "Yards and Stripes",
+  "tagline": "Lawn Care",
+  "city": "Walhalla",
+  "zip": "29691",
+  "area": "Walhalla, Seneca and Oconee County",
+  "address": "1165 Coffee Rd, Walhalla, SC 29691",
+  "phone": "864-247-2430",
+  "rating": 5.0,
+  "reviews": 50,
+  "owner": "Ross",
+  "email": "yardsandstripesllc@gmail.com",
+  "kicker": "Lawn care in Oconee County",
+  "headline": "Weekly mowing from someone you can trust.",
+  "sub": "Ross mows, weedeats and handles fall leaf cleanups around Walhalla and Seneca, and keeps you posted by text.",
+  "services_lede": "Weekly cuts and seasonal cleanups.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Weekly mowing",
+      "title": "Lawn mowing",
+      "text": "Front and back yards cut and weedeated every week."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaves",
+      "title": "Fall cleanup and leaf removal",
+      "text": "Leaves cleared and yards cleaned up for the season."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming and edging",
+      "text": "Clean edges and trimmed lines with every visit."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Ross has been cutting our grass and taking care if our needs for almost 5 years."
+    },
+    {
+      "text": "I sent a message on a Friday evening to have leaf removal done.  I received a message back within three and by Wednesday, all the work was completed."
+    },
+    {
+      "text": "Ross does great work, and best of all is someone you can trust."
+    }
+  ],
+  "about_title": "Ross, based in Walhalla",
+  "about": [
+    "Yards and Stripes works out of Coffee Road in Walhalla.",
+    "Customers mention fast replies, on-time visits and attention to detail."
+  ],
+  "big_number": "50",
+  "big_number_label": "five-star Google reviews"
+}
