@@ -1,0 +1,60 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "holland-lawncare-decatur",
+  "template": "d",
+  "state": "AL",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Decatur, AL",
+  "name": "Holland lawncare",
+  "brand": "Holland Lawncare",
+  "tagline": "Lawn Care",
+  "city": "Decatur",
+  "zip": "35603",
+  "area": "Decatur and Morgan County",
+  "address": "2911 Providence Dr SW, Decatur, AL 35603",
+  "phone": "256-227-9408",
+  "rating": 4.9,
+  "reviews": 34,
+  "email": "hollandlawncare01@gmail.com",
+  "kicker": "Lawn care in Decatur",
+  "headline": "The best your lawn has ever looked.",
+  "sub": "Holland Lawncare keeps lawns neat around Decatur and helps plan new landscaping, at a fair price and on time.",
+  "services_lede": "Lawn care and landscaping from one dependable crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Neat, dependable lawn care on a schedule."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscape design",
+      "text": "Help planning new landscaping for your home."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Very professional. Very dependable. Best my lawn ever looked!!"
+    },
+    {
+      "text": "Did an exceptional job on my lawn I will be making him my permanent lawn man. He did it for a great price and he was very friendly."
+    },
+    {
+      "text": "Helped us decide on all new landscaping design for our new house! Was a breeze!"
+    }
+  ],
+  "about_title": "Local to Decatur",
+  "about": [
+    "Holland Lawncare works out of Providence Drive in Decatur.",
+    "Customers mention fair quotes, neat work and showing up on time."
+  ],
+  "big_number": "4.9",
+  "big_number_label": "stars from 34 Google reviews"
+}

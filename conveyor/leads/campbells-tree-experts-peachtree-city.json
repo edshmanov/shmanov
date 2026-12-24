@@ -1,0 +1,69 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "campbells-tree-experts-peachtree-city",
+  "template": "b",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Peachtree City, GA",
+  "name": "Campbell's Tree Experts",
+  "brand": "Campbell's Tree Experts",
+  "tagline": "Tree Service",
+  "city": "Peachtree City",
+  "zip": "30269",
+  "area": "Peachtree City and Fayette County",
+  "address": "107 Shannon Run, Peachtree City, GA 30269",
+  "phone": "404-436-4889",
+  "rating": 4.8,
+  "reviews": 118,
+  "owner": "Brandon",
+  "email": "ctreeexperts@gmail.com",
+  "kicker": "Tree service in Peachtree City",
+  "headline": "Big trees down, stumps ground, yard left clean.",
+  "sub": "Brandon and his crew take down large trees, grind stumps and clean up so well around Peachtree City that you can hardly tell they were there.",
+  "services_lede": "Tree work start to finish, cleanup included.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large trees taken down carefully, without tearing up the yard."
+    },
+    {
+      "key": "cleanup",
+      "layer": "cleanup",
+      "chip": "Stumps",
+      "title": "Stump grinding",
+      "text": "Stumps ground out after the tree comes down."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Chipping and cleanup",
+      "text": "Limbs chipped and the job site left clean."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Brandon and his team took down several large trees at my house. They did an amazing job and the cleanup was fantastic."
+    },
+    {
+      "text": "They were careful not to damage my yard while moving equipment in and out. They took down a sweet gum and ground the stump."
+    },
+    {
+      "text": "They dont over-sell on what isn’t needed and listen to the customer ideas and add insight and knowledge."
+    }
+  ],
+  "about_title": "Brandon and crew",
+  "about": [
+    "Campbell's Tree Experts works out of Shannon Run in Peachtree City.",
+    "Customers mention fair prices, careful work around the yard and a clean job site."
+  ],
+  "big_number": "118",
+  "big_number_label": "Google reviews, 4.8 average",
+  "hero": "1764969370921-7c8df49171cd"
+}

@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "br-lawn-maintenance-rome",
+  "template": "b",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Cedartown, GA",
+  "name": "B&R Lawn Maintenance LLC",
+  "brand": "B&R Lawn Maintenance",
+  "tagline": "Lawn Maintenance",
+  "city": "Rome",
+  "zip": "30165",
+  "area": "Rome, Cedartown and Floyd County",
+  "address": "34 Highlander Trail SW, Rome, GA 30165",
+  "phone": "706-936-5088",
+  "rating": 4.8,
+  "reviews": 39,
+  "owner": "Jason",
+  "email": "brlawncare96@gmail.com",
+  "kicker": "Lawn care in Rome",
+  "headline": "A yard that always looks great.",
+  "sub": "Jason and his crew cut, trim and clean up yards around Rome and Cedartown, and keep you posted.",
+  "services_lede": "Steady upkeep so you never worry about the yard.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Neat cuts on a regular schedule."
+    },
+    {
+      "key": "trim",
+      "chip": "Bushes",
+      "title": "Bush trimming",
+      "text": "Bushes and shrubs trimmed clean."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Yard cleanup",
+      "text": "Overgrown yards cleaned up at a fair price."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "My yard is always cut neatly and bushes trimmed to perfection. I will definitely continue to be a valued customer."
+    },
+    {
+      "text": "The owner, Jason is great and is very communicative. I highly recommend!"
+    },
+    {
+      "text": "Mr. Blair was very professional, started and finished when he scheduled time, and did a great job, the yard looks fantastic now."
+    }
+  ],
+  "about_title": "Jason, based in Rome",
+  "about": [
+    "B&R Lawn Maintenance works out of Highlander Trail in Rome.",
+    "Customers mention neat cuts, fair prices and good communication."
+  ],
+  "big_number": "39",
+  "big_number_label": "Google reviews, 4.8 average",
+  "hero": "1734303023491-db8037a21f09"
+}

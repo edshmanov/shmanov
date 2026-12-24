@@ -1,0 +1,69 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "geos-tree-peachtree-city",
+  "template": "c",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Peachtree City, GA",
+  "name": "GEO'S TREE AND STUMP GRINDING",
+  "brand": "Geo's Tree Services",
+  "tagline": "Tree & Stump Service",
+  "city": "Peachtree City",
+  "zip": "30269",
+  "area": "Peachtree City, Senoia and nearby",
+  "address": "542 Crosstown Drive, Peachtree City, GA 30269",
+  "phone": "678-922-0727",
+  "rating": 4.7,
+  "reviews": 64,
+  "owner": "Geo",
+  "email": "samaniegogeovanny@hotmail.com",
+  "kicker": "Tree service in Peachtree City",
+  "headline": "Big, dangerous trees handled like pros.",
+  "sub": "Geo and his crew remove trees, grind stumps and clean up around Peachtree City, Senoia and nearby, at a fair price.",
+  "services_lede": "The equipment for big trees, and the cleanup after.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large pines and oaks taken down safely."
+    },
+    {
+      "key": "cleanup",
+      "layer": "cleanup",
+      "chip": "Stumps",
+      "title": "Stump grinding",
+      "text": "Stumps ground down after removal."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Yard cleanup",
+      "text": "Limbs and debris cleared and the yard left tidy."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Took down a large oak tree that was rotted and split at the bottom. Very dangerous but they handled it like the pros they are"
+    },
+    {
+      "text": "We had Geo's remove two 60ft pines and they did an amazing job. Fast, professional, and reasonably priced."
+    },
+    {
+      "text": "Geo and his crew did a fantastic job clearing the trees in my backyard in Senoia. Grinded all the stumps as well."
+    }
+  ],
+  "about_title": "Geo and crew",
+  "about": [
+    "Geo's Tree Services works out of Crosstown Drive in Peachtree City.",
+    "Customers mention fast work, fair prices and good cleanup."
+  ],
+  "big_number": "64",
+  "big_number_label": "Google reviews, 4.7 average",
+  "hero": "1792716543476-0758eee6f6b8"
+}

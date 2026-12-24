@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "north-lanier-lawn-gainesville",
+  "template": "c",
+  "state": "GA",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Gainesville, GA",
+  "name": "North Lanier Lawn Maintenance",
+  "brand": "North Lanier Lawn Maintenance",
+  "tagline": "Lawn Maintenance",
+  "city": "Gainesville",
+  "zip": "30506",
+  "area": "Gainesville and North Lake Lanier",
+  "address": "9430 Resort Cir, Gainesville, GA 30506",
+  "phone": "678-665-9207",
+  "rating": 5.0,
+  "reviews": 22,
+  "owner": "Jacob",
+  "email": "northlanierlawn@gmail.com",
+  "kicker": "Lawn care around Lake Lanier",
+  "headline": "Lawn care that goes the extra mile.",
+  "sub": "Jacob and his team mow, edge and keep up yards around Gainesville and North Lanier, and stay in touch the whole way.",
+  "services_lede": "Regular maintenance for yards of every size.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Regular cuts that keep the yard looking sharp."
+    },
+    {
+      "key": "trim",
+      "chip": "Edging",
+      "title": "Edging and trimming",
+      "text": "Clean edges and trimmed shrubs on every visit."
+    },
+    {
+      "key": "design",
+      "chip": "Landscape",
+      "title": "Landscape upkeep",
+      "text": "Beds and landscape kept looking their best."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "North Lanier does an outstanding job maintaining my property. Quality is top notch and communication is amazing."
+    },
+    {
+      "text": "Not only was the quote more reasonable than anyone else, the young man did an exceptional job."
+    },
+    {
+      "text": "Always working quickly and doing a great job. Hardworking but yet great communication!"
+    }
+  ],
+  "about_title": "Jacob, based in Gainesville",
+  "about": [
+    "North Lanier Lawn Maintenance works out of Resort Circle in Gainesville.",
+    "Customers mention fair quotes, quick work and great communication."
+  ],
+  "big_number": "22",
+  "big_number_label": "five-star Google reviews"
+}

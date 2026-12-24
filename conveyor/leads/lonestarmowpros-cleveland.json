@@ -1,0 +1,61 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "lonestarmowpros-cleveland",
+  "template": "b",
+  "state": "TX",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Cleveland, TX",
+  "name": "LoneStarMowPros LLC",
+  "brand": "LoneStar Mow Pros",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Cleveland",
+  "zip": "77327",
+  "area": "Cleveland and Liberty County",
+  "address": "468 County Road 5122, Cleveland, TX 77327",
+  "phone": "832-591-6534",
+  "rating": 5.0,
+  "reviews": 17,
+  "email": "lonestarmowpros@gmail.com",
+  "kicker": "Lawn care in Cleveland",
+  "headline": "On time, every time, and the yard looks so good.",
+  "sub": "LoneStar Mow Pros handles weekly mowing and landscaping projects around Cleveland, at fair prices.",
+  "services_lede": "Weekly mowing and landscaping projects.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Weekly mowing",
+      "title": "Weekly mowing",
+      "text": "On-time mowing that keeps the yard looking good."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Landscaping projects done with quality work."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Ivan does an amazing job on all of our landscaping needs. Great quality work at a fair price."
+    },
+    {
+      "text": "Service was a 10 out of 10 fast response definitely reliable comes early and very professional."
+    },
+    {
+      "text": "Gustavo does an amazing job. I have known him for 3 years and he’s always on time and takes very good care of my yard."
+    }
+  ],
+  "about_title": "Local to Cleveland",
+  "about": [
+    "LoneStar Mow Pros works out of County Road 5122 in Cleveland.",
+    "Customers mention fast replies, on-time visits and fair prices."
+  ],
+  "big_number": "17",
+  "big_number_label": "five-star Google reviews",
+  "hero": "1642541744624-7a2a89545a32"
+}

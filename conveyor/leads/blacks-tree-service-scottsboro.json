@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-24",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-24",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "blacks-tree-service-scottsboro",
+  "template": "c",
+  "state": "AL",
+  "facebook": true,
+  "source": "Google Maps: lawn care in Scottsboro, AL",
+  "name": "Blacks Tree Service",
+  "brand": "Black's Tree Service",
+  "tagline": "Tree Service",
+  "city": "Scottsboro",
+  "zip": "35769",
+  "area": "Scottsboro and Jackson County",
+  "address": "178 Brown Rd, Scottsboro, AL 35769",
+  "phone": "256-609-0973",
+  "rating": 5.0,
+  "reviews": 22,
+  "owner": "Tyler",
+  "email": "blackstreeservice365@gmail.com",
+  "kicker": "Tree service in Scottsboro",
+  "headline": "Trees down, yard cleaned up, better than before.",
+  "sub": "Tyler and his crew remove and trim trees around Scottsboro, show up when they say and clean up everything.",
+  "services_lede": "Tree work done quickly, with cleanup included.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Trees taken down quickly and safely."
+    },
+    {
+      "key": "trees",
+      "layer": "trees",
+      "chip": "Trimming",
+      "title": "Tree trimming",
+      "text": "Limbs cut back to protect trees before storms."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Cleanup and chips",
+      "text": "Everything cleaned up, chips left if you want them."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They saved my Pecan Tree before the high winds came. They also cleaned up everything."
+    },
+    {
+      "text": "They came in, did a phenomenal job, cleaned up, and left it better than they found it. WORTH EVERY SINGLE PENNY"
+    },
+    {
+      "text": "Tyler removed several trees from our property. He was very professional and removed them very quickly."
+    }
+  ],
+  "about_title": "Tyler and crew",
+  "about": [
+    "Black's Tree Service works out of Brown Road in Scottsboro.",
+    "Customers mention fast scheduling, hard work and a clean yard after."
+  ],
+  "big_number": "22",
+  "big_number_label": "five-star Google reviews"
+}
