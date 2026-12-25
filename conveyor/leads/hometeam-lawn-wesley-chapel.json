@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "hometeam-lawn-wesley-chapel",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Wesley Chapel, FL",
+  "name": "HomeTeam Lawn & Landscape llc",
+  "brand": "HomeTeam Lawn & Landscape",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Wesley Chapel",
+  "zip": "33543",
+  "area": "Wesley Chapel and nearby",
+  "address": "4130 Fox Ridge Blvd, Wesley Chapel, FL 33543",
+  "phone": "813-817-9554",
+  "rating": 4.5,
+  "reviews": 58,
+  "owner": "AJ",
+  "email": "hometeamproservices@gmail.com",
+  "kicker": "Lawn care in Wesley Chapel",
+  "headline": "Clean cuts, sharp edges, every visit.",
+  "sub": "AJ and the HomeTeam crew handle lawn maintenance, sod, hedges and palm trimming around Wesley Chapel at a fair price.",
+  "services_lede": "Weekly lawn care plus the projects around it.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn maintenance",
+      "title": "Lawn maintenance",
+      "text": "Lawns cut clean and properly edged every visit."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New sod laid for a fresh front lawn."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge trimming",
+      "text": "Bushes and hedges trimmed neat."
+    },
+    {
+      "key": "trees",
+      "chip": "Palms & trees",
+      "title": "Palm and tree trimming",
+      "text": "Palms and oaks trimmed back."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "AJ has been handling my lawn maintenance for awhile now and is by far one of the best. He is very detail oriented and delivers quality work every time."
+    },
+    {
+      "text": "My lawn always looks clean, well-cut, and properly edged after each visit."
+    },
+    {
+      "text": "Have used Home Team Lawn services for about 10 years and they’ve done a great job! Reasonably priced and consistent service."
+    }
+  ],
+  "about_title": "AJ and the crew",
+  "about": [
+    "HomeTeam Lawn & Landscape works out of Fox Ridge Blvd in Wesley Chapel.",
+    "Customers mention fast replies, fair prices and years of steady service."
+  ],
+  "big_number": "58",
+  "big_number_label": "Google reviews, 4.5 average"
+}

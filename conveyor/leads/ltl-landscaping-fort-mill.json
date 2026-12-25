@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "ltl-landscaping-fort-mill",
+  "template": "b",
+  "state": "SC",
+  "source": "Google Maps: lawn care in Fort Mill, SC",
+  "name": "LTL landscaping llc.",
+  "brand": "LTL Landscaping",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Fort Mill",
+  "zip": "29707",
+  "area": "Fort Mill and Indian Land",
+  "address": "1005 Jim Wilson Rd, Fort Mill, SC 29707",
+  "phone": "704-999-1673",
+  "rating": 5.0,
+  "reviews": 12,
+  "owner": "Lance",
+  "email": "ltllandscaping2@gmail.com",
+  "kicker": "Lawn care in Fort Mill",
+  "headline": "Year after year, a yard the neighbors compliment.",
+  "sub": "Lance and his crew keep Fort Mill lawns cut every week and take on sod, beds and landscape projects.",
+  "services_lede": "Weekly care and the bigger projects, from one reliable crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Weekly lawn care",
+      "title": "Weekly lawn care",
+      "text": "Lawns kept up week after week, year-round."
+    },
+    {
+      "key": "sod",
+      "chip": "Grading & sod",
+      "title": "Grading and sod",
+      "text": "Shrubs removed, ground graded, topsoil and sod laid."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds & mulch",
+      "title": "Beds and shrubs",
+      "text": "Beds mulched and shrubs planted."
+    },
+    {
+      "key": "design",
+      "chip": "Landscape projects",
+      "title": "Landscape projects",
+      "text": "Outdoor spaces reworked, brickwork included."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Lance has taken care of our lawn for over 5 years now, and we couldn’t be happier with his work."
+    },
+    {
+      "text": "Lance and team have been taking care of my lawn for 4+ years now. Phenomenal job, each and every week!"
+    },
+    {
+      "text": "LTL Landscaping transformed our yard into an oasis."
+    }
+  ],
+  "about_title": "Lance and his son",
+  "about": [
+    "LTL Landscaping works out of Jim Wilson Road in Fort Mill.",
+    "Customers mention fair pricing, clear communication and years of steady service."
+  ],
+  "big_number": "12",
+  "big_number_label": "five-star Google reviews"
+}

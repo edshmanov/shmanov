@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "diaz-outdoor-services-debary",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in DeBary, FL",
+  "name": "Diaz Outdoor Services LLC",
+  "brand": "Diaz Outdoor Services",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "DeBary",
+  "zip": "32713",
+  "area": "DeBary and nearby",
+  "address": "25 Dalewood Dr, DeBary, FL 32713",
+  "phone": "386-837-4931",
+  "rating": 5.0,
+  "reviews": 19,
+  "owner": "Luis",
+  "email": "diazoutdoorservices20@gmail.com",
+  "kicker": "Lawn care in DeBary",
+  "headline": "The best-kept yard on the street.",
+  "sub": "Luis and his team keep DeBary lawns mowed, edged and detailed every visit, on time and with real pride in the work.",
+  "services_lede": "Steady, detailed lawn maintenance, sloped yards included.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn maintenance",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing that keeps the yard looking sharp all year."
+    },
+    {
+      "key": "trim",
+      "chip": "Detail work",
+      "title": "Edging and detail",
+      "text": "Meticulous edges and trim work customers notice."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping",
+      "text": "Landscape work done by a crew that takes pride in it."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Luis has been maintaining my yard for several months and the work is so consistently good it makes me so happy to walk around my beautifully maintained yard!"
+    },
+    {
+      "text": "Best lawn maintenance in Debary! Comes out consistently and on time."
+    },
+    {
+      "text": "Luis has the proper equipment and personal pride to do the job right."
+    }
+  ],
+  "about_title": "Luis and his team",
+  "about": [
+    "Diaz Outdoor Services works out of Dalewood Drive in DeBary.",
+    "Customers mention on-time visits, careful detail and neighbors asking for the number."
+  ],
+  "big_number": "19",
+  "big_number_label": "five-star Google reviews"
+}

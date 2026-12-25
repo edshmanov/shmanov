@@ -1,0 +1,69 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "a-green-lawn-yulee",
+  "template": "d",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Yulee, FL",
+  "name": "A. Green Lawn and Pressure Washing LLC",
+  "brand": "A. Green Lawn",
+  "tagline": "Lawn Care & Pressure Washing",
+  "city": "Yulee",
+  "zip": "32097",
+  "area": "Yulee and Northeast Florida",
+  "address": "78204 Duckwood Trail, Yulee, FL 32097",
+  "phone": "904-631-4779",
+  "rating": 5.0,
+  "reviews": 152,
+  "owner": "Andrew",
+  "email": "drewpert15@gmail.com",
+  "kicker": "Lawn care and pressure washing in Yulee",
+  "headline": "Houses, driveways and lawns that look new again.",
+  "sub": "Andrew pressure washes homes, driveways and pavers and takes care of lawns around Yulee and Northeast Florida.",
+  "services_lede": "Pressure washing and lawn care from one detail-minded owner.",
+  "services": [
+    {
+      "key": "pressure",
+      "chip": "House washing",
+      "title": "House washing",
+      "text": "Homes washed with the right cleaners for each surface."
+    },
+    {
+      "key": "pressure",
+      "layer": "pressure",
+      "chip": "Driveways & pavers",
+      "title": "Driveways and pavers",
+      "text": "Driveways, sidewalks and pavers cleaned and brightened."
+    },
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Lawn care with the same attention to detail."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Andrew has great attention to detail when it comes to work. He's committed to excellence. I use his company for lawn care and pressure washing services."
+    },
+    {
+      "text": "Andrew did an amazing job with our home! He was very professional and efficient."
+    },
+    {
+      "text": "I appreciate the before and after pictures he provides."
+    }
+  ],
+  "about_title": "Andrew Green, owner",
+  "about": [
+    "A. Green Lawn works out of Duckwood Trail in Yulee.",
+    "Customers mention quick quotes, before and after photos and careful work."
+  ],
+  "big_number": "152",
+  "big_number_label": "five-star Google reviews",
+  "hero_quote": "Andrew is an absolute professional and an overall great guy."
+}

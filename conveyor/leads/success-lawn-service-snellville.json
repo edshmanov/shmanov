@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "success-lawn-service-snellville",
+  "template": "c",
+  "state": "GA",
+  "source": "Google Maps: lawn care in Loganville, GA",
+  "name": "Success Lawn Service LLC",
+  "brand": "Success Lawn Service",
+  "tagline": "Lawn Care",
+  "city": "Snellville",
+  "zip": "30039",
+  "area": "Snellville, Loganville and nearby",
+  "address": "4578 Chafin Point Ct, Snellville, GA 30039",
+  "phone": "404-468-7334",
+  "rating": 4.9,
+  "reviews": 61,
+  "owner": "Mike",
+  "email": "wersuccess44@gmail.com",
+  "kicker": "Lawn care in Snellville",
+  "headline": "Overgrown to beautiful, often the same day.",
+  "sub": "Mike and his son mow, clean up overgrown yards and haul the debris away around Snellville and Loganville.",
+  "services_lede": "Regular mowing, big cleanups and a pressure wash when the house needs it.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Yards cut and kept clean, on time."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanups",
+      "title": "Overgrown yard cleanup",
+      "text": "Overgrown lawns brought back and all debris hauled away."
+    },
+    {
+      "key": "pressure",
+      "chip": "Pressure washing",
+      "title": "Pressure washing",
+      "text": "Houses pressure washed along with the lawn work."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I had a very overgrown lawn, they took care of everything to make sure the property looked shining and that they hauled away all the debris collected."
+    },
+    {
+      "text": "The owner, Mike, is prompt, courteous, reliable, and communicates well."
+    },
+    {
+      "text": "Michael and son took on that mess that same day and turned my yard into something beautiful."
+    }
+  ],
+  "about_title": "Mike and son",
+  "about": [
+    "Success Lawn Service works out of Chafin Point Court in Snellville.",
+    "Customers mention same-day help, flexible hours and great prices."
+  ],
+  "big_number": "61",
+  "big_number_label": "Google reviews, 4.9 average"
+}

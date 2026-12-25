@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-25",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-25",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "slug": "seth-colbert-landscaping-land-o-lakes",
+  "template": "b",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Land O Lakes, FL",
+  "name": "Seth Colbert Landscaping & Tree Service",
+  "brand": "Seth Colbert Landscaping",
+  "tagline": "Landscaping & Tree Service",
+  "city": "Land O' Lakes",
+  "zip": "34637",
+  "area": "Land O' Lakes and nearby",
+  "address": "21227 Sky Vista Dr, Land O' Lakes, FL 34637",
+  "phone": "817-716-4300",
+  "rating": 5.0,
+  "reviews": 39,
+  "owner": "Seth",
+  "email": "sethdcolbert@gmail.com",
+  "kicker": "Tree and landscape work in Land O' Lakes",
+  "headline": "Palms trimmed, trees pruned, every scrap cleaned up.",
+  "sub": "Seth trims palms, prunes and removes trees and handles landscape jobs around Land O' Lakes, with fast replies and a fair price.",
+  "services_lede": "Tree work and landscape projects, with a full cleanup after.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Palm trimming",
+      "title": "Palm and tree trimming",
+      "text": "Palms and oaks trimmed to your specifications."
+    },
+    {
+      "key": "trees",
+      "layer": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Trees taken down and hauled away."
+    },
+    {
+      "key": "mulch",
+      "chip": "Beds & mulch",
+      "title": "Beds and mulch",
+      "text": "Flower beds mulched, bushes replaced and rock added."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Turf replacement",
+      "text": "Old turf removed and replaced."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He treated our yard like it was his own, is a hard worker, and extremely honest and knowledgeable."
+    },
+    {
+      "text": "I contacted Seth late on a Thursday morning and he was in my yard the same day!"
+    },
+    {
+      "text": "Seth did an incredible job cleaning up our palm trees and at a very fair price!"
+    }
+  ],
+  "about_title": "Veteran-owned and local",
+  "about": [
+    "Seth Colbert Landscaping works out of Sky Vista Drive in Land O' Lakes.",
+    "Reviewers call it a veteran-owned business and mention same-day replies and spotless cleanup."
+  ],
+  "big_number": "39",
+  "big_number_label": "five-star Google reviews"
+}
