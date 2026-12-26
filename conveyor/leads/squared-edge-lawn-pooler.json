@@ -1,0 +1,68 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "Maps links only to a Facebook page; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn Care",
+  "slug": "squared-edge-lawn-pooler",
+  "template": "c",
+  "state": "GA",
+  "source": "Google Maps: lawn care in Rincon, GA",
+  "name": "Squared Edge Lawn Care LLC",
+  "brand": "Squared Edge Lawn Care",
+  "city": "Pooler",
+  "zip": "31322",
+  "area": "Pooler and the Savannah area",
+  "address": "172 Somersby Blvd, Pooler, GA 31322",
+  "phone": "912-777-8233",
+  "rating": 4.8,
+  "reviews": 23,
+  "owner": "Asa",
+  "email": "squarededge@gmail.com",
+  "kicker": "Lawn care in Pooler",
+  "headline": "Shows up when you need it, and tells you what your lawn needs.",
+  "sub": "Asa mows, trims hedges and gets yards ready to sell around Pooler and the Savannah area.",
+  "services_lede": "Regular care, hedges and quick yard prep before a sale.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Yards kept up on time, with advice on what the grass needs."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge maintenance",
+      "text": "Hedges kept trimmed along with the lawn."
+    },
+    {
+      "key": "listing",
+      "layer": "cleanup",
+      "chip": "Home for sale",
+      "title": "Getting a house ready to sell",
+      "text": "Yards cleaned up fast before a house goes on the market."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Squared edge lawn care shows up when you need them. They advise what service is needed to be done and take care of your lawn."
+    },
+    {
+      "text": "Asa is the best! Not only is he reliable, communicates and provides exceptional service. My lawn has NEVER looked better!"
+    },
+    {
+      "text": "Took time out of his day to give us information on our lawn and next steps to get it to look better."
+    }
+  ],
+  "about_title": "Asa runs it",
+  "about": [
+    "Squared Edge Lawn Care works out of Somersby Boulevard in Pooler.",
+    "Customers mention on-time visits, good advice and fair prices."
+  ],
+  "big_number": "23",
+  "big_number_label": "Google reviews, 4.8 average"
+}

@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn & Landscaping",
+  "slug": "fain-property-maintenance-cantonment",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Cantonment, FL",
+  "name": "Fain Property Maintenance and Landscaping",
+  "brand": "Fain Property Maintenance",
+  "city": "Cantonment",
+  "zip": "32533",
+  "area": "Cantonment and nearby",
+  "address": "713 Hesed Ct, Cantonment, FL 32533",
+  "phone": "850-497-5258",
+  "rating": 4.8,
+  "reviews": 19,
+  "owner": "Joel",
+  "email": "fainpropertymaintenance@gmail.com",
+  "kicker": "Lawn care in Cantonment",
+  "headline": "Quick estimates, and a yard that looks transformed.",
+  "sub": "Joel and his crew mow, trim hedges, rake leaves and fix sprinklers around Cantonment.",
+  "services_lede": "Lawn maintenance, cleanups, trimming and sprinkler repairs from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing and care, with tips on what the yard needs."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Leaves",
+      "title": "Leaf cleanup",
+      "text": "Leaves raked up, even on big lots."
+    },
+    {
+      "key": "trim",
+      "chip": "Hedges",
+      "title": "Hedge and branch trimming",
+      "text": "Hedges shaped, low branches cut back and overgrowth cleared."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler repairs",
+      "text": "Sprinkler systems repaired and timers set."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He came out same day for consult and was back in 2 days for the work. He is courteous, professional, and the work is excellent!"
+    },
+    {
+      "text": "He came out and evaluated needs, made repairs to sprinkler system, assisted in setting timers for best use..."
+    },
+    {
+      "text": "My front and backyard are transformed!"
+    }
+  ],
+  "about_title": "Joel answers the phone",
+  "about": [
+    "Fain Property Maintenance works out of Hesed Court in Cantonment.",
+    "Customers mention fast callbacks, same-day estimates and reasonable quotes."
+  ],
+  "big_number": "19",
+  "big_number_label": "Google reviews, 4.8 average"
+}

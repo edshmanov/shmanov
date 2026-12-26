@@ -1,0 +1,62 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn Care",
+  "slug": "homegrown-n-cut-stuart",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Jensen Beach, FL",
+  "name": "Homegrown N Cut",
+  "brand": "Homegrown N Cut",
+  "city": "Stuart",
+  "zip": "34994",
+  "area": "Stuart, Port St. Lucie and nearby",
+  "address": "999 NW 15th St, Stuart, FL 34994",
+  "phone": "772-324-1327",
+  "rating": 5.0,
+  "reviews": 11,
+  "owner": "George",
+  "email": "homegrownncut@gmail.com",
+  "kicker": "Lawn care in Stuart",
+  "headline": "Lawn care you don't have to worry about.",
+  "sub": "George cuts lawns around Stuart and Port St. Lucie, including rentals and homes whose owners are away.",
+  "services_lede": "Reliable cuts, even when you're out of town.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn cutting",
+      "title": "Lawn cutting",
+      "text": "Lawns cut with attention to detail, on a schedule."
+    },
+    {
+      "key": "rentals",
+      "layer": "mow",
+      "chip": "Rentals",
+      "title": "Rentals and second homes",
+      "text": "Properties looked after while the owner lives somewhere else part of the year."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I spend half the year in North Carolina, and I never worry about my property because I know he will take excellent care of it."
+    },
+    {
+      "text": "George did a great job cutting my lawn. He’s punctual, professional and always pays attention to details !"
+    },
+    {
+      "text": "Helped me out in a pinch for a great next-day lawn service in PSL."
+    }
+  ],
+  "about_title": "George does the work",
+  "about": [
+    "Homegrown N Cut works out of NW 15th Street in Stuart.",
+    "Customers call him punctual, honest and affordable."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "average on Google"
+}

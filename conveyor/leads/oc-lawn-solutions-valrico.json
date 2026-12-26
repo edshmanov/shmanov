@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn Care",
+  "slug": "oc-lawn-solutions-valrico",
+  "template": "e",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Valrico, FL",
+  "name": "OC Lawn Solutions",
+  "brand": "OC Lawn Solutions",
+  "city": "Valrico",
+  "zip": "33594",
+  "area": "Valrico and nearby",
+  "address": "1306 Gangplank Dr, Valrico, FL 33594",
+  "phone": "813-416-5043",
+  "rating": 4.8,
+  "reviews": 20,
+  "owner": "AJ",
+  "email": "theottingcompany@gmail.com",
+  "kicker": "Lawn care in Valrico",
+  "headline": "Straight lines, clean edges, big yards welcome.",
+  "sub": "AJ and his crew mow, mulch, lay sod and design yards around Valrico, from small lots to 2.5 acres.",
+  "services_lede": "Monthly maintenance plus the bigger yard projects.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn maintenance",
+      "text": "Regular mowing with straight lines and clean edges."
+    },
+    {
+      "key": "mulch",
+      "chip": "Mulch",
+      "title": "Mulch and cleanups",
+      "text": "Beds mulched and the yard cleaned up."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod and leveling",
+      "text": "Ground leveled and new sod picked for your shade and watering."
+    },
+    {
+      "key": "design",
+      "chip": "Design",
+      "title": "Yard design",
+      "text": "A yard planned and built with you."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They also did a mulch/yard clean up job for me together with ground leveling and sod installation."
+    },
+    {
+      "text": "AJ lets me know when he's on his way and asks for feedback after he's done his job. He pays attention to the details, straight lines and clean edges!"
+    },
+    {
+      "text": "Hands down the best lawn care I have ever had."
+    }
+  ],
+  "about_title": "AJ and crew",
+  "about": [
+    "OC Lawn Solutions works out of Gangplank Drive in Valrico.",
+    "Customers mention texts before each visit and help choosing the right grass."
+  ],
+  "big_number": "20",
+  "big_number_label": "Google reviews, 4.8 average"
+}

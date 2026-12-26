@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Landscaping",
+  "slug": "jbs-estatescapes-hobe-sound",
+  "template": "b",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Hobe Sound, FL",
+  "name": "JB's Estatescapes Landscape Installation and Maintenance LLC",
+  "brand": "JB's Estatescapes",
+  "city": "Hobe Sound",
+  "zip": "33455",
+  "area": "Hobe Sound and nearby",
+  "address": "7960 SE Cactus Trail, Hobe Sound, FL 33455",
+  "phone": "772-403-3866",
+  "rating": 5.0,
+  "reviews": 16,
+  "owner": "John",
+  "email": "jbsestatescapes@gmail.com",
+  "kicker": "Landscaping in Hobe Sound",
+  "headline": "Landscape installs and upkeep, done in detail.",
+  "sub": "John and his crew install palms, plants and sod, then keep Hobe Sound yards sharp on a two-week schedule.",
+  "services_lede": "New installs and regular maintenance from the same crew.",
+  "services": [
+    {
+      "key": "design",
+      "chip": "Installs",
+      "title": "Landscape installation",
+      "text": "Gardens, plants and large palms installed from the first consultation to the finished yard."
+    },
+    {
+      "key": "mow",
+      "chip": "Maintenance",
+      "title": "Lawn maintenance",
+      "text": "Yards kept up every two weeks, on time."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod installation",
+      "text": "New grass, including bermuda, put down right."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "John has done a lot of work on 3 of my properties, including very large palm installs, always detailed and always so nice…"
+    },
+    {
+      "text": "JB has been doing my house for the past few months now and always does a top notch job! All my neighbors are using him as well now."
+    },
+    {
+      "text": "From the initial consultation to the completed project, the team’s attention to detail was impeccable."
+    }
+  ],
+  "about_title": "John and crew",
+  "about": [
+    "JB's Estatescapes works out of Cactus Trail in Hobe Sound.",
+    "Customers mention fast answers, consistent visits and fair prices."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "average from 16 Google reviews"
+}

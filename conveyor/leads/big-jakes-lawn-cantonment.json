@@ -1,0 +1,61 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn Maintenance",
+  "slug": "big-jakes-lawn-cantonment",
+  "template": "b",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Cantonment, FL",
+  "name": "Big Jake's Lawn Maintenance LLC",
+  "brand": "Big Jake's Lawn Maintenance",
+  "city": "Cantonment",
+  "zip": "32533",
+  "area": "Cantonment and nearby",
+  "address": "814 Windhill Dr, Cantonment, FL 32533",
+  "phone": "850-898-1899",
+  "rating": 5.0,
+  "reviews": 23,
+  "owner": "Jake",
+  "email": "bigjakeslawns2024@gmail.com",
+  "kicker": "Lawn care in Cantonment",
+  "headline": "A lawn the neighbors notice, at a fair price.",
+  "sub": "Jake mows, trims and edges yards around Cantonment, and lets you know before and after every visit.",
+  "services_lede": "Regular mowing with clean edges, and shrubs kept in shape.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Mowing and edging",
+      "text": "Lawns mowed, trimmed and edged, with the clippings cleaned up after."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrubs",
+      "title": "Shrub maintenance",
+      "text": "Shrubs kept trimmed along with the lawn."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He communicates to let one know when he plans on mowing and if weather interferes, he doesn't keep you guessing, he gives an updated alternate day."
+    },
+    {
+      "text": "Jake did a good job mowing the lawn, trimming and edging. Cleaned up thoroughly after finish mowing."
+    },
+    {
+      "text": "I’ve received several compliments from neighbors about how good my lawn looks."
+    }
+  ],
+  "about_title": "Jake keeps you posted",
+  "about": [
+    "Big Jake's Lawn Maintenance works out of Windhill Drive in Cantonment.",
+    "Customers mention clear texts about the schedule, photos after the job and reasonable prices."
+  ],
+  "big_number": "5.0",
+  "big_number_label": "average from 23 Google reviews"
+}

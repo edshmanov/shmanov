@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn Care",
+  "slug": "mc-lawn-care-pensacola",
+  "template": "d",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Cantonment, FL",
+  "name": "MC Lawn Care & Maintenance",
+  "brand": "MC Lawn Care & Maintenance",
+  "city": "Pensacola",
+  "zip": "32504",
+  "area": "Pensacola and nearby",
+  "address": "6299 Lanier Dr, Pensacola, FL 32504",
+  "phone": "850-602-5454",
+  "rating": 4.8,
+  "reviews": 23,
+  "owner": "Christian",
+  "email": "mclawncare.maintence@gmail.com",
+  "kicker": "Lawn care in Pensacola",
+  "headline": "Next-day help for yards that need a reset.",
+  "sub": "Christian and Ryan mow, prune trees and shrubs, remove palms and lay new sod around Pensacola.",
+  "services_lede": "Regular care, pruning and bigger jobs like removals and new sod.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular mowing and upkeep, on time."
+    },
+    {
+      "key": "trim",
+      "chip": "Pruning",
+      "title": "Tree and shrub pruning",
+      "text": "Damaged or overgrown trees and shrubs pruned back into shape."
+    },
+    {
+      "key": "trees",
+      "chip": "Removals",
+      "title": "Palm and tree removal",
+      "text": "Sago palms and other trees taken out."
+    },
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod installation",
+      "text": "New sod laid after removals or for a fresh lawn."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "We had a yard that needed TLC and Christian came out the very next day to do the work."
+    },
+    {
+      "text": "We had a couple of sago palm trees removed and new sod laid, and we couldn’t be happier with the results!"
+    },
+    {
+      "text": "They showed up on the same day which is rare and got to work right away."
+    }
+  ],
+  "about_title": "Christian and Ryan",
+  "about": [
+    "MC Lawn Care & Maintenance works out of Lanier Drive in Pensacola.",
+    "Customers mention fast starts, clear updates and reasonable prices."
+  ],
+  "big_number": "23",
+  "big_number_label": "Google reviews, 4.8 average"
+}

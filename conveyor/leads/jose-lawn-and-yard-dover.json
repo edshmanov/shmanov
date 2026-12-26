@@ -1,0 +1,79 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-26",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-26",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "facebook": true,
+  "tagline": "Lawn & Yard",
+  "slug": "jose-lawn-and-yard-dover",
+  "template": "b",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Valrico, FL",
+  "name": "Jose Lawn And Yard Service Inc",
+  "brand": "Jose Lawn And Yard Service",
+  "city": "Dover",
+  "zip": "33527",
+  "area": "Dover and nearby",
+  "address": "13676 Glen Harwell Rd, Dover, FL 33527",
+  "phone": "813-665-4705",
+  "rating": 4.9,
+  "reviews": 31,
+  "owner": "Jose",
+  "email": "ivyalyssa71@gmail.com",
+  "kicker": "Lawn and yard care in Dover",
+  "headline": "A family crew for the whole yard.",
+  "sub": "Jose, his wife and crew handle lawn care, planting, tree trimming, sprinklers and power washing around Dover.",
+  "services_lede": "One family business for the lawn, the beds, the trees and the driveway.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn service",
+      "text": "Yards kept in shape, year after year."
+    },
+    {
+      "key": "design",
+      "chip": "Planting",
+      "title": "Landscaping and planting",
+      "text": "Plants chosen and placed with you, then planted."
+    },
+    {
+      "key": "trees",
+      "chip": "Trees",
+      "title": "Tree trimming",
+      "text": "Trees and shrubs trimmed and cut back carefully."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler maintenance",
+      "text": "Sprinkler repairs and checks."
+    },
+    {
+      "key": "pressure",
+      "chip": "Power washing",
+      "title": "Power washing",
+      "text": "Power washing along with the yard work."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "José and his crew have taken care of my yard for several years now and I have never had a bad experience."
+    },
+    {
+      "text": "They planted some plants for us and did some major sprinkler maintenance."
+    },
+    {
+      "text": "Pleasantly surprised that they also offer power washing services, so I didn’t have to get another company to take care of."
+    }
+  ],
+  "about_title": "Jose and family",
+  "about": [
+    "Jose Lawn And Yard Service works out of Glen Harwell Road in Dover.",
+    "Customers mention honest, reliable work and video calls to plan plant placement."
+  ],
+  "big_number": "31",
+  "big_number_label": "Google reviews, 4.9 average"
+}
