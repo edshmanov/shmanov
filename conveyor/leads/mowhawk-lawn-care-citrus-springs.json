@@ -1,0 +1,60 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "mowhawk-lawn-care-citrus-springs",
+  "template": "e",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Dunnellon, FL",
+  "name": "Mowhawk Lawn Care",
+  "brand": "Mowhawk Lawn Care",
+  "tagline": "Lawn Care",
+  "city": "Citrus Springs",
+  "zip": "34434",
+  "area": "Citrus Springs, Dunnellon and nearby",
+  "address": "10072 N Quarry Dr, Citrus Springs, FL 34434",
+  "phone": "352-533-0539",
+  "rating": 5.0,
+  "reviews": 32,
+  "email": "mowhawk352@gmail.com",
+  "website_check": "Google Maps shows no website (Add website); web search finds only directory listings",
+  "kicker": "Lawn care in Citrus Springs",
+  "headline": "Friendly, fast and fair lawn care in Citrus Springs.",
+  "sub": "Mowhawk Lawn Care keeps yards cut around Citrus Springs and Dunnellon, and comes out without delay.",
+  "services_lede": "Regular mowing for homes and rentals.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Yards cut on a regular schedule, homes and rentals alike."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Quick visits",
+      "title": "Quick estimates",
+      "text": "They come out fast and give a fair price."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They love what they do and it shows in their work! Friendly, fast and fair!"
+    },
+    {
+      "text": "Highly recommend his services and prices are very reasonable!!"
+    },
+    {
+      "text": "He came over without delay and gave me an excellent price."
+    }
+  ],
+  "about_title": "Local to Citrus Springs",
+  "about": [
+    "Mowhawk Lawn Care works out of North Quarry Drive in Citrus Springs.",
+    "Customers call it their go-to lawn company in the Citrus Springs area."
+  ],
+  "big_number": "32",
+  "big_number_label": "Google reviews, 5.0 average"
+}

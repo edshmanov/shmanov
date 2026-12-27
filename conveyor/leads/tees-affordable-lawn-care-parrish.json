@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "tees-affordable-lawn-care-parrish",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Parrish, FL",
+  "name": "Tee's Affordable Lawn Care LLC",
+  "brand": "Tee's Affordable Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "Parrish",
+  "zip": "34219",
+  "area": "Parrish and nearby",
+  "address": "5946 106th Terrace E, Parrish, FL 34219",
+  "phone": "941-713-3909",
+  "rating": 4.9,
+  "reviews": 112,
+  "owner": "Tee",
+  "email": "teesaffordablelawncarellc@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn care in Parrish",
+  "headline": "Overgrown yard? Tee's crew knocks it out in a day.",
+  "sub": "Tee and his team mow, trim palms, clean up beds and haul it all away around Parrish.",
+  "services_lede": "Regular lawn care, palms and beds, from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn mowing",
+      "text": "Grass cut on time, with the yard left clean and neat."
+    },
+    {
+      "key": "trees",
+      "chip": "Palms and trees",
+      "title": "Palm and tree trimming",
+      "text": "Palms trimmed, dead palms cut down, and everything hauled away."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Weeds and bushes",
+      "title": "Yard cleanups",
+      "text": "Overgrown weeds, bushes and beds cleared out fast."
+    },
+    {
+      "key": "design",
+      "chip": "Rock and beds",
+      "title": "Rock and garden beds",
+      "text": "Rock installs and garden beds done with care for the grass around them."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "My weeds, bushes and trees were getting out of hand and they came in and knocked it out super quick."
+    },
+    {
+      "text": "They trimmed all the healthy palms, cut down 2 dead palms and cut back 2 large overgrown Bird of Paradise. They were fast, professional and courteous."
+    },
+    {
+      "text": "They are incredibly reliable, always showing up on time and leaving the yard spotless."
+    }
+  ],
+  "about_title": "Tee and his team",
+  "about": [
+    "Tee's Affordable Lawn Care works out of Parrish and takes care of lawns in neighborhoods like Sawgrass Lakes.",
+    "Customers mention quick replies, on-time crews and fair prices."
+  ],
+  "big_number": "112",
+  "big_number_label": "Google reviews, 4.9 average"
+}

@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "sa-sod-landscaping-beverly-hills",
+  "template": "c",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Lecanto, FL",
+  "name": "S.A Sod & Landscaping Inc.",
+  "brand": "S.A Sod & Landscaping",
+  "tagline": "Sod & Landscaping",
+  "city": "Beverly Hills",
+  "zip": "34465",
+  "area": "Beverly Hills, Lecanto and Citrus County",
+  "address": "11 N Tyler St, Beverly Hills, FL 34465",
+  "phone": "352-586-4258",
+  "rating": 4.9,
+  "reviews": 66,
+  "owner": "Samuel",
+  "email": "sa.sodandlandscaping@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Sod and landscaping in Citrus County",
+  "headline": "A new lawn that looks like it was always there.",
+  "sub": "Samuel and Janet grade, prep and lay sod, fix sprinklers and redo beds around Beverly Hills and Citrus County.",
+  "services_lede": "Family-run sod work, from grading to the last sprinkler head.",
+  "services": [
+    {
+      "key": "sod",
+      "chip": "New sod",
+      "title": "Sod installation",
+      "text": "Yards prepped and graded, then Bahia or St. Augustine laid."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinklers",
+      "title": "Sprinkler fixes",
+      "text": "Sprinkler heads fixed, moved and reset for full coverage."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Shrub removal",
+      "title": "Shrub and bush removal",
+      "text": "Old shrubs and bushes pulled out and cleared."
+    },
+    {
+      "key": "design",
+      "chip": "Edging and stone",
+      "title": "Edging and stone beds",
+      "text": "Edging and stone added around tree and shrub beds."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Prepped the yard on Monday and laid 14 pallets of sod on Wednesday. He also fixed three sprinkler heads."
+    },
+    {
+      "text": "Samuel has a good eye for the contours of your yard, and how that affects drainage."
+    },
+    {
+      "text": "Their lawn prep is exceptional and they won’t sell you sod that’s not up to their standards."
+    }
+  ],
+  "about_title": "Samuel and Janet",
+  "about": [
+    "S.A Sod & Landscaping is a family-owned business on North Tyler Street in Beverly Hills.",
+    "Customers mention careful prep, work on schedule and on estimate, and clean job sites."
+  ],
+  "big_number": "66",
+  "big_number_label": "Google reviews, 4.9 average"
+}

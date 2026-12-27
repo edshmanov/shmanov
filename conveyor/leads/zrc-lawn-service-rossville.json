@@ -1,0 +1,61 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "zrc-lawn-service-rossville",
+  "template": "b",
+  "state": "GA",
+  "source": "Google Maps: lawn care in Ringgold, GA",
+  "name": "ZRC Lawn Service",
+  "brand": "ZRC Lawn Service",
+  "tagline": "Lawn Care",
+  "city": "Rossville",
+  "zip": "30741",
+  "area": "Rossville, Fort Oglethorpe and nearby",
+  "address": "674 N Peppercorn Ln, Rossville, GA 30741",
+  "phone": "423-443-9507",
+  "rating": 5.0,
+  "reviews": 42,
+  "owner": "Zach",
+  "email": "zrclawnservice@gmail.com",
+  "website_check": "Google Maps links only to a Facebook page; web search finds only directories and a booking page",
+  "kicker": "Lawn care in Rossville",
+  "headline": "Shows up when he says, and texts when it rains.",
+  "sub": "Zach mows and trims lawns around Rossville and Fort Oglethorpe, weekly or every two weeks.",
+  "services_lede": "Regular mowing and trimming for Bermuda and Fescue lawns.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Front and back cut weekly or every two weeks."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming and weed eating",
+      "text": "Edges and fence lines trimmed with every cut."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "He's always on time, and he really goes above and beyond to make sure everything looks perfect."
+    },
+    {
+      "text": "He communicates well and always texts to tell us when he will be here or not do to rain or whatever. Prices are reasonable."
+    },
+    {
+      "text": "The lawn looks healthier, greener, and much better maintained than ever before."
+    }
+  ],
+  "about_title": "Zach runs it",
+  "about": [
+    "ZRC Lawn Service works out of North Peppercorn Lane in Rossville.",
+    "Customers mention dependable visits, clear texts about weather delays and fair pricing."
+  ],
+  "big_number": "42",
+  "big_number_label": "Google reviews, 5.0 average"
+}

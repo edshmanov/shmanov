@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "daytona-tree-removal-holly-hill",
+  "template": "d",
+  "state": "FL",
+  "source": "Google Maps: lawn care in Holly Hill, FL",
+  "name": "Daytona Tree Removal",
+  "brand": "Daytona Tree Removal",
+  "tagline": "Tree Removal & Trimming",
+  "city": "Holly Hill",
+  "zip": "32117",
+  "area": "Holly Hill, Daytona Beach and nearby",
+  "address": "1532 State Ave, Holly Hill, FL 32117",
+  "phone": "386-220-1443",
+  "rating": 4.8,
+  "reviews": 23,
+  "owner": "Marc",
+  "email": "daytonatreeremoval@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Tree removal around Daytona",
+  "headline": "Trees down, stumps gone, cleanup spotless.",
+  "sub": "Marc and his crew remove and trim trees, grind stumps and clean up around Holly Hill and Daytona Beach.",
+  "services_lede": "Tree work from a crew that cleans up after itself.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead and overgrown trees taken down safely, even big pines."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Tall trees trimmed down and every branch cleaned up."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump grinding",
+      "title": "Stumps and cleanup",
+      "text": "Stumps ground and the yard left clean."
+    },
+    {
+      "key": "sod",
+      "chip": "Yard leveling",
+      "title": "Topsoil and leveling",
+      "text": "Old rocks removed, topsoil brought in and the yard leveled."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Prompt, knowledgeable, efficient and very fair in prices. The cleanup is always spotless and his crew is great."
+    },
+    {
+      "text": "They worked quickly and safely and were very easy to communicate with."
+    },
+    {
+      "text": "Started raining, they kept working."
+    }
+  ],
+  "about_title": "Marc runs it",
+  "about": [
+    "Daytona Tree Removal works out of State Avenue in Holly Hill.",
+    "Customers mention fair quotes, a prepared crew and clean yards when the job is done."
+  ],
+  "big_number": "23",
+  "big_number_label": "Google reviews, 4.8 average"
+}

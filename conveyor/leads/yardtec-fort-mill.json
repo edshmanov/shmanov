@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "yardtec-fort-mill",
+  "template": "b",
+  "state": "SC",
+  "source": "Google Maps: lawn care in Tega Cay, SC",
+  "name": "YardTec",
+  "brand": "YardTec",
+  "tagline": "Lawn Care",
+  "city": "Fort Mill",
+  "zip": "29715",
+  "area": "Fort Mill and nearby",
+  "address": "201 Tom Hall St, Fort Mill, SC 29715",
+  "phone": "803-900-3677",
+  "rating": 4.5,
+  "reviews": 24,
+  "owner": "Andrew",
+  "email": "yardtecsc@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn care in Fort Mill",
+  "headline": "Mowed with care, not at light speed.",
+  "sub": "Andrew and the YardTec team mow, trim and clean up lawns around Fort Mill, and tell you if they spot a problem.",
+  "services_lede": "Weekly or bi-weekly cuts with sharp blades and a full cleanup.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Weekly or bi-weekly cuts, with blades sharpened every week."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Cleanup",
+      "title": "Complete cleanup",
+      "text": "Clippings blown off walks and drives after every visit."
+    },
+    {
+      "key": "fert",
+      "chip": "Lawn checks",
+      "title": "Lawn health heads-up",
+      "text": "They let you know about fungus or feeding needs they notice."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They take great care in cutting your lawn, not just zipping back and forth across your yard at light speed."
+    },
+    {
+      "text": "Great communication, on-time service, great work and always a complete clean up."
+    },
+    {
+      "text": "It's hard to find a reliable lawn service in this town. YardTec, have proven themselves reliable over and over again."
+    }
+  ],
+  "about_title": "Andrew and crew",
+  "about": [
+    "YardTec works out of Tom Hall Street in Fort Mill.",
+    "Customers mention easy communication, a friendly crew and fair prices."
+  ],
+  "big_number": "24",
+  "big_number_label": "Google reviews, 4.5 average"
+}

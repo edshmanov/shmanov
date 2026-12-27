@@ -1,0 +1,76 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "craig-clark-services-hernando",
+  "template": "d",
+  "pal": 1,
+  "state": "FL",
+  "source": "Google Maps: lawn care in Hernando, FL",
+  "name": "Craig Clark Services LLC",
+  "brand": "Craig Clark Services",
+  "tagline": "Tree Removal & Stump Grinding",
+  "city": "Hernando",
+  "zip": "34442",
+  "area": "Hernando and Citrus County",
+  "address": "1439 E Fletcher St, Hernando, FL 34442",
+  "phone": "352-302-9917",
+  "rating": 4.7,
+  "reviews": 15,
+  "owner": "Craig",
+  "email": "ccstumps@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Tree work in Citrus County",
+  "headline": "Trees and stumps gone, like he was never there.",
+  "sub": "Craig and his crew remove and trim trees, grind stumps and brush hog lots around Hernando and Citrus County.",
+  "services_lede": "Tree work from a man customers call a man of his word.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Trees taken down with care, with no damage to lawn or home."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees cut evenly and the mess cleaned up."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump grinding",
+      "title": "Stump grinding",
+      "text": "Stumps ground out and the yard cleaned up."
+    },
+    {
+      "key": "clearing",
+      "layer": "cleanup",
+      "chip": "Brush hogging",
+      "title": "Brush hogging",
+      "text": "Overgrown lots cut down with the tractor."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Craig did an amazing job removing 14 pine trees from our property. He operated his chainsaw and tractor with precision causing no damage to our lawn or home."
+    },
+    {
+      "text": "Always on time. Goes above and beyond when it comes to our trees. Very fair price."
+    },
+    {
+      "text": "Best prices in Citrus county. Tree removal, brush hogging, trimming of trees, stump grinding, Ect...."
+    }
+  ],
+  "about_title": "Craig and crew",
+  "about": [
+    "Craig Clark Services works out of East Fletcher Street in Hernando.",
+    "Return customers mention on-time visits, fair prices and clean yards."
+  ],
+  "big_number": "15",
+  "big_number_label": "Google reviews, 4.7 average"
+}

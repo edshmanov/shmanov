@@ -1,0 +1,62 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-27",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-27",
+  "facebook": true,
+  "slug": "widespread-lawncare-jasper",
+  "template": "c",
+  "pal": 1,
+  "state": "GA",
+  "source": "Google Maps: lawn care in Chatsworth, GA",
+  "name": "WideSpread LawnCare",
+  "brand": "WideSpread LawnCare",
+  "tagline": "Lawn Care",
+  "city": "Jasper",
+  "zip": "30143",
+  "area": "Jasper and Pickens County",
+  "address": "220 Green Farm St, Jasper, GA 30143",
+  "phone": "770-894-2961",
+  "rating": 5.0,
+  "reviews": 11,
+  "owner": "David",
+  "email": "widespreadlawncare@gmail.com",
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "kicker": "Lawn care in Jasper",
+  "headline": "A hometown family crew for your yard.",
+  "sub": "David and his team mow, knock down weeds and clean up yards around Jasper, from small lots to acreage.",
+  "services_lede": "Mowing and cleanups, done fast and with attention to detail.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Yards of any size cut, from small lots to big acreage."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Yard cleanups",
+      "text": "Weeds and overgrowth cleaned up, sometimes the same day you call."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They are truly a hometown family business."
+    },
+    {
+      "text": "The day I first called, they made a special trip and ended up cleaning up my yard that very day."
+    },
+    {
+      "text": "They took the time and put in a lot of extra effort on the little details."
+    }
+  ],
+  "about_title": "David and his team",
+  "about": [
+    "WideSpread LawnCare is a family business on Green Farm Street in Jasper.",
+    "Customers mention honest, dependable service and a friendly crew."
+  ],
+  "big_number": "11",
+  "big_number_label": "Google reviews, 5.0 average"
+}
