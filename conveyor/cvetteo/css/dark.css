@@ -244,3 +244,12 @@
     .finder-q .f-row{grid-row:1 / span 2;margin-top:0}
     .picks{gap:24px}
   }
+  .sub{margin-top:44px;padding-top:40px;border-top:1px solid var(--line);display:grid;gap:26px}
+  .sub h3{font-size:clamp(27px,6.8vw,40px)}
+  .sub .lede{margin-top:10px}
+  .sub-save{margin-top:14px;color:var(--wrap);font-weight:600;font-size:16px}
+  .sub-row{display:grid;gap:9px}
+  .sub-row b{font-size:14px;font-weight:600;color:#cfc7c6}
+  .sub-chips{display:flex;flex-wrap:wrap;gap:8px}
+  .sub-price{font-size:17px;font-weight:600}
+  @media (min-width:1000px){.sub{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;margin-top:64px;padding-top:60px}}

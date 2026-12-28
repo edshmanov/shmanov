@@ -134,7 +134,18 @@
   "subtotal": "Subtotal",
   "sub_tax": "(tax added at payment)",
   "pay": "Continue to secure payment",
-  "pay_note": "This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay."
+  "pay_note": "This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay.",
+  "sub_h": "Flowers every month",
+  "sub_p": "Choose a size and how often. Our florists make a fresh seasonal bouquet each time and deliver it on your day. Skip a delivery or stop any time.",
+  "sub_save": "Subscribers save 10% on every bouquet.",
+  "sub_size": "Bouquet size",
+  "sub_freq": "How often",
+  "sub_month": "Every month",
+  "sub_2w": "Every 2 weeks",
+  "sub_price": "{x} per bouquet instead of {y}",
+  "sub_btn": "Start my subscription",
+  "sub_note": "Preview: subscriptions are not switched on yet, so nothing is charged from this page.",
+  "sub_ok": "On the live site this opens secure payment: {x} per bouquet, {f}. Nothing was charged in this preview."
  },
  "ru": {
   "preview": "Превью дизайна. Заказать сегодня:",
@@ -271,7 +282,18 @@
   "subtotal": "Итого",
   "sub_tax": "(налог добавится при оплате)",
   "pay": "Перейти к безопасной оплате",
-  "pay_note": "Это превью дизайна, поэтому оплата здесь останавливается. На рабочем сайте кнопка откроет оплату картой с проверкой банка (3D Secure), Apple Pay и Google Pay."
+  "pay_note": "Это превью дизайна, поэтому оплата здесь останавливается. На рабочем сайте кнопка откроет оплату картой с проверкой банка (3D Secure), Apple Pay и Google Pay.",
+  "sub_h": "Цветы каждый месяц",
+  "sub_p": "Выберите размер и как часто. Каждый раз флористы собирают новый сезонный букет и привозят в ваш день. Пропустить доставку или остановить подписку можно в любой момент.",
+  "sub_save": "Подписчикам скидка 10% на каждый букет.",
+  "sub_size": "Размер букета",
+  "sub_freq": "Как часто",
+  "sub_month": "Каждый месяц",
+  "sub_2w": "Раз в 2 недели",
+  "sub_price": "{x} за букет вместо {y}",
+  "sub_btn": "Оформить подписку",
+  "sub_note": "Это превью: подписка ещё не подключена, с этой страницы ничего не списывается.",
+  "sub_ok": "На рабочем сайте здесь откроется защищённая оплата: {x} за букет, {f}. В превью ничего не списано."
  },
  "uk": {
   "preview": "Прев’ю дизайну. Замовити сьогодні:",
@@ -408,7 +430,18 @@
   "subtotal": "Разом",
   "sub_tax": "(податок додасться при оплаті)",
   "pay": "Перейти до безпечної оплати",
-  "pay_note": "Це прев’ю дизайну, тому оплата тут зупиняється. На робочому сайті кнопка відкриє оплату карткою з перевіркою банку (3D Secure), Apple Pay і Google Pay."
+  "pay_note": "Це прев’ю дизайну, тому оплата тут зупиняється. На робочому сайті кнопка відкриє оплату карткою з перевіркою банку (3D Secure), Apple Pay і Google Pay.",
+  "sub_h": "Квіти щомісяця",
+  "sub_p": "Оберіть розмір і як часто. Щоразу флористи складають новий сезонний букет і привозять у ваш день. Пропустити доставку або зупинити підписку можна будь-коли.",
+  "sub_save": "Підписникам знижка 10% на кожен букет.",
+  "sub_size": "Розмір букета",
+  "sub_freq": "Як часто",
+  "sub_month": "Щомісяця",
+  "sub_2w": "Раз на 2 тижні",
+  "sub_price": "{x} за букет замість {y}",
+  "sub_btn": "Оформити підписку",
+  "sub_note": "Це прев’ю: підписку ще не підключено, з цієї сторінки нічого не списується.",
+  "sub_ok": "На робочому сайті тут відкриється захищена оплата: {x} за букет, {f}. У прев’ю нічого не списано."
  },
  "es": {
   "preview": "Vista previa del diseño. Para pedir hoy:",
@@ -545,6 +578,17 @@
   "subtotal": "Subtotal",
   "sub_tax": "(el impuesto se suma al pagar)",
   "pay": "Continuar al pago seguro",
-  "pay_note": "Esta es una vista previa del diseño, así que el pago se detiene aquí. En el sitio real, este botón abre el pago con tarjeta con verificación del banco (3D Secure), Apple Pay y Google Pay."
+  "pay_note": "Esta es una vista previa del diseño, así que el pago se detiene aquí. En el sitio real, este botón abre el pago con tarjeta con verificación del banco (3D Secure), Apple Pay y Google Pay.",
+  "sub_h": "Flores cada mes",
+  "sub_p": "Elige el tamaño y la frecuencia. Cada vez, nuestros floristas preparan un ramo de temporada y lo entregan en tu día. Salta una entrega o cancela cuando quieras.",
+  "sub_save": "Con la suscripción ahorras 10% en cada ramo.",
+  "sub_size": "Tamaño del ramo",
+  "sub_freq": "Frecuencia",
+  "sub_month": "Cada mes",
+  "sub_2w": "Cada 2 semanas",
+  "sub_price": "{x} por ramo en lugar de {y}",
+  "sub_btn": "Empezar mi suscripción",
+  "sub_note": "Vista previa: la suscripción aún no está activa, así que esta página no cobra nada.",
+  "sub_ok": "En el sitio real, aquí se abre el pago seguro: {x} por ramo, {f}. En esta vista previa no se cobró nada."
  }
 }
