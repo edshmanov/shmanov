@@ -1,0 +1,24 @@
+  <section class="dates" id="dates">
+    <div class="wrap dates-grid">
+      <div>
+        <h2 data-t="dates_h"></h2>
+        <p class="lede" data-t="dates_p"></p>
+        <div class="thread"><div class="sms"><small data-t="sms_from"></small><span data-t="sms_text"></span></div>
+        <div class="sms me">1 👍</div></div>
+      </div>
+      <form class="form" id="dateForm" novalidate>
+        <label><span data-t="d_name"></span><input id="dName" autocomplete="name"></label>
+        <label><span data-t="d_phone"></span><input id="dPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(630) 555-0123"></label>
+        <div class="two">
+          <label><span data-t="d_occ"></span>
+            <select id="dOcc"><option value="bday" data-t="occ_bday"></option><option value="anniv" data-t="occ_anniv"></option><option value="monthly" data-t="occ_monthly"></option><option value="other" data-t="occ_other"></option></select>
+          </label>
+          <label><span data-t="d_date"></span><input id="dDate" type="date"></label>
+        </div>
+        <p class="err" id="dErr" role="alert" hidden></p>
+        <button class="btn btn-wrap" type="submit" data-t="d_btn"></button>
+        <p class="note" data-t="d_note"></p>
+        <p class="ok" id="dOk" role="status" hidden></p>
+      </form>
+    </div>
+  </section>

@@ -1,0 +1,44 @@
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-photo">
+        <img id="heroImg" alt="" fetchpriority="high">
+        <a class="plaque" id="heroPlaque" href="#"></a>
+      </div>
+      <div class="hero-copy">
+        <h1 data-t="h1"></h1>
+        <p class="lede" data-t="lede"></p>
+        <div class="acts">
+          <a class="btn btn-wrap" href="#find" data-t="nav_find"></a>
+          <a class="btn btn-line" href="#custom" data-t="cta_custom"></a>
+        </div>
+        <ul class="facts">
+          <li data-t="fact1"></li>
+          <li data-t="fact2"></li>
+          <li data-t="fact3"></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section class="finder" id="find">
+    <div class="wrap finder-in">
+      <div class="finder-q">
+        <h2 data-t="find_h"></h2>
+        <p class="muted" data-t="find_p"></p>
+        <div class="f-row"><b data-t="find_when"></b>
+          <div class="f-chips" id="fWhen">
+            <button type="button" class="chip" data-w="today" data-t="today"></button>
+            <button type="button" class="chip" data-w="tomorrow" data-t="tomorrow"></button>
+            <button type="button" class="chip" data-w="pick" data-t="pick"></button>
+            <input type="date" id="fDate" data-t-aria="find_date" hidden>
+          </div>
+        </div>
+        <div class="f-row"><b data-t="find_budget"></b><div class="f-chips" id="fBudget"></div></div>
+      </div>
+      <div class="finder-a">
+        <div class="picks" id="fOut" data-n="4" aria-live="polite"></div>
+        <p class="muted" id="fNone" data-t="find_none" hidden></p>
+        <button type="button" class="btn btn-line" id="fAll"></button>
+      </div>
+    </div>
+  </section>

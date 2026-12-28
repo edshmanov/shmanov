@@ -30,10 +30,47 @@ for line in (ROOT/'data/products.txt').read_text().splitlines():
     P.append(d)
 P.sort(key=lambda d: (1 if d.get('o') else 0, 1 if ('winter' in d['c'] or 'gifts' in d['c']) else 0))  # stable: seasonal and gifts after the bouquets, sold out last
 RUN = ['la-vie-en-rose','florence','100-red-roses','passion-bloom','luxe','xxxl-basket','majesty','imperial']
-t = (ROOT/'template.html').read_text()
+I18N = json.loads((ROOT/'i18n.json').read_text())
+app = (ROOT/'app.js').read_text()
 for k, v in {'/*__DATA__*/[]': json.dumps(P, ensure_ascii=False, separators=(',',':')), '/*__RUN__*/[]': json.dumps(RUN),
-             "/*__HERO__*/''": json.dumps('paris'), "/*__CUSTOM__*/''": json.dumps('almost-yours')}.items():
-    assert k in t, k; t = t.replace(k, v)
-out = ROOT.parent.parent/'demo'/'cvetteo'; out.mkdir(parents=True, exist_ok=True)
-(out/'index.html').write_text(t)
-print(len(P), 'products,', len(t)//1024, 'KB'); print([p['n'] for p in P][:81])
+             "/*__HERO__*/''": json.dumps('paris'), "/*__CUSTOM__*/''": json.dumps('almost-yours'),
+             '/*__I18N__*/{}': json.dumps(I18N, ensure_ascii=False, separators=(',',':'))}.items():
+    assert k in app, k; app = app.replace(k, v)
+
+def part(n): return (ROOT/'parts'/(n+'.html')).read_text()
+PAGES = {
+  'dark': dict(out='', other='light/', theme='#151416',
+               fonts='family=Onest:wght@400;500;600&family=Prata',
+               parts=['hero_dark','gestures','shop','dates','how','custom']),
+  'light': dict(out='light', other='../', theme='#fbf3f0',
+                fonts='family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600',
+                parts=['hero_light','gestures','shop','dates','custom','how']),
+}
+HEAD = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Cvetteo | Luxury flowers, Naperville</title>
+<meta name="description" content="Design preview: Cvetteo, a Naperville flower studio. Luxury bouquets with same-day delivery.">
+<meta name="theme-color" content="%(theme)s">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link href="https://fonts.googleapis.com/css2?%(fonts)s&display=swap" rel="stylesheet">
+<style>
+%(css)s</style>
+</head>
+<body>
+
+"""
+base = ROOT.parent.parent/'demo'/'cvetteo'
+for name, c in PAGES.items():
+    html = HEAD % dict(theme=c['theme'], fonts=c['fonts'], css=(ROOT/'css'/(name+'.css')).read_text())
+    html += part('header').replace('__OTHER__', c['other']) + '\n<main id="top">\n' + '\n'.join(part(p) for p in c['parts']) + '</main>\n\n'
+    html += part('footer') + '\n' + part('sheet') + '\n<script>\n' + app + '</script>\n</body>\n</html>\n'
+    out = base/c['out']; out.mkdir(parents=True, exist_ok=True)
+    (out/'index.html').write_text(html)
+    print(name, len(html)//1024, 'KB')
+print(len(P), 'products')

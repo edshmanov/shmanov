@@ -1,0 +1,27 @@
+  <div class="hero-l" id="find">
+    <div class="wrap hero-l-in">
+      <div class="ask">
+        <h1 data-t="h1"></h1>
+        <p class="lede" data-t="lede"></p>
+        <div class="f-row"><b data-t="find_when"></b>
+          <div class="f-chips" id="fWhen">
+            <button type="button" class="chip" data-w="today" data-t="today"></button>
+            <button type="button" class="chip" data-w="tomorrow" data-t="tomorrow"></button>
+            <button type="button" class="chip" data-w="pick" data-t="pick"></button>
+            <input type="date" id="fDate" data-t-aria="find_date" hidden>
+          </div>
+        </div>
+        <div class="f-row"><b data-t="find_budget"></b><div class="f-chips" id="fBudget"></div></div>
+      </div>
+      <div class="answer">
+        <div class="picks" id="fOut" data-n="3" aria-live="polite"></div>
+        <p class="muted" id="fNone" data-t="find_none" hidden></p>
+        <button type="button" class="linkbtn" id="fAll"></button>
+      </div>
+    </div>
+    <div class="wrap"><ul class="facts">
+      <li data-t="fact1"></li>
+      <li data-t="fact2"></li>
+      <li data-t="fact3"></li>
+    </ul></div>
+  </div>

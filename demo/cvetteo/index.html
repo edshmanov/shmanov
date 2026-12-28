@@ -46,13 +46,18 @@
   /* header */
   .top{position:sticky;top:0;z-index:30;background:rgba(21,20,22,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
   .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-  .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+  .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1;min-width:0}
   .brand b{font:400 27px/1 var(--display);letter-spacing:.01em}
-  .brand span{font-size:11.5px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
-  .nav{display:none;gap:30px;font-size:15px}
+  .brand span{font-size:11.5px;color:var(--muted);margin-top:5px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav{display:none;gap:26px;font-size:15px}
+  .top-r{display:flex;align-items:center;gap:8px;flex:none}
+  .lang{width:auto;min-height:42px;padding:6px 30px 6px 14px;border-radius:999px;border:1.5px solid #5b5358;font-size:14px;font-weight:600;-webkit-appearance:none;appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23f5efe8' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;cursor:pointer}
+  .lang option{color:#151416}
   .nav a{text-decoration:none;color:#d9d1cf}
   .nav a:hover{color:#fff}
   .bagbtn{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:8px 16px;border-radius:999px;border:1.5px solid #5b5358;background:transparent;font-weight:600;font-size:15px;cursor:pointer}
+  .bagbtn .bag-ic{display:block}
+  .bagbtn .bag-w{display:none}
   .bagbtn i{font-style:normal;min-width:22px;height:22px;border-radius:11px;background:var(--wrap);color:#24141b;font-size:13px;display:grid;place-items:center;padding:0 6px}
 
   /* hero: one bouquet on show */
@@ -211,23 +216,64 @@
     footer{padding-bottom:50px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* added: finder, add-ons, language */
+  .shop,.custom-sec{padding-top:20px}
+  .finder{padding:22px 0 44px}
+  .finder h2{font-size:clamp(32px,8vw,52px)}
+  .finder .muted{margin-top:8px}
+  .f-row{margin-top:22px;display:grid;gap:10px}
+  .f-row b{font-size:14px;font-weight:600;color:#cfc7c6}
+  .f-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .f-chips input[type=date]{width:auto;min-height:40px;padding:6px 14px;border-radius:999px;font-size:14.5px}
+  .chip.cap{border-color:var(--wrap);background:rgba(246,201,214,.14);color:var(--cream)}
+  .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;margin:28px 0 22px}
+  .pick{text-decoration:none;display:block}
+  .pick img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px;background:var(--curtain)}
+  .pick h3{font:500 15.5px/1.3 var(--text);letter-spacing:0;margin-top:10px}
+  .pick p{font-size:15px;color:var(--muted);margin-top:2px}
+  .adds{display:grid;gap:10px}
+  .addrow{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px;border:1.5px solid var(--line);border-radius:12px}
+  .addrow.on{border-color:var(--wrap);background:rgba(246,201,214,.08)}
+  .addrow img{width:60px;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+  .addinfo{display:grid;gap:6px;min-width:0}
+  .addinfo b{font-size:15.5px;font-weight:600}
+  .addinfo span{color:var(--muted);font-size:14.5px}
+  .addinfo select{min-height:40px;padding:6px 10px;font-size:14.5px}
+  .addbtn{min-height:42px;padding:8px 14px;border-radius:999px;border:1.5px solid #5b5358;background:transparent;font-weight:600;font-size:14.5px;cursor:pointer;white-space:nowrap}
+  .addbtn[aria-pressed="true"]{background:var(--wrap);border-color:var(--wrap);color:#24141b}
+  @media (min-width:720px){
+    .bagbtn .bag-ic{display:none}
+    .bagbtn .bag-w{display:inline}
+    .picks{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  }
+  @media (min-width:1000px){
+    .finder{padding:20px 0 70px}
+    .finder-q{display:grid;grid-template-columns:1fr auto auto;gap:0 48px;align-items:end}
+    .finder-q h2,.finder-q>.muted{grid-column:1}
+    .finder-q .f-row{grid-row:1 / span 2;margin-top:0}
+    .picks{gap:24px}
+  }
 </style>
 </head>
 <body>
 
-<div class="preview">Design preview for Cvetteo Flowers. To order today, use <a href="https://www.cvetteoflowers.com/">cvetteoflowers.com</a>.</div>
+<div class="preview"><span data-t="preview"></span> <a href="https://www.cvetteoflowers.com/">cvetteoflowers.com</a> <span aria-hidden="true">·</span> <a href="light/" data-t="preview_other"></a></div>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><b>Cvetteo</b><span>Naperville flower studio</span></a>
+    <a class="brand" href="#top"><b>Cvetteo</b><span data-t="tagline"></span></a>
     <nav class="nav" aria-label="Main">
-      <a href="#gestures">Grand gestures</a>
-      <a href="#shop">All bouquets</a>
-      <a href="#dates">Flower dates</a>
-      <a href="#custom">Custom</a>
-      <a href="#visit">Visit</a>
+      <a href="#find" data-t="nav_find"></a>
+      <a href="#gestures" data-t="nav_gest"></a>
+      <a href="#shop" data-t="nav_all"></a>
+      <a href="#dates" data-t="nav_dates"></a>
+      <a href="#custom" data-t="nav_custom"></a>
     </nav>
-    <button class="bagbtn" id="bagBtn" type="button" aria-label="Open your bag">Bag <i id="bagCount">0</i></button>
+    <div class="top-r">
+      <select class="lang" id="langSel" data-t-aria="lang"><option value="en">EN</option><option value="ru">RU</option><option value="uk">UA</option></select>
+      <button class="bagbtn" id="bagBtn" type="button" data-t-aria="bag_open"><svg class="bag-ic" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-w" data-t="bag"></span><i class="bag-n">0</i></button>
+    </div>
   </div>
 </header>
 
@@ -239,27 +285,50 @@
         <a class="plaque" id="heroPlaque" href="#"></a>
       </div>
       <div class="hero-copy">
-        <h1>Luxury flowers, delivered the same day.</h1>
-        <p class="lede">A Naperville flower studio since 2022. Signature bouquets and custom work for every occasion.</p>
+        <h1 data-t="h1"></h1>
+        <p class="lede" data-t="lede"></p>
         <div class="acts">
-          <a class="btn btn-wrap" href="#shop">Shop bouquets</a>
-          <a class="btn btn-line" href="#custom">Order a custom bouquet</a>
+          <a class="btn btn-wrap" href="#find" data-t="nav_find"></a>
+          <a class="btn btn-line" href="#custom" data-t="cta_custom"></a>
         </div>
         <ul class="facts">
-          <li>Same-day delivery</li>
-          <li>Free pickup in Naperville</li>
-          <li>Your message on the card</li>
+          <li data-t="fact1"></li>
+          <li data-t="fact2"></li>
+          <li data-t="fact3"></li>
         </ul>
       </div>
     </div>
   </div>
 
-  <section id="gestures">
+  <section class="finder" id="find">
+    <div class="wrap finder-in">
+      <div class="finder-q">
+        <h2 data-t="find_h"></h2>
+        <p class="muted" data-t="find_p"></p>
+        <div class="f-row"><b data-t="find_when"></b>
+          <div class="f-chips" id="fWhen">
+            <button type="button" class="chip" data-w="today" data-t="today"></button>
+            <button type="button" class="chip" data-w="tomorrow" data-t="tomorrow"></button>
+            <button type="button" class="chip" data-w="pick" data-t="pick"></button>
+            <input type="date" id="fDate" data-t-aria="find_date" hidden>
+          </div>
+        </div>
+        <div class="f-row"><b data-t="find_budget"></b><div class="f-chips" id="fBudget"></div></div>
+      </div>
+      <div class="finder-a">
+        <div class="picks" id="fOut" data-n="4" aria-live="polite"></div>
+        <p class="muted" id="fNone" data-t="find_none" hidden></p>
+        <button type="button" class="btn btn-line" id="fAll"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="gestures" class="gestures">
     <div class="wrap">
       <div class="head">
         <div>
-          <h2>Grand gestures</h2>
-          <p>For the days when a dozen roses will not do.</p>
+          <h2 data-t="gest_h"></h2>
+          <p data-t="gest_p"></p>
         </div>
         <div class="run-nav" aria-hidden="true"><button type="button" id="runPrev" tabindex="-1">&larr;</button><button type="button" id="runNext" tabindex="-1">&rarr;</button></div>
       </div>
@@ -267,71 +336,69 @@
     </div>
   </section>
 
-  <section id="shop" style="padding-top:20px">
+  <section id="shop" class="shop">
     <div class="wrap">
-      <div class="head"><div><h2>All bouquets</h2></div></div>
-      <div class="chips" id="chips" role="group" aria-label="Filter bouquets"></div>
+      <div class="head"><div><h2 data-t="all_h"></h2></div></div>
+      <div class="chips" id="chips" role="group" data-t-aria="filter"></div>
       <div class="shopbar">
         <span id="shopCount" aria-live="polite"></span>
-        <label style="display:block"><span class="sr" hidden>Sort</span>
-          <select id="sort" aria-label="Sort bouquets">
-            <option value="f">Featured</option>
-            <option value="lo">Price: low to high</option>
-            <option value="hi">Price: high to low</option>
-          </select>
-        </label>
+        <select id="sort" data-t-aria="sort">
+          <option value="f" data-t="sort_f"></option>
+          <option value="lo" data-t="sort_lo"></option>
+          <option value="hi" data-t="sort_hi"></option>
+        </select>
       </div>
       <div class="grid" id="grid"></div>
-      <div class="more"><button class="btn btn-line" id="moreBtn" type="button">Show more bouquets</button></div>
+      <div class="more"><button class="btn btn-line" id="moreBtn" type="button" data-t="more"></button></div>
     </div>
   </section>
 
   <section class="dates" id="dates">
     <div class="wrap dates-grid">
       <div>
-        <h2>Flower dates</h2>
-        <p class="lede">Tell us the dates that matter: her birthday, your anniversary, or the same day every month. We text you a few days before, and your bouquet is ready when you are.</p>
-        <div class="thread"><div class="sms"><small>Cvetteo, 3 days before</small>Hi Alex! Anna's birthday is Friday. Same bouquet as last year, or something new? Reply 1 or 2.</div>
+        <h2 data-t="dates_h"></h2>
+        <p class="lede" data-t="dates_p"></p>
+        <div class="thread"><div class="sms"><small data-t="sms_from"></small><span data-t="sms_text"></span></div>
         <div class="sms me">1 👍</div></div>
       </div>
       <form class="form" id="dateForm" novalidate>
-        <label>Your name<input id="dName" autocomplete="name"></label>
-        <label>Mobile number<input id="dPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(630) 555-0123"></label>
+        <label><span data-t="d_name"></span><input id="dName" autocomplete="name"></label>
+        <label><span data-t="d_phone"></span><input id="dPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(630) 555-0123"></label>
         <div class="two">
-          <label>Occasion
-            <select id="dOcc"><option>Birthday</option><option>Anniversary</option><option>Every month</option><option>Other</option></select>
+          <label><span data-t="d_occ"></span>
+            <select id="dOcc"><option value="bday" data-t="occ_bday"></option><option value="anniv" data-t="occ_anniv"></option><option value="monthly" data-t="occ_monthly"></option><option value="other" data-t="occ_other"></option></select>
           </label>
-          <label>Date<input id="dDate" type="date"></label>
+          <label><span data-t="d_date"></span><input id="dDate" type="date"></label>
         </div>
         <p class="err" id="dErr" role="alert" hidden></p>
-        <button class="btn btn-wrap" type="submit">Remind me</button>
-        <p class="note">Preview: reminders are not switched on yet, so nothing is saved or sent from this page.</p>
+        <button class="btn btn-wrap" type="submit" data-t="d_btn"></button>
+        <p class="note" data-t="d_note"></p>
         <p class="ok" id="dOk" role="status" hidden></p>
       </form>
     </div>
   </section>
 
-  <section>
+  <section class="how">
     <div class="wrap">
-      <div class="head"><div><h2>How ordering works</h2></div></div>
+      <div class="head"><div><h2 data-t="how_h"></h2></div></div>
       <ol class="steps">
-        <li><h3>Pick a bouquet</h3><p>Every price is on the page. No surprises.</p></li>
-        <li><h3>Choose the day</h3><p>Same-day delivery, or free pickup at the studio.</p></li>
-        <li><h3>Write the card</h3><p>We print your message and tuck it in.</p></li>
-        <li><h3>Pay securely</h3><p>Card, Apple Pay or Google Pay, checked with your bank.</p></li>
+        <li><h3 data-t="s1_h"></h3><p data-t="s1_p"></p></li>
+        <li><h3 data-t="s2_h"></h3><p data-t="s2_p"></p></li>
+        <li><h3 data-t="s3_h"></h3><p data-t="s3_p"></p></li>
+        <li><h3 data-t="s4_h"></h3><p data-t="s4_p"></p></li>
       </ol>
     </div>
   </section>
 
-  <section id="custom" style="padding-top:20px">
+  <section id="custom" class="custom-sec">
     <div class="wrap custom">
       <img id="customImg" alt="" loading="lazy">
       <div>
-        <h2>Something made just for them</h2>
-        <p>Custom bouquets for every occasion. Send a photo, a color or just a budget, and we will build it from what is freshest that day.</p>
+        <h2 data-t="cus_h"></h2>
+        <p data-t="cus_p"></p>
         <div class="acts">
-          <a class="btn btn-wrap" href="https://www.instagram.com/cvetteoflowers.chicago/" target="_blank" rel="noopener">Message us on Instagram</a>
-          <a class="btn btn-line" href="tel:+13124982759">Call Viktoriia</a>
+          <a class="btn btn-wrap" href="https://www.instagram.com/cvetteoflowers.chicago/" target="_blank" rel="noopener" data-t="cus_ig"></a>
+          <a class="btn btn-line" href="tel:+13124982759" data-t="cus_call"></a>
         </div>
       </div>
     </div>
@@ -343,56 +410,57 @@
     <div>
       <b>Cvetteo Flowers</b>
       <a href="https://maps.google.com/?q=1320+Illinois+Rte+59+Suite+118+Naperville+IL" target="_blank" rel="noopener">1320 Illinois Rte 59, Suite 118<br>Naperville, IL 60564</a>
-      <p style="margin-top:10px">Flower delivery in Illinois. Pickup at the studio is free.</p>
+      <p style="margin-top:10px" data-t="foot_deliv"></p>
     </div>
     <div>
-      <b>Talk to us</b>
+      <b data-t="foot_talk"></b>
       <a href="tel:+13124982759">312-498-2759, Viktoriia</a>
       <a href="tel:+16307034416">630-703-4416, Mariya</a>
       <a href="mailto:cvetteoflowers@gmail.com">cvetteoflowers@gmail.com</a>
     </div>
     <div>
-      <b>Follow</b>
+      <b data-t="foot_follow"></b>
       <a href="https://www.instagram.com/cvetteoflowers.chicago/" target="_blank" rel="noopener">Instagram @cvetteoflowers.chicago</a>
     </div>
   </div>
 </footer>
 
-<!-- product view -->
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pName" hidden>
   <div class="sheet-top">
-    <button class="back" type="button" id="pBack">&larr; Bouquets</button>
-    <button class="bagbtn" type="button" id="bagBtn2" aria-label="Open your bag">Bag <i id="bagCount2">0</i></button>
+    <button class="back" type="button" id="pBack">&larr; <span data-t="p_back"></span></button>
+    <button class="bagbtn" type="button" id="bagBtn2" data-t-aria="bag_open"><svg class="bag-ic" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-w" data-t="bag"></span><i class="bag-n">0</i></button>
   </div>
   <div class="sheet-in">
     <div class="p-photo"><img id="pImg" alt=""></div>
     <form class="p-body" id="pForm" novalidate>
       <h1 id="pName" tabindex="-1"></h1>
-      <p class="p-price"><span id="pPrice"></span><small>plus sales tax</small></p>
+      <p class="p-price"><span id="pPrice"></span><small data-t="p_tax"></small></p>
 
-      <div class="p-sec" id="pSizeSec" hidden><b>Size</b><div class="sizes" id="pSizes"></div></div>
+      <div class="p-sec" id="pSizeSec" hidden><b data-t="p_size"></b><div class="sizes" id="pSizes"></div></div>
 
       <div class="p-sec">
-        <b>How would you like it?</b>
+        <b data-t="p_how"></b>
         <div class="seg" id="pMethod">
-          <button type="button" data-m="delivery" aria-pressed="true">Delivery<small>Same-day available</small></button>
-          <button type="button" data-m="pickup" aria-pressed="false">Pickup<small>Free, Naperville studio</small></button>
+          <button type="button" data-m="delivery" aria-pressed="true"><span data-t="p_deliv"></span><small data-t="p_deliv_s"></small></button>
+          <button type="button" data-m="pickup" aria-pressed="false"><span data-t="p_pickup"></span><small data-t="p_pickup_s"></small></button>
         </div>
-        <label><span id="pDateLabel">Delivery date</span><input id="pDate" type="date"></label>
+        <label><span id="pDateLabel"></span><input id="pDate" type="date"></label>
       </div>
 
       <div class="p-sec" id="pRecSec">
-        <b>Who is it for?</b>
+        <b data-t="p_who"></b>
         <div class="two">
-          <label>Recipient's name<input id="pRec" autocomplete="off"></label>
-          <label>Their phone<input id="pRecPhone" type="tel" inputmode="tel" autocomplete="off"></label>
+          <label><span data-t="p_rec"></span><input id="pRec" autocomplete="off"></label>
+          <label><span data-t="p_recph"></span><input id="pRecPhone" type="tel" inputmode="tel" autocomplete="off"></label>
         </div>
-        <label>Delivery address<input id="pAddr" autocomplete="off" placeholder="Street, city, ZIP"></label>
+        <label><span data-t="p_addr"></span><input id="pAddr" autocomplete="off" data-t-ph="p_addr_ph"></label>
       </div>
 
+      <div class="p-sec" id="pAddSec"><b data-t="p_adds"></b><div class="adds" id="pAdds"></div></div>
+
       <div class="p-sec">
-        <b>Card message <span class="muted" style="font-weight:400">(free, optional)</span></b>
-        <textarea id="pCard" maxlength="200" placeholder="Happy birthday, my love"></textarea>
+        <b><span data-t="p_card"></span> <span class="muted" style="font-weight:400" data-t="p_card_opt"></span></b>
+        <textarea id="pCard" maxlength="200" data-t-ph="p_card_ph" data-t-aria="p_card"></textarea>
         <div class="count"><span id="pCardN">0</span>/200</div>
       </div>
 
@@ -402,15 +470,14 @@
   </div>
 </div>
 
-<!-- bag -->
 <div class="scrim" id="scrim" hidden></div>
 <aside class="bag" id="bag" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
-  <div class="bag-top"><h2 id="bagTitle" tabindex="-1">Your bag</h2><button class="x" type="button" id="bagClose" aria-label="Close bag">&times;</button></div>
+  <div class="bag-top"><h2 id="bagTitle" tabindex="-1" data-t="bag_h"></h2><button class="x" type="button" id="bagClose" data-t-aria="bag_close">&times;</button></div>
   <div class="bag-list" id="bagList"></div>
   <div class="bag-foot" id="bagFoot">
-    <div class="bag-total"><span>Subtotal <span class="muted">(tax added at payment)</span></span><b id="bagSum"></b></div>
-    <button class="btn btn-wrap" type="button" id="payBtn">Continue to secure payment</button>
-    <p class="ok" id="payNote" role="status" hidden>This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay.</p>
+    <div class="bag-total"><span><span data-t="subtotal"></span> <span class="muted" data-t="sub_tax"></span></span><b id="bagSum"></b></div>
+    <button class="btn btn-wrap" type="button" id="payBtn" data-t="pay"></button>
+    <p class="ok" id="payNote" role="status" data-t="pay_note" hidden></p>
   </div>
 </aside>
 
@@ -420,104 +487,181 @@
   var RUN = ["la-vie-en-rose", "florence", "100-red-roses", "passion-bloom", "luxe", "xxxl-basket", "majesty", "imperial"];
   var HERO = "paris";
   var CUSTOM = "almost-yours";
+  var T = {"en":{"preview":"Design preview. To order today:","preview_other":"See the other design","tagline":"Naperville flower studio","nav_find":"Find a bouquet","nav_gest":"Grand gestures","nav_all":"All bouquets","nav_dates":"Flower dates","nav_custom":"Custom","nav_visit":"Visit","bag":"Bag","bag_open":"Open your bag","lang":"Language","h1":"Luxury flowers, delivered the same day.","lede":"A Naperville flower studio since 2022. Signature bouquets and custom work for every occasion.","cta_shop":"Shop bouquets","cta_custom":"Order a custom bouquet","fact1":"Same-day delivery","fact2":"Free pickup in Naperville","fact3":"Your message on the card","find_h":"Find a bouquet","find_p":"Tell us the day and the budget. We show what fits.","find_when":"When do you need it?","today":"Today","tomorrow":"Tomorrow","pick":"Another day","find_date":"Pick the day","find_budget":"Your budget","upto":"Up to {x}","nolimit":"No limit","find_all":"See all {n} up to {x}","find_all_nl":"See all bouquets","find_none":"Nothing in this budget yet. Try the next one up.","gest_h":"Grand gestures","gest_p":"For the days when a dozen roses will not do.","all_h":"All bouquets","f_all":"All","f_u150":"Under $150","f_150":"$150 to $300","f_300":"$300 to $500","f_500":"$500 and up","f_roses":"Roses","f_tulips":"Tulips","f_baskets":"Baskets","f_winter":"Winter","f_gifts":"Gifts","filter":"Filter bouquets","count":"{n} to choose from","sort":"Sort bouquets","sort_f":"Featured","sort_lo":"Price: low to high","sort_hi":"Price: high to low","more":"Show more bouquets","soldout":"Sold out","from":"From {x}","cap_x":"Up to {x} ×","alt":"{n}, bouquet","dates_h":"Flower dates","dates_p":"Tell us the dates that matter: her birthday, your anniversary, or the same day every month. We text you a few days before, and your bouquet is ready when you are.","sms_from":"Cvetteo, 3 days before","sms_text":"Hi Alex! Anna's birthday is Friday. Same bouquet as last year, or something new? Reply 1 or 2.","d_name":"Your name","d_phone":"Mobile number","d_occ":"Occasion","occ_bday":"Birthday","occ_anniv":"Anniversary","occ_monthly":"Every month","occ_other":"Other","d_date":"Date","d_btn":"Remind me","d_note":"Preview: reminders are not switched on yet, so nothing is saved or sent from this page.","d_e_name":"Add your name.","d_e_phone":"Add a 10-digit mobile number.","d_e_date":"Pick the date.","d_ok":"On the live site, {name} would get a text 3 days before {when}. Nothing was saved in this preview.","d_monthly":"day {d} of each month","how_h":"How ordering works","s1_h":"Pick a bouquet","s1_p":"Every price is on the page. No surprises.","s2_h":"Choose the day","s2_p":"Same-day delivery, or free pickup at the studio.","s3_h":"Write the card","s3_p":"Add a message for the card.","s4_h":"Pay securely","s4_p":"Card, Apple Pay or Google Pay, checked with your bank.","cus_h":"Something made just for them","cus_p":"Custom bouquets for every occasion. Send a photo, a color or just a budget, and we will build it from what is freshest that day.","cus_ig":"Message us on Instagram","cus_call":"Call Viktoriia","foot_deliv":"Flower delivery in Illinois. Pickup at the studio is free.","foot_talk":"Talk to us","foot_follow":"Follow","p_back":"Bouquets","p_tax":"plus sales tax","p_size":"Size","p_how":"How would you like it?","p_deliv":"Delivery","p_deliv_s":"Same-day available","p_pickup":"Pickup","p_pickup_s":"Free, Naperville studio","p_ddate":"Delivery date","p_pdate":"Pickup date","p_who":"Who is it for?","p_rec":"Recipient's name","p_recph":"Their phone","p_addr":"Delivery address","p_addr_ph":"Street, city, ZIP","p_adds":"Add to your gift","add":"Add","added":"Added ✓","bear":"Teddy bear","candle":"Cvetteo candle","bear_size":"Teddy bear size","sz_small":"Small","sz_medium":"Medium","sz_large":"Large","stems":"{n} stems","p_card":"Card message","p_card_opt":"(free, optional)","p_card_ph":"Happy birthday, my love","p_addbag":"Add to bag · {x}","e_date":"Pick a date from today on.","e_rec":"Add the recipient's name.","e_recph":"Add a 10-digit phone for the recipient, so the driver can reach them.","e_addr":"Add the delivery address.","bag_h":"Your bag","bag_close":"Close bag","bag_empty":"Your bag is empty. Pick a bouquet to start.","b_deliv":"Delivery, {d}","b_pick":"Pickup, {d}","b_for":" · for {n}","remove":"Remove","subtotal":"Subtotal","sub_tax":"(tax added at payment)","pay":"Continue to secure payment","pay_note":"This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay."},"ru":{"preview":"Превью дизайна. Заказать сегодня:","preview_other":"Другой вариант дизайна","tagline":"Студия цветов, Нейпервилл","nav_find":"Подобрать букет","nav_gest":"Широкие жесты","nav_all":"Все букеты","nav_dates":"Цветочные даты","nav_custom":"На заказ","nav_visit":"Контакты","bag":"Корзина","bag_open":"Открыть корзину","lang":"Язык","h1":"Роскошные цветы с доставкой в тот же день.","lede":"Цветочная студия в Нейпервилле с 2022 года. Авторские букеты и букеты на заказ к любому поводу.","cta_shop":"Выбрать букет","cta_custom":"Заказать свой букет","fact1":"Доставка в тот же день","fact2":"Бесплатный самовывоз в Нейпервилле","fact3":"Ваш текст на открытке","find_h":"Подобрать букет","find_p":"Назовите день и бюджет. Покажем, что подходит.","find_when":"Когда нужен букет?","today":"Сегодня","tomorrow":"Завтра","pick":"Другой день","find_date":"Выберите день","find_budget":"Ваш бюджет","upto":"До {x}","nolimit":"Без ограничений","find_all":"Показать все {n} до {x}","find_all_nl":"Показать все букеты","find_none":"В этом бюджете пока ничего нет. Попробуйте следующий.","gest_h":"Широкие жесты","gest_p":"Для дней, когда дюжины роз мало.","all_h":"Все букеты","f_all":"Все","f_u150":"До $150","f_150":"$150–300","f_300":"$300–500","f_500":"От $500","f_roses":"Розы","f_tulips":"Тюльпаны","f_baskets":"Корзины","f_winter":"Зима","f_gifts":"Подарки","filter":"Фильтр букетов","count":"{n} на выбор","sort":"Сортировка","sort_f":"Рекомендуем","sort_lo":"Сначала дешевле","sort_hi":"Сначала дороже","more":"Показать ещё","soldout":"Нет в наличии","from":"От {x}","cap_x":"До {x} ×","alt":"{n}, букет","dates_h":"Цветочные даты","dates_p":"Назовите важные даты: её день рождения, вашу годовщину или один и тот же день каждый месяц. За несколько дней мы напишем вам, и букет будет готов вовремя.","sms_from":"Cvetteo, за 3 дня","sms_text":"Алекс, привет! В пятницу день рождения Анны. Тот же букет, что в прошлом году, или новый? Ответьте 1 или 2.","d_name":"Ваше имя","d_phone":"Мобильный номер","d_occ":"Повод","occ_bday":"День рождения","occ_anniv":"Годовщина","occ_monthly":"Каждый месяц","occ_other":"Другое","d_date":"Дата","d_btn":"Напомнить мне","d_note":"Это превью: напоминания ещё не подключены, с этой страницы ничего не сохраняется и не отправляется.","d_e_name":"Укажите имя.","d_e_phone":"Укажите мобильный номер из 10 цифр.","d_e_date":"Выберите дату.","d_ok":"На рабочем сайте {name} получит SMS за 3 дня до даты: {when}. В превью ничего не сохранилось.","d_monthly":"{d}-е число каждого месяца","how_h":"Как заказать","s1_h":"Выберите букет","s1_p":"Все цены на странице. Без сюрпризов.","s2_h":"Выберите день","s2_p":"Доставка в тот же день или бесплатный самовывоз из студии.","s3_h":"Напишите открытку","s3_p":"Добавьте текст для открытки.","s4_h":"Оплатите безопасно","s4_p":"Карта, Apple Pay или Google Pay с проверкой банка.","cus_h":"Букет, которого нет в каталоге","cus_p":"Букеты на заказ к любому поводу. Пришлите фото, цвет или просто бюджет, и мы соберём букет из самых свежих цветов этого дня.","cus_ig":"Написать в Instagram","cus_call":"Позвонить Виктории","foot_deliv":"Доставка цветов по Иллинойсу. Самовывоз из студии бесплатный.","foot_talk":"Связаться","foot_follow":"Мы в соцсетях","p_back":"Букеты","p_tax":"плюс налог","p_size":"Размер","p_how":"Как получить?","p_deliv":"Доставка","p_deliv_s":"Можно сегодня","p_pickup":"Самовывоз","p_pickup_s":"Бесплатно, Нейпервилл","p_ddate":"Дата доставки","p_pdate":"Дата самовывоза","p_who":"Кому букет?","p_rec":"Имя получателя","p_recph":"Телефон получателя","p_addr":"Адрес доставки","p_addr_ph":"Улица, город, ZIP","p_adds":"Добавить к букету","add":"Добавить","added":"Добавлено ✓","bear":"Плюшевый мишка","candle":"Свеча Cvetteo","bear_size":"Размер мишки","sz_small":"Маленький","sz_medium":"Средний","sz_large":"Большой","stems":"{n} шт.","p_card":"Текст открытки","p_card_opt":"(бесплатно, по желанию)","p_card_ph":"С днём рождения, любимая","p_addbag":"В корзину · {x}","e_date":"Выберите дату начиная с сегодня.","e_rec":"Укажите имя получателя.","e_recph":"Укажите телефон получателя из 10 цифр, чтобы курьер мог связаться.","e_addr":"Укажите адрес доставки.","bag_h":"Ваша корзина","bag_close":"Закрыть корзину","bag_empty":"Корзина пуста. Выберите букет.","b_deliv":"Доставка, {d}","b_pick":"Самовывоз, {d}","b_for":" · для: {n}","remove":"Убрать","subtotal":"Итого","sub_tax":"(налог добавится при оплате)","pay":"Перейти к безопасной оплате","pay_note":"Это превью дизайна, поэтому оплата здесь останавливается. На рабочем сайте кнопка откроет оплату картой с проверкой банка (3D Secure), Apple Pay и Google Pay."},"uk":{"preview":"Прев’ю дизайну. Замовити сьогодні:","preview_other":"Інший варіант дизайну","tagline":"Студія квітів, Нейпервілл","nav_find":"Підібрати букет","nav_gest":"Широкі жести","nav_all":"Усі букети","nav_dates":"Квіткові дати","nav_custom":"На замовлення","nav_visit":"Контакти","bag":"Кошик","bag_open":"Відкрити кошик","lang":"Мова","h1":"Розкішні квіти з доставкою того ж дня.","lede":"Квіткова студія в Нейпервіллі з 2022 року. Авторські букети та букети на замовлення до будь-якої нагоди.","cta_shop":"Обрати букет","cta_custom":"Замовити свій букет","fact1":"Доставка того ж дня","fact2":"Безкоштовний самовивіз у Нейпервіллі","fact3":"Ваш текст на листівці","find_h":"Підібрати букет","find_p":"Назвіть день і бюджет. Покажемо, що підходить.","find_when":"Коли потрібен букет?","today":"Сьогодні","tomorrow":"Завтра","pick":"Інший день","find_date":"Оберіть день","find_budget":"Ваш бюджет","upto":"До {x}","nolimit":"Без обмежень","find_all":"Показати всі {n} до {x}","find_all_nl":"Показати всі букети","find_none":"У цьому бюджеті поки нічого немає. Спробуйте наступний.","gest_h":"Широкі жести","gest_p":"Для днів, коли дюжини троянд замало.","all_h":"Усі букети","f_all":"Усі","f_u150":"До $150","f_150":"$150–300","f_300":"$300–500","f_500":"Від $500","f_roses":"Троянди","f_tulips":"Тюльпани","f_baskets":"Кошики","f_winter":"Зима","f_gifts":"Подарунки","filter":"Фільтр букетів","count":"{n} на вибір","sort":"Сортування","sort_f":"Рекомендуємо","sort_lo":"Спочатку дешевші","sort_hi":"Спочатку дорожчі","more":"Показати ще","soldout":"Немає в наявності","from":"Від {x}","cap_x":"До {x} ×","alt":"{n}, букет","dates_h":"Квіткові дати","dates_p":"Назвіть важливі дати: її день народження, вашу річницю або той самий день щомісяця. За кілька днів ми напишемо вам, і букет буде готовий вчасно.","sms_from":"Cvetteo, за 3 дні","sms_text":"Алексе, привіт! У п’ятницю день народження Анни. Той самий букет, що торік, чи новий? Відповідайте 1 або 2.","d_name":"Ваше ім’я","d_phone":"Мобільний номер","d_occ":"Нагода","occ_bday":"День народження","occ_anniv":"Річниця","occ_monthly":"Щомісяця","occ_other":"Інше","d_date":"Дата","d_btn":"Нагадати мені","d_note":"Це прев’ю: нагадування ще не підключені, з цієї сторінки нічого не зберігається і не надсилається.","d_e_name":"Вкажіть ім’я.","d_e_phone":"Вкажіть мобільний номер із 10 цифр.","d_e_date":"Оберіть дату.","d_ok":"На робочому сайті {name} отримає SMS за 3 дні до дати: {when}. У прев’ю нічого не збереглося.","d_monthly":"{d}-те число кожного місяця","how_h":"Як замовити","s1_h":"Оберіть букет","s1_p":"Усі ціни на сторінці. Без сюрпризів.","s2_h":"Оберіть день","s2_p":"Доставка того ж дня або безкоштовний самовивіз зі студії.","s3_h":"Напишіть листівку","s3_p":"Додайте текст для листівки.","s4_h":"Сплатіть безпечно","s4_p":"Картка, Apple Pay або Google Pay з перевіркою банку.","cus_h":"Букет, якого немає в каталозі","cus_p":"Букети на замовлення до будь-якої нагоди. Надішліть фото, колір або просто бюджет, і ми зберемо букет із найсвіжіших квітів цього дня.","cus_ig":"Написати в Instagram","cus_call":"Подзвонити Вікторії","foot_deliv":"Доставка квітів по Іллінойсу. Самовивіз зі студії безкоштовний.","foot_talk":"Зв’язатися","foot_follow":"Ми в соцмережах","p_back":"Букети","p_tax":"плюс податок","p_size":"Розмір","p_how":"Як отримати?","p_deliv":"Доставка","p_deliv_s":"Можна сьогодні","p_pickup":"Самовивіз","p_pickup_s":"Безкоштовно, Нейпервілл","p_ddate":"Дата доставки","p_pdate":"Дата самовивозу","p_who":"Кому букет?","p_rec":"Ім’я отримувача","p_recph":"Телефон отримувача","p_addr":"Адреса доставки","p_addr_ph":"Вулиця, місто, ZIP","p_adds":"Додати до букета","add":"Додати","added":"Додано ✓","bear":"Плюшевий ведмедик","candle":"Свічка Cvetteo","bear_size":"Розмір ведмедика","sz_small":"Маленький","sz_medium":"Середній","sz_large":"Великий","stems":"{n} шт.","p_card":"Текст листівки","p_card_opt":"(безкоштовно, за бажанням)","p_card_ph":"З днем народження, кохана","p_addbag":"У кошик · {x}","e_date":"Оберіть дату починаючи з сьогодні.","e_rec":"Вкажіть ім’я отримувача.","e_recph":"Вкажіть телефон отримувача з 10 цифр, щоб кур’єр міг зв’язатися.","e_addr":"Вкажіть адресу доставки.","bag_h":"Ваш кошик","bag_close":"Закрити кошик","bag_empty":"Кошик порожній. Оберіть букет.","b_deliv":"Доставка, {d}","b_pick":"Самовивіз, {d}","b_for":" · для: {n}","remove":"Прибрати","subtotal":"Разом","sub_tax":"(податок додасться при оплаті)","pay":"Перейти до безпечної оплати","pay_note":"Це прев’ю дизайну, тому оплата тут зупиняється. На робочому сайті кнопка відкриє оплату карткою з перевіркою банку (3D Secure), Apple Pay і Google Pay."}};
   var BY = {}; P.forEach(function(p){ BY[p.s] = p; });
+  var BEAR = BY['teddy-bear'], CANDLE = BY['cvetteo-candle-1'];
+  var BUDGETS = [100, 150, 250, 400, 600, 0];
+  var LOC = {en: 'en-US', ru: 'ru-RU', uk: 'uk-UA'};
 
   function $(id){ return document.getElementById(id); }
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function each(sel, fn, root){ [].forEach.call((root || document).querySelectorAll(sel), fn); }
+  function store(k, v){ try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  // language: ?lang=, then the last choice, then the browser
+  var lang = (function(){
+    var q = (location.search.match(/[?&]lang=(en|ru|uk)/) || [])[1], s = store('cvetteo_lang'), n = (navigator.language || '').slice(0, 2).toLowerCase();
+    return q || (T[s] ? s : null) || (n === 'ru' || n === 'uk' ? n : 'en');
+  })();
+  function t(k, v){
+    var s = T[lang] && T[lang][k]; if (s == null) s = T.en[k]; if (s == null) return k;
+    return v ? s.replace(/\{(\w+)\}/g, function(m, a){ return v[a] != null ? v[a] : m; }) : s;
+  }
+
   function img(p, w, h){ var d = p.i.lastIndexOf('.'); return 'https://static.wixstatic.com/media/f8f9be_' + p.i.slice(0, d) + '~mv2' + p.i.slice(d) + '/v1/fill/w_' + w + ',h_' + h + ',al_c,q_85,enc_auto/cvetteo.jpg'; }
   function money(n){ return '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits: 2}); }
-  function priceText(p){ return p.o ? 'Sold out' : (p.v ? 'From ' + money(p.v[0][1]) : money(p.p)); }
   function minPrice(p){ return p.v ? p.v[0][1] : p.p; }
-  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  function today(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-  function niceDate(s){ var m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return s; return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}); }
+  function priceText(p){ return p.o ? t('soldout') : (p.v ? t('from', {x: money(p.v[0][1])}) : money(p.p)); }
+  function sizeLabel(raw){ var m = String(raw).match(/^(\d+) stems$/); return m ? t('stems', {n: m[1]}) : t('sz_' + String(raw).toLowerCase()); }
+  function ymd(d){ return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function today(){ return ymd(new Date()); }
+  function plusDays(n){ var d = new Date(); d.setDate(d.getDate() + n); return ymd(d); }
+  function niceDate(s){ var m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return s; return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString(LOC[lang], {weekday: 'short', month: 'short', day: 'numeric'}); }
+  function digits(v){ var d = String(v || '').replace(/\D/g, ''); return d.length === 11 && d.charAt(0) === '1' ? d.slice(1) : d; }
+  function photo(p, w, h, lazy){ var im = el('img'); im.src = img(p, w, h); im.alt = t('alt', {n: p.n}); im.width = w; im.height = h; if (lazy) im.loading = 'lazy'; return im; }
 
-  // hero + custom photo
-  var hp = BY[HERO];
-  $('heroImg').src = img(hp, 1100, 1375); $('heroImg').alt = hp.n + ' bouquet by Cvetteo';
-  $('heroPlaque').href = '#b=' + hp.s; $('heroPlaque').innerHTML = ''; $('heroPlaque').appendChild(el('b', '', hp.n)); $('heroPlaque').appendChild(document.createTextNode(priceText(hp)));
-  $('customImg').src = img(BY[CUSTOM], 800, 1000); $('customImg').alt = 'A custom Cvetteo bouquet';
+  function paintStatic(){
+    document.documentElement.lang = lang;
+    each('[data-t]', function(e){ e.textContent = t(e.getAttribute('data-t')); });
+    each('[data-t-ph]', function(e){ e.placeholder = t(e.getAttribute('data-t-ph')); });
+    each('[data-t-aria]', function(e){ e.setAttribute('aria-label', t(e.getAttribute('data-t-aria'))); });
+    $('langSel').value = lang;
+  }
 
-  // runway
-  RUN.forEach(function(s){
-    var p = BY[s]; if (!p) return;
-    var a = el('a', 'piece'); a.href = '#b=' + p.s;
-    var f = el('figure'); var im = el('img'); im.src = img(p, 680, 907); im.alt = p.n + ' bouquet'; im.loading = 'lazy'; im.width = 680; im.height = 907;
-    f.appendChild(im); a.appendChild(f); a.appendChild(el('div', 'plinth')); a.appendChild(el('div', 'plinth'));
-    a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p)));
-    $('runway').appendChild(a);
+  // hero photo (dark design) and the custom-order photo
+  function paintHero(){
+    var hp = BY[HERO];
+    if ($('heroImg')){
+      $('heroImg').src = img(hp, 1100, 1375); $('heroImg').alt = t('alt', {n: hp.n});
+      var pl = $('heroPlaque'); pl.href = '#b=' + hp.s; pl.textContent = ''; pl.appendChild(el('b', '', hp.n)); pl.appendChild(document.createTextNode(priceText(hp)));
+    }
+    if ($('customImg')){ $('customImg').src = img(BY[CUSTOM], 800, 1000); $('customImg').alt = t('alt', {n: BY[CUSTOM].n}); }
+  }
+
+  function renderRun(){
+    var r = $('runway'); r.textContent = '';
+    RUN.forEach(function(s){
+      var p = BY[s]; if (!p) return;
+      var a = el('a', 'piece'); a.href = '#b=' + p.s;
+      var f = el('figure'); f.appendChild(photo(p, 680, 907, true)); a.appendChild(f);
+      a.appendChild(el('div', 'plinth')); a.appendChild(el('div', 'plinth'));
+      a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p)));
+      r.appendChild(a);
+    });
+  }
+  if ($('runPrev')){
+    $('runPrev').addEventListener('click', function(){ $('runway').scrollBy({left: -320, behavior: 'smooth'}); });
+    $('runNext').addEventListener('click', function(){ $('runway').scrollBy({left: 320, behavior: 'smooth'}); });
+  }
+
+  // finder: the day and the budget, then a few bouquets that fit
+  var fWhen = 'today', fBudget = 250, dateTouched = false;
+  function wantDate(){ return fWhen === 'tomorrow' ? plusDays(1) : (fWhen === 'pick' && $('fDate').value >= today() ? $('fDate').value : today()); }
+  function finderList(){
+    return P.filter(function(p){ return !p.o && p.c.indexOf('gifts') < 0 && (!fBudget || minPrice(p) <= fBudget); })
+            .sort(function(a, b){ return minPrice(b) - minPrice(a); });
+  }
+  function renderFinder(){
+    each('#fWhen button', function(b){ b.setAttribute('aria-pressed', b.dataset.w === fWhen ? 'true' : 'false'); });
+    $('fDate').hidden = fWhen !== 'pick'; $('fDate').min = today();
+    var fb = $('fBudget'); fb.textContent = '';
+    BUDGETS.forEach(function(x){
+      var b = el('button', 'chip', x ? t('upto', {x: money(x)}) : t('nolimit')); b.type = 'button'; b.dataset.b = x;
+      b.setAttribute('aria-pressed', x === fBudget ? 'true' : 'false'); fb.appendChild(b);
+    });
+    var list = finderList(), out = $('fOut'), n = +(out.dataset.n || 4); out.textContent = '';
+    list.slice(0, n).forEach(function(p){
+      var a = el('a', 'pick'); a.href = '#b=' + p.s; a.appendChild(photo(p, 560, 747, false));
+      a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p))); out.appendChild(a);
+    });
+    $('fNone').hidden = list.length > 0;
+    $('fAll').hidden = !list.length;
+    $('fAll').textContent = fBudget ? t('find_all', {n: list.length, x: money(fBudget)}) : t('find_all_nl');
+  }
+  $('fWhen').addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b) return; fWhen = b.dataset.w; dateTouched = false; renderFinder();
+    if (fWhen === 'pick'){ if (!$('fDate').value) $('fDate').value = plusDays(2); $('fDate').focus(); }
   });
-  function runBy(dir){ var r = $('runway'); r.scrollBy({left: dir * 320, behavior: 'smooth'}); }
-  $('runPrev').addEventListener('click', function(){ runBy(-1); });
-  $('runNext').addEventListener('click', function(){ runBy(1); });
+  $('fDate').addEventListener('change', function(){ dateTouched = false; });
+  $('fBudget').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; fBudget = +b.dataset.b; renderFinder(); });
+  $('fAll').addEventListener('click', function(){
+    cap = fBudget; filter = 'all'; shown = STEP; $('sort').value = 'hi'; renderChips(); renderGrid();
+    $('shop').scrollIntoView();
+  });
 
   // shop
   var FILTERS = [
-    ['all', 'All', function(){ return true; }],
-    ['u150', 'Under $150', function(p){ return minPrice(p) < 150; }],
-    ['150', '$150 to $300', function(p){ return minPrice(p) >= 150 && minPrice(p) < 300; }],
-    ['300', '$300 to $500', function(p){ return minPrice(p) >= 300 && minPrice(p) < 500; }],
-    ['500', '$500 and up', function(p){ return minPrice(p) >= 500; }],
-    ['roses', 'Roses', function(p){ return p.c.indexOf('roses') > -1; }],
-    ['tulips', 'Tulips', function(p){ return p.c.indexOf('tulips') > -1; }],
-    ['baskets', 'Baskets', function(p){ return p.c.indexOf('baskets') > -1; }],
-    ['winter', 'Winter', function(p){ return p.c.indexOf('winter') > -1; }],
-    ['gifts', 'Gifts', function(p){ return p.c.indexOf('gifts') > -1; }]
+    ['all', function(){ return true; }],
+    ['u150', function(p){ return minPrice(p) < 150; }],
+    ['150', function(p){ return minPrice(p) >= 150 && minPrice(p) < 300; }],
+    ['300', function(p){ return minPrice(p) >= 300 && minPrice(p) < 500; }],
+    ['500', function(p){ return minPrice(p) >= 500; }],
+    ['roses', function(p){ return p.c.indexOf('roses') > -1; }],
+    ['tulips', function(p){ return p.c.indexOf('tulips') > -1; }],
+    ['baskets', function(p){ return p.c.indexOf('baskets') > -1; }],
+    ['winter', function(p){ return p.c.indexOf('winter') > -1; }],
+    ['gifts', function(p){ return p.c.indexOf('gifts') > -1; }]
   ];
-  var filter = 'all', shown = 12, STEP = 12;
-  FILTERS.forEach(function(f){
-    var b = el('button', 'chip', f[1]); b.type = 'button'; b.dataset.f = f[0]; b.setAttribute('aria-pressed', f[0] === 'all' ? 'true' : 'false');
-    $('chips').appendChild(b);
-  });
+  var filter = 'all', cap = 0, shown = 12, STEP = 12;
+  function renderChips(){
+    var c = $('chips'); c.textContent = '';
+    if (cap){ var x = el('button', 'chip cap', t('cap_x', {x: money(cap)})); x.type = 'button'; x.dataset.cap = '1'; x.setAttribute('aria-pressed', 'true'); c.appendChild(x); }
+    FILTERS.forEach(function(f){
+      var b = el('button', 'chip', t('f_' + f[0])); b.type = 'button'; b.dataset.f = f[0];
+      b.setAttribute('aria-pressed', f[0] === filter ? 'true' : 'false'); c.appendChild(b);
+    });
+  }
   $('chips').addEventListener('click', function(e){
     var b = e.target.closest('.chip'); if (!b) return;
-    filter = b.dataset.f; shown = STEP;
-    [].forEach.call($('chips').children, function(c){ c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
-    renderGrid();
+    if (b.dataset.cap) cap = 0; else filter = b.dataset.f;
+    shown = STEP; renderChips(); renderGrid();
   });
   $('sort').addEventListener('change', renderGrid);
   $('moreBtn').addEventListener('click', function(){ shown += STEP; renderGrid(); });
   function renderGrid(){
-    var fn = FILTERS.filter(function(f){ return f[0] === filter; })[0][2];
+    var fn = FILTERS.filter(function(f){ return f[0] === filter; })[0][1];
     var list = P.filter(fn), s = $('sort').value;
+    if (cap) list = list.filter(function(p){ return !p.o && p.c.indexOf('gifts') < 0 && minPrice(p) <= cap; });
     if (s === 'lo') list = list.slice().sort(function(a, b){ return minPrice(a) - minPrice(b); });
     if (s === 'hi') list = list.slice().sort(function(a, b){ return minPrice(b) - minPrice(a); });
     if (s !== 'f') list = list.filter(function(p){ return !p.o; }).concat(list.filter(function(p){ return p.o; }));
     var g = $('grid'); g.textContent = '';
     list.slice(0, shown).forEach(function(p){
       var a = el('a', 'card' + (p.o ? ' out' : '')); a.href = '#b=' + p.s;
-      var im = el('img'); im.loading = 'lazy'; im.width = 480; im.height = 640; im.alt = p.n + ' bouquet';
-      im.src = img(p, 480, 640); im.srcset = img(p, 480, 640) + ' 480w, ' + img(p, 720, 960) + ' 720w'; im.sizes = '(min-width:1000px) 280px, (min-width:720px) 31vw, 46vw';
-      a.appendChild(im); if (p.o) a.appendChild(el('span', 'tag', 'Sold out'));
+      var im = photo(p, 480, 640, true);
+      im.srcset = img(p, 480, 640) + ' 480w, ' + img(p, 720, 960) + ' 720w'; im.sizes = '(min-width:1000px) 280px, (min-width:720px) 31vw, 46vw';
+      a.appendChild(im); if (p.o) a.appendChild(el('span', 'tag', t('soldout')));
       a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p)));
       g.appendChild(a);
     });
-    $('shopCount').textContent = list.length + ' to choose from';
+    $('shopCount').textContent = t('count', {n: list.length});
     $('moreBtn').parentNode.hidden = shown >= list.length;
   }
-  renderGrid();
 
   // bag (kept in this browser only)
   var bag = [];
-  try { bag = JSON.parse(localStorage.getItem('cvetteo_bag') || '[]') || []; } catch (e) { bag = []; }
+  try { bag = JSON.parse(store('cvetteo_bag2') || '[]') || []; } catch (e) { bag = []; }
   bag = bag.filter(function(b){ return b && BY[b.s]; });
-  function saveBag(){ try { localStorage.setItem('cvetteo_bag', JSON.stringify(bag)); } catch (e) {} }
+  function saveBag(){ store('cvetteo_bag2', JSON.stringify(bag)); }
+  function addLabel(a){ return a.k === 'bear' ? t('bear') + ', ' + sizeLabel(BEAR.v[a.i][0]).toLowerCase() : t('candle'); }
   function renderBag(){
-    $('bagCount').textContent = bag.length; $('bagCount2').textContent = bag.length;
+    each('.bag-n', function(e){ e.textContent = bag.length; });
     var l = $('bagList'); l.textContent = '';
-    if (!bag.length){ l.appendChild(el('p', 'empty', 'Your bag is empty. Pick a bouquet to start.')); $('bagFoot').hidden = true; return; }
+    if (!bag.length){ l.appendChild(el('p', 'empty', t('bag_empty'))); $('bagFoot').hidden = true; return; }
     $('bagFoot').hidden = false;
     var sum = 0;
     bag.forEach(function(b, i){
       var p = BY[b.s]; sum += b.price;
       var row = el('div', 'bag-item'); var im = el('img'); im.src = img(p, 160, 213); im.alt = '';
-      var mid = el('div'); mid.appendChild(el('h3', '', p.n + (b.size ? ', ' + b.size : '')));
-      mid.appendChild(el('p', '', (b.m === 'pickup' ? 'Pickup, ' : 'Delivery, ') + niceDate(b.date) + (b.rec ? ' · for ' + b.rec : '')));
+      var mid = el('div'); mid.appendChild(el('h3', '', p.n + (b.size ? ', ' + sizeLabel(b.size).toLowerCase() : '')));
+      (b.adds || []).forEach(function(a){ mid.appendChild(el('p', '', '+ ' + addLabel(a))); });
+      mid.appendChild(el('p', '', t(b.m === 'pickup' ? 'b_pick' : 'b_deliv', {d: niceDate(b.date)}) + (b.rec ? t('b_for', {n: b.rec}) : '')));
       if (b.card) mid.appendChild(el('p', '', '“' + b.card + '”'));
-      var rm = el('button', '', 'Remove'); rm.type = 'button'; rm.dataset.i = i; mid.appendChild(rm);
+      var rm = el('button', '', t('remove')); rm.type = 'button'; rm.dataset.i = i; mid.appendChild(rm);
       row.appendChild(im); row.appendChild(mid); row.appendChild(el('div', '', money(b.price)));
       l.appendChild(row);
     });
-    $('bagSum').textContent = money(sum);
+    $('bagSum').textContent = money(Math.round(sum * 100) / 100);
   }
   $('bagList').addEventListener('click', function(e){
     var b = e.target.closest('button[data-i]'); if (!b) return;
@@ -529,30 +673,63 @@
   $('bagBtn').addEventListener('click', openBag); $('bagBtn2').addEventListener('click', openBag);
   $('bagClose').addEventListener('click', closeBag); $('scrim').addEventListener('click', closeBag);
   $('payBtn').addEventListener('click', function(){ $('payNote').hidden = false; });
-  renderBag();
 
   // product view, driven by the address (#b=slug) so links and the back button work
-  var cur = null, method = 'delivery', size = null, scrollY0 = 0;
+  var cur = null, method = 'delivery', size = null, adds = {bear: -1, bearPick: 0, candle: false}, scrollY0 = 0;
+  function canAdd(p){ return p.c.indexOf('gifts') < 0; }
+  function addsTotal(){ return (adds.bear > -1 ? BEAR.v[adds.bear][1] : 0) + (adds.candle ? CANDLE.p : 0); }
+  function curPrice(){ return Math.round(((cur.v ? cur.v[size][1] : cur.p) + (canAdd(cur) ? addsTotal() : 0)) * 100) / 100; }
   function setMethod(m){
     method = m;
-    [].forEach.call($('pMethod').children, function(b){ b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'); });
-    $('pDateLabel').textContent = m === 'pickup' ? 'Pickup date' : 'Delivery date';
+    each('#pMethod button', function(b){ b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'); });
+    $('pDateLabel').textContent = t(m === 'pickup' ? 'p_pdate' : 'p_ddate');
     $('pRecSec').hidden = m === 'pickup';
   }
-  function curPrice(){ return cur.v ? cur.v[size][1] : cur.p; }
-  function setAdd(){ $('pAdd').textContent = cur.o ? 'Sold out' : 'Add to bag · ' + money(curPrice()); $('pAdd').disabled = !!cur.o; $('pPrice').textContent = cur.o ? 'Sold out' : money(curPrice()); }
-  function openProduct(p){
-    var wasOpen = !$('sheet').hidden;
-    cur = p; size = p.v ? 0 : null;
-    $('pImg').src = img(p, 1100, 1467); $('pImg').alt = p.n + ' bouquet';
-    $('pName').textContent = p.n;
-    $('pSizeSec').hidden = !p.v; $('pSizes').textContent = '';
-    if (p.v) p.v.forEach(function(v, i){
-      var b = el('button', '', v[0]); b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+  function setAdd(){
+    $('pAdd').textContent = cur.o ? t('soldout') : t('p_addbag', {x: money(curPrice())}); $('pAdd').disabled = !!cur.o;
+    $('pPrice').textContent = cur.o ? t('soldout') : money(cur.v ? cur.v[size][1] : cur.p);
+  }
+  function paintAdds(){
+    var box = $('pAdds'); box.textContent = '';
+    $('pAddSec').hidden = !canAdd(cur) || !!cur.o; if ($('pAddSec').hidden) return;
+    // teddy bear, with a size
+    var r1 = el('div', 'addrow' + (adds.bear > -1 ? ' on' : '')); var i1 = el('img'); i1.src = img(BEAR, 200, 267); i1.alt = ''; i1.loading = 'lazy';
+    var m1 = el('div', 'addinfo'); m1.appendChild(el('b', '', t('bear')));
+    var sel = el('select'); sel.id = 'bearSize'; sel.setAttribute('aria-label', t('bear_size'));
+    BEAR.v.forEach(function(v, i){ var o = el('option', '', sizeLabel(v[0]) + ' · ' + money(v[1])); o.value = i; sel.appendChild(o); });
+    sel.value = adds.bearPick; m1.appendChild(sel);
+    var b1 = el('button', 'addbtn', t(adds.bear > -1 ? 'added' : 'add')); b1.type = 'button'; b1.dataset.k = 'bear'; b1.setAttribute('aria-pressed', adds.bear > -1 ? 'true' : 'false');
+    r1.appendChild(i1); r1.appendChild(m1); r1.appendChild(b1); box.appendChild(r1);
+    // candle
+    var r2 = el('div', 'addrow' + (adds.candle ? ' on' : '')); var i2 = el('img'); i2.src = img(CANDLE, 200, 267); i2.alt = ''; i2.loading = 'lazy';
+    var m2 = el('div', 'addinfo'); m2.appendChild(el('b', '', t('candle'))); m2.appendChild(el('span', '', money(CANDLE.p)));
+    var b2 = el('button', 'addbtn', t(adds.candle ? 'added' : 'add')); b2.type = 'button'; b2.dataset.k = 'candle'; b2.setAttribute('aria-pressed', adds.candle ? 'true' : 'false');
+    r2.appendChild(i2); r2.appendChild(m2); r2.appendChild(b2); box.appendChild(r2);
+  }
+  $('pAdds').addEventListener('click', function(e){
+    var b = e.target.closest('.addbtn'); if (!b) return;
+    if (b.dataset.k === 'bear') adds.bear = adds.bear > -1 ? -1 : adds.bearPick; else adds.candle = !adds.candle;
+    paintAdds(); setAdd();
+    var again = $('pAdds').querySelector('.addbtn[data-k="' + b.dataset.k + '"]'); if (again) again.focus();
+  });
+  $('pAdds').addEventListener('change', function(e){
+    if (e.target.id !== 'bearSize') return; adds.bearPick = +e.target.value; if (adds.bear > -1) adds.bear = adds.bearPick; setAdd();
+  });
+  function paintProduct(){
+    $('pImg').src = img(cur, 1100, 1467); $('pImg').alt = t('alt', {n: cur.n});
+    $('pName').textContent = cur.n;
+    $('pSizeSec').hidden = !cur.v; $('pSizes').textContent = '';
+    if (cur.v) cur.v.forEach(function(v, i){
+      var b = el('button', '', sizeLabel(v[0])); b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', i === size ? 'true' : 'false');
       b.appendChild(el('small', '', money(v[1]))); $('pSizes').appendChild(b);
     });
-    $('pDate').min = today(); if (!$('pDate').value || $('pDate').value < today()) $('pDate').value = today();
-    $('pErr').hidden = true; setMethod(method); setAdd();
+    paintAdds(); setMethod(method); setAdd();
+  }
+  function openProduct(p){
+    var wasOpen = !$('sheet').hidden;
+    cur = p; size = p.v ? 0 : null; adds = {bear: -1, bearPick: 0, candle: false};
+    $('pDate').min = today(); if (!dateTouched || !$('pDate').value || $('pDate').value < today()) $('pDate').value = wantDate();
+    $('pErr').hidden = true; paintProduct();
     if (!wasOpen){ scrollY0 = window.scrollY; $('sheet').hidden = false; document.body.style.overflow = 'hidden'; }
     $('sheet').scrollTop = 0; $('pName').focus({preventScroll: true});
     document.title = p.n + ' | Cvetteo';
@@ -568,24 +745,25 @@
   }
   window.addEventListener('hashchange', route);
   $('pBack').addEventListener('click', function(){ location.hash = '#shop'; });
+  $('pDate').addEventListener('change', function(){ dateTouched = true; });
   $('pMethod').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) setMethod(b.dataset.m); });
   $('pSizes').addEventListener('click', function(e){
     var b = e.target.closest('button'); if (!b) return; size = +b.dataset.i;
-    [].forEach.call($('pSizes').children, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); setAdd();
+    each('#pSizes button', function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); setAdd();
   });
   $('pCard').addEventListener('input', function(){ $('pCardN').textContent = this.value.length; });
-  function digits(v){ var d = String(v || '').replace(/\D/g, ''); return d.length === 11 && d.charAt(0) === '1' ? d.slice(1) : d; }
   $('pForm').addEventListener('submit', function(e){
     e.preventDefault(); if (!cur || cur.o) return;
     var err = $('pErr'); err.hidden = true;
-    function fail(t, f){ err.textContent = t; err.hidden = false; f.focus(); }
-    if (!$('pDate').value || $('pDate').value < today()) return fail('Pick a date from today on.', $('pDate'));
+    function fail(k, f){ err.textContent = t(k); err.hidden = false; f.focus(); }
+    if (!$('pDate').value || $('pDate').value < today()) return fail('e_date', $('pDate'));
     if (method === 'delivery'){
-      if (!$('pRec').value.trim()) return fail('Add the recipient’s name.', $('pRec'));
-      if (digits($('pRecPhone').value).length !== 10) return fail('Add a 10-digit phone for the recipient, so the driver can reach them.', $('pRecPhone'));
-      if ($('pAddr').value.trim().length < 8) return fail('Add the delivery address.', $('pAddr'));
+      if (!$('pRec').value.trim()) return fail('e_rec', $('pRec'));
+      if (digits($('pRecPhone').value).length !== 10) return fail('e_recph', $('pRecPhone'));
+      if ($('pAddr').value.trim().length < 8) return fail('e_addr', $('pAddr'));
     }
-    bag.push({s: cur.s, size: cur.v ? cur.v[size][0] : '', price: curPrice(), m: method, date: $('pDate').value,
+    var list = []; if (canAdd(cur)){ if (adds.bear > -1) list.push({k: 'bear', i: adds.bear}); if (adds.candle) list.push({k: 'candle'}); }
+    bag.push({s: cur.s, size: cur.v ? cur.v[size][0] : '', price: curPrice(), adds: list, m: method, date: $('pDate').value,
               rec: method === 'delivery' ? $('pRec').value.trim() : '', card: $('pCard').value.trim()});
     saveBag(); renderBag(); openBag();
   });
@@ -598,14 +776,23 @@
   $('dateForm').addEventListener('submit', function(e){
     e.preventDefault();
     var err = $('dErr'), ok = $('dOk'); err.hidden = true; ok.hidden = true;
-    if (!$('dName').value.trim()){ err.textContent = 'Add your name.'; err.hidden = false; $('dName').focus(); return; }
-    if (digits($('dPhone').value).length !== 10){ err.textContent = 'Add a 10-digit mobile number.'; err.hidden = false; $('dPhone').focus(); return; }
-    if (!$('dDate').value){ err.textContent = 'Pick the date.'; err.hidden = false; $('dDate').focus(); return; }
-    var occ = $('dOcc').value;
-    ok.textContent = 'On the live site, ' + $('dName').value.trim().split(' ')[0] + ' would get a text 3 days before ' + (occ === 'Every month' ? 'the ' + (+$('dDate').value.slice(8)) + ' of each month' : niceDate($('dDate').value)) + '. Nothing was saved in this preview.';
+    function fail(k, f){ err.textContent = t(k); err.hidden = false; f.focus(); }
+    if (!$('dName').value.trim()) return fail('d_e_name', $('dName'));
+    if (digits($('dPhone').value).length !== 10) return fail('d_e_phone', $('dPhone'));
+    if (!$('dDate').value) return fail('d_e_date', $('dDate'));
+    ok.textContent = t('d_ok', {name: $('dName').value.trim().split(' ')[0],
+      when: $('dOcc').value === 'monthly' ? t('d_monthly', {d: +$('dDate').value.slice(8)}) : niceDate($('dDate').value)});
     ok.hidden = false;
   });
 
+  function paintAll(){
+    paintStatic(); paintHero(); renderRun(); renderFinder(); renderChips(); renderGrid(); renderBag();
+    if (cur) paintProduct();
+    $('dOk').hidden = true; $('dErr').hidden = true; $('pErr').hidden = true;
+  }
+  $('langSel').addEventListener('change', function(){ lang = this.value; store('cvetteo_lang', lang); paintAll(); });
+
+  paintAll();
   route();
 })();
 </script>
