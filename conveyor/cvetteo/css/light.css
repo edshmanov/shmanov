@@ -223,3 +223,13 @@
   .bag{overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
   .bag-list{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;min-height:0}
   .scrim{touch-action:none}
+  /* fold phones and tablets: short outer screens and wide inner screens */
+  @media (min-width:720px) and (max-width:999px){
+    .sheet-in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);max-width:1000px;margin:0 auto}
+    .p-photo{position:sticky;top:60px;align-self:start;padding:20px 0 20px 24px}
+    .p-photo img{max-height:calc(100vh - 110px);border-radius:999px 999px 14px 14px}
+    .p-body{padding:28px 24px 48px;margin:0;max-width:none}
+    .buybar{position:static;padding:0;border:0;background:none;margin-top:24px}
+  }
+  @media (max-height:640px) and (max-width:719px){.p-photo img{max-height:56vh}}
+  [tabindex="-1"]:focus{outline:none}
