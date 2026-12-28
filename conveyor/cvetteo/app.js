@@ -7,7 +7,7 @@
   var BY = {}; P.forEach(function(p){ BY[p.s] = p; });
   var BEAR = BY['teddy-bear'], CANDLE = BY['cvetteo-candle-1'];
   var BUDGETS = [100, 150, 250, 400, 600, 0];
-  var LOC = {en: 'en-US', ru: 'ru-RU', uk: 'uk-UA'};
+  var LOC = {en: 'en-US', ru: 'ru-RU', uk: 'uk-UA', es: 'es-US'};
 
   function $(id){ return document.getElementById(id); }
   function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -16,8 +16,8 @@
 
   // language: ?lang=, then the last choice, then the browser
   var lang = (function(){
-    var q = (location.search.match(/[?&]lang=(en|ru|uk)/) || [])[1], s = store('cvetteo_lang'), n = (navigator.language || '').slice(0, 2).toLowerCase();
-    return q || (T[s] ? s : null) || (n === 'ru' || n === 'uk' ? n : 'en');
+    var q = (location.search.match(/[?&]lang=(en|ru|uk|es)/) || [])[1], s = store('cvetteo_lang'), n = (navigator.language || '').slice(0, 2).toLowerCase();
+    return q || (T[s] ? s : null) || (n === 'ru' || n === 'uk' || n === 'es' ? n : 'en');
   })();
   function t(k, v){
     var s = T[lang] && T[lang][k]; if (s == null) s = T.en[k]; if (s == null) return k;
