@@ -133,7 +133,8 @@
   "remove": "Remove",
   "subtotal": "Subtotal",
   "pay": "Continue to secure payment",
-  "pay_note": "This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay."
+  "pay_note": "This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay.",
+  "sub_tax": "(tax added at payment)"
  },
  "ru": {
   "preview": "Превью дизайна. Заказать сегодня:",
@@ -269,7 +270,8 @@
   "remove": "Убрать",
   "subtotal": "Итого",
   "pay": "Перейти к безопасной оплате",
-  "pay_note": "Это превью дизайна, поэтому оплата здесь останавливается. На рабочем сайте кнопка откроет оплату картой с проверкой банка (3D Secure), Apple Pay и Google Pay."
+  "pay_note": "Это превью дизайна, поэтому оплата здесь останавливается. На рабочем сайте кнопка откроет оплату картой с проверкой банка (3D Secure), Apple Pay и Google Pay.",
+  "sub_tax": "(налог добавится при оплате)"
  },
  "uk": {
   "preview": "Прев’ю дизайну. Замовити сьогодні:",
@@ -405,7 +407,8 @@
   "remove": "Прибрати",
   "subtotal": "Разом",
   "pay": "Перейти до безпечної оплати",
-  "pay_note": "Це прев’ю дизайну, тому оплата тут зупиняється. На робочому сайті кнопка відкриє оплату карткою з перевіркою банку (3D Secure), Apple Pay і Google Pay."
+  "pay_note": "Це прев’ю дизайну, тому оплата тут зупиняється. На робочому сайті кнопка відкриє оплату карткою з перевіркою банку (3D Secure), Apple Pay і Google Pay.",
+  "sub_tax": "(податок додасться при оплаті)"
  },
  "es": {
   "preview": "Vista previa del diseño. Para pedir hoy:",
@@ -541,6 +544,7 @@
   "remove": "Quitar",
   "subtotal": "Subtotal",
   "pay": "Continuar al pago seguro",
-  "pay_note": "Esta es una vista previa del diseño, así que el pago se detiene aquí. En el sitio real, este botón abre el pago con tarjeta con verificación del banco (3D Secure), Apple Pay y Google Pay."
+  "pay_note": "Esta es una vista previa del diseño, así que el pago se detiene aquí. En el sitio real, este botón abre el pago con tarjeta con verificación del banco (3D Secure), Apple Pay y Google Pay.",
+  "sub_tax": "(el impuesto se suma al pagar)"
  }
 }

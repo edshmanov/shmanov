@@ -252,3 +252,6 @@
   input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.3em}
   .sheet{overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
   .sheet-in,.p-body,.p-photo{min-width:0}
+  .bag{overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+  .bag-list{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;min-height:0}
+  .scrim{touch-action:none}

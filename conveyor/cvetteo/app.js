@@ -184,14 +184,23 @@
     bag.splice(+b.dataset.i, 1); saveBag(); renderBag(); $('payNote').hidden = true;
   });
   var lastFocus = null;
-  function openBag(){ lastFocus = document.activeElement; $('payNote').hidden = true; renderBag(); $('scrim').hidden = false; $('bag').hidden = false; $('bagTitle').focus(); }
-  function closeBag(){ $('scrim').hidden = true; $('bag').hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+  // while the bouquet page or the bag is open, the page behind must not scroll (iPhone ignores overflow:hidden)
+  var lockY = 0, locked = false;
+  function syncLock(){
+    var on = !$('sheet').hidden || !$('bag').hidden, b = document.body.style, de = document.documentElement.style;
+    if (on === locked) return; locked = on;
+    if (on){ lockY = window.scrollY; b.position = 'fixed'; b.top = -lockY + 'px'; b.left = '0'; b.right = '0'; }
+    else { b.position = ''; b.top = ''; b.left = ''; b.right = ''; de.scrollBehavior = 'auto'; window.scrollTo(0, lockY); de.scrollBehavior = ''; }
+  }
+
+  function openBag(){ lastFocus = document.activeElement; $('payNote').hidden = true; renderBag(); $('scrim').hidden = false; $('bag').hidden = false; syncLock(); $('bagTitle').focus({preventScroll: true}); }
+  function closeBag(){ $('scrim').hidden = true; $('bag').hidden = true; syncLock(); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
   $('bagBtn').addEventListener('click', openBag); $('bagBtn2').addEventListener('click', openBag);
   $('bagClose').addEventListener('click', closeBag); $('scrim').addEventListener('click', closeBag);
   $('payBtn').addEventListener('click', function(){ $('payNote').hidden = false; });
 
   // product view, driven by the address (#b=slug) so links and the back button work
-  var cur = null, method = 'delivery', size = null, adds = {bear: -1, bearPick: 0, candle: false}, scrollY0 = 0;
+  var cur = null, method = 'delivery', size = null, adds = {bear: -1, bearPick: 0, candle: false};
   function canAdd(p){ return p.c.indexOf('gifts') < 0; }
   function addsTotal(){ return (adds.bear > -1 ? BEAR.v[adds.bear][1] : 0) + (adds.candle ? CANDLE.p : 0); }
   function curPrice(){ return Math.round(((cur.v ? cur.v[size][1] : cur.p) + (canAdd(cur) ? addsTotal() : 0)) * 100) / 100; }
@@ -246,13 +255,13 @@
     cur = p; size = p.v ? 0 : null; adds = {bear: -1, bearPick: 0, candle: false};
     $('pDate').min = today(); if (!dateTouched || !$('pDate').value || $('pDate').value < today()) $('pDate').value = wantDate();
     $('pErr').hidden = true; paintProduct();
-    if (!wasOpen){ scrollY0 = window.scrollY; $('sheet').hidden = false; document.body.style.overflow = 'hidden'; }
+    if (!wasOpen){ $('sheet').hidden = false; syncLock(); }
     $('sheet').scrollTop = 0; $('pName').focus({preventScroll: true});
     document.title = p.n + ' | Cvetteo';
   }
   function closeProduct(){
     if ($('sheet').hidden) return;
-    $('sheet').hidden = true; document.body.style.overflow = ''; if (scrollY0 > 0) window.scrollTo({top: scrollY0, behavior: 'instant'}); cur = null;
+    $('sheet').hidden = true; cur = null; syncLock();
     document.title = 'Cvetteo | Luxury flowers, Naperville';
   }
   function route(){
