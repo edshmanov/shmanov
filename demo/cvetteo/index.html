@@ -23,7 +23,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--wall);color:var(--cream);font:400 16px/1.55 var(--text);-webkit-font-smoothing:antialiased}
-  img{display:block;max-width:100%}
+  img{display:block;max-width:100%;height:auto}
   a{color:inherit}
   button,input,select,textarea{font:inherit;color:inherit}
   h1,h2,h3,p{margin:0}
@@ -57,10 +57,10 @@
 
   /* hero: one bouquet on show */
   .hero{position:relative;overflow:hidden}
-  .hero-photo{position:relative;aspect-ratio:4/5;max-height:74vh;width:100%}
+  .hero-photo{position:relative;aspect-ratio:4/5;max-height:72vh;margin:0 calc(var(--gutter)*-1)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
-  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,20,22,.35) 0,rgba(21,20,22,0) 22%,rgba(21,20,22,0) 55%,var(--wall) 100%)}
-  .hero-copy{position:relative;margin-top:-92px;padding-bottom:44px}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,20,22,.35) 0,rgba(21,20,22,0) 22%,rgba(21,20,22,0) 58%,var(--wall) 97%)}
+  .hero-copy{position:relative;margin-top:-70px;padding-bottom:44px}
   .hero h1{font-size:clamp(40px,11.4vw,76px)}
   .hero .lede{margin-top:16px;font-size:17.5px;color:#d5cdcb;max-width:30em}
   .hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
@@ -193,7 +193,7 @@
     .top .wrap{height:76px}
     section{padding:84px 0}
     .hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center;min-height:calc(100vh - 150px);padding-top:28px;padding-bottom:28px}
-    .hero-photo{order:2;aspect-ratio:3/4;max-height:calc(100vh - 170px);width:auto;justify-self:end;height:100%;-webkit-mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%)}
+    .hero-photo{order:2;margin:0;aspect-ratio:3/4;max-height:calc(100vh - 170px);width:auto;justify-self:end;height:100%;-webkit-mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%)}
     .hero-photo::after{display:none}
     .hero-copy{margin-top:0;padding-bottom:0}
     .hero h1{font-size:clamp(56px,5.6vw,88px)}
