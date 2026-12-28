@@ -213,3 +213,10 @@
     footer{padding-bottom:50px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  /* iPhone: the date field must not be wider than the screen, and the bouquet page must not slide sideways */
+  html,body{max-width:100%;overflow-x:clip}
+  label,label>*,.two>*,.p-sec>*{min-width:0}
+  input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%}
+  input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.3em}
+  .sheet{overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+  .sheet-in,.p-body,.p-photo{min-width:0}
