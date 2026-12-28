@@ -242,6 +242,10 @@
   .addinfo select{min-height:40px;padding:6px 10px;font-size:14.5px}
   .addbtn{min-height:42px;padding:8px 14px;border-radius:999px;border:1.5px solid #5b5358;background:transparent;font-weight:600;font-size:14.5px;cursor:pointer;white-space:nowrap}
   .addbtn[aria-pressed="true"]{background:var(--wrap);border-color:var(--wrap);color:#24141b}
+  @media (max-width:719px){
+    #fBudget{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter) 2px;scrollbar-width:none}
+    #fBudget::-webkit-scrollbar{display:none}
+  }
   @media (min-width:720px){
     .bagbtn .bag-ic{display:none}
     .bagbtn .bag-w{display:inline}

@@ -46,17 +46,17 @@
   .bagbtn i{font-style:normal;min-width:22px;height:22px;border-radius:11px;background:var(--rose);color:#fff;font-size:13px;display:grid;place-items:center;padding:0 6px}
 
   /* hero: the question and its answer */
-  .hero-l{padding:30px 0 34px}
-  .hero-l h1{font-size:clamp(42px,11.5vw,74px)}
+  .hero-l{padding:24px 0 34px}
+  .hero-l h1{font-size:clamp(40px,10.6vw,74px)}
   .hero-l .lede{margin-top:14px;color:var(--muted);max-width:30em}
-  .f-row{margin-top:24px;display:grid;gap:10px}
+  .f-row{margin-top:20px;display:grid;gap:8px}
   .f-row b{font:italic 500 23px/1.1 var(--display)}
   .f-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .chip{flex:none;min-height:42px;padding:8px 17px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:15.5px;cursor:pointer;white-space:nowrap}
   .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
   .chip.cap{background:var(--rose);border-color:var(--rose);color:#fff}
   .f-chips input[type=date]{width:auto;min-height:42px;padding:6px 14px;border-radius:999px;font-size:15px}
-  .picks{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px calc(var(--gutter)*-1) 10px;padding:0 var(--gutter) 6px;scrollbar-width:none}
+  .picks{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px calc(var(--gutter)*-1) 10px;padding:0 var(--gutter) 6px;scrollbar-width:none}
   .picks::-webkit-scrollbar{display:none}
   .pick{flex:0 0 60%;scroll-snap-align:center;text-decoration:none;display:block}
   .pick img,.piece img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 10px 10px;background:var(--blush)}
@@ -177,6 +177,10 @@
   .bag-total b{font:600 36px/1 var(--display)}
   .empty{padding:40px 0;color:var(--muted);text-align:center}
 
+  @media (max-width:719px){
+    #fBudget{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter) 2px;scrollbar-width:none}
+    #fBudget::-webkit-scrollbar{display:none}
+  }
   @media (min-width:720px){
     :root{--gutter:32px}
     .bagbtn .bag-ic{display:none}
