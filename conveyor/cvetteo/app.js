@@ -301,24 +301,8 @@
     ok.hidden = false;
   });
 
-  // subscription (preview only: nothing leaves the page)
-  var SUBS = [100, 150, 250], SUB_OFF = 10, subSize = 150, subFreq = 'month';
-  function subPrice(){ return money(subSize * (100 - SUB_OFF) / 100); }
-  function renderSub(){
-    var s = $('subSize'), f = $('subFreq'); s.textContent = ''; f.textContent = '';
-    SUBS.forEach(function(x){ var b = el('button', 'chip', money(x)); b.type = 'button'; b.dataset.s = x; b.setAttribute('aria-pressed', x === subSize ? 'true' : 'false'); s.appendChild(b); });
-    [['month', 'sub_month'], ['2w', 'sub_2w']].forEach(function(o){ var b = el('button', 'chip', t(o[1])); b.type = 'button'; b.dataset.f = o[0]; b.setAttribute('aria-pressed', o[0] === subFreq ? 'true' : 'false'); f.appendChild(b); });
-    $('subPrice').textContent = t('sub_price', {x: subPrice(), y: money(subSize)});
-    $('subOk').hidden = true;
-  }
-  $('subSize').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; subSize = +b.dataset.s; renderSub(); });
-  $('subFreq').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; subFreq = b.dataset.f; renderSub(); });
-  $('subBtn').addEventListener('click', function(){
-    var ok = $('subOk'); ok.textContent = t('sub_ok', {x: subPrice(), f: t(subFreq === 'month' ? 'sub_month' : 'sub_2w').toLowerCase()}); ok.hidden = false;
-  });
-
   function paintAll(){
-    paintStatic(); paintHero(); renderRun(); renderFinder(); renderChips(); renderGrid(); renderSub(); renderBag();
+    paintStatic(); paintHero(); renderRun(); renderFinder(); renderChips(); renderGrid(); renderBag();
     if (cur) paintProduct();
     $('dOk').hidden = true; $('dErr').hidden = true; $('pErr').hidden = true;
   }

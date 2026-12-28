@@ -213,12 +213,3 @@
     footer{padding-bottom:50px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-  .sub{margin-top:44px;padding-top:40px;border-top:1px solid var(--line);display:grid;gap:26px}
-  .sub h3{font:500 clamp(32px,8vw,46px)/1.04 var(--display)}
-  .sub .lede{margin-top:10px}
-  .sub-save{margin-top:14px;color:var(--rose);font-weight:500;font-size:17px}
-  .sub-row{display:grid;gap:8px}
-  .sub-row b{font:italic 500 22px/1.1 var(--display)}
-  .sub-chips{display:flex;flex-wrap:wrap;gap:8px}
-  .sub-price{font-size:17.5px;font-weight:500}
-  @media (min-width:1000px){.sub{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;margin-top:64px;padding-top:60px}}
