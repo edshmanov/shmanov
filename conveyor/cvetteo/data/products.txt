@@ -1,0 +1,81 @@
+winter|Winter ❄️|$90|1608a3bb2b4548d2942bfbfb8aa24af5.jpeg
+purple-hearts|Purple Hearts 💜|$155|00b29b7392be48d4ac49baf8b83be1cf.jpeg
+purple-sunset|Purple sunset|$120|e18506a242a94e29b4abcc0175490563.jpeg
+snow|Snow ❄️|$120|099caa2754244d8abe86670e8bfe082f.jpeg
+the-grinch|The Grinch|$160|be3bb7ca12c2410dae29e2314fcf8411.jpeg
+christmas-time|Christmas 🎄 time|$155|dc1b25ab29c046c39ce874373451814d.jpeg
+evergreen-forest|Evergreen Forest|$225|b95601129fff40f9aa87bb82ad2fd3f2.jpeg
+apple-cider|Apple Cider| OOS|07a9673afa2948269f6ed2aafa75e6f7.jpeg
+florence|Florence|$415|a56951a05588485890fc7ed3c9581438.jpeg
+paris|Paris|$490|51b7ae6db8f14c989124bdcee10e2885.jpeg
+my-darling|"My Darling"|$149|ab2421a8909e4d429361ac5b278bac1b.jpeg
+basket-with-hydrangea-1|"Basket with hydrangea"|$350|57389b56343e424db5f938bda7b70b3f.jpeg
+the-romantic|"The Romantic"|$347|05fe07bbfbd749d99b0eef280d7bf24e.jpeg
+muse|"Muse"|$139|62087cb9a62946ba9acfe20e0096a87c.jpeg
+50-st-tulips|50 st Tulips|$150|b25cff41b66b417d968a3f76dd56f7e7.jpeg
+100-sweet-pink-roses|100 sweet pink roses|$490|1d655836eca549bd8eeedd40dbbad88b.jpeg
+parisian-kiss|"Parisian Kiss"|$345|ad69c16ee44d496ab38b1131e9616168.jpeg
+la-vie-en-rose|"La Vie en Rose"|$455|eacf3faa02fc43a7b2583900c2a0a36b.jpeg
+100-double-tulips|100 Double tulips|$330|1e8889e6fa0c41b9aa08eda704c22eca.jpeg
+50-double-tulips|50 Double tulips|$165|c926070aab1a4e7c9b3a94143b95f3ef.jpeg
+morning-in-paris|"Morning in Paris"|$225|0378bbe568054bc8be077702052508db.jpeg
+cloud|Cloud|$170|c0f32d16524b4b5eaaa7b00781421d6d.jpeg
+whispering-petals|Whispering Petals|$175|8029b4a24db140afad645eadf00300cb.jpeg
+red-bloom|Red bloom|$149|f9d9f1bb5f8d4e73a38f92a9da21f61f.jpeg
+moon-blossom|Moon blossom|$140|e8a836ea1ac741a5aff149e57fa2b16b.jpeg
+love|Love ❤️|$205|7769ab945c5643898279808c166d37af.jpeg
+pink-promise|Pink promise|$170|fd46dd42a4ac402ab924b5a7c637d8ef.jpeg
+peach-dream|Peach 🍑 dream|$165|29aadd97545d474fbd1e6900ac92c49b.jpeg
+pink-dream|Pink dream|$90|6c736b5aa47f4dd6a04c4322960579ac.jpeg
+white-dream|White dream|$110|7052ffa1f6024854b0dfac1223d93664.jpeg
+autumn-bouquet|Autumn 🍂 bouquet|$290|157d653ef1fb423caff4f9f0cb665fd6.jpeg
+autumn|Autumn 🍂basket|$355|8903f3868bbf411c86c59f81a412f37b.jpeg
+50-garden-roses|50 Garden roses|$250|cd186f012efe40b78d473efa9934a1dd.jpeg
+willow|Willow|$175|7fb5ea7247364348ba0fc75c4d5f501d.jpeg
+cloud-nine|Cloud Nine|$220|4f3f1e8f34d24e5ba4367c70459621a0.jpeg
+first-kiss|First kiss|$215|6ce59b509dee4fa48c6eec8bf6b5c38d.jpeg
+100-pink-and-red-roses|100 pink and red roses|$490|afb4950bf7a543f28f52753b6b6b3ae3.png
+100-white-and-red-roses|100 white and red roses|$490|685aab28662e4f0eb621e1087ae2a632.jpeg
+100-red-roses|100 red roses|$490|e9d74cbbb2904c05baa2a0cdbf509dda.jpeg
+limoncello|Limoncello|$165|981bc06e2bcb461a9ceb3711817e083f.jpeg
+a-sun-kiss|A sun kiss|$345|5c96cd0b48d340a0b7328546d2ea4902.jpeg
+fresh-tulips-50-stems|Fresh tulips 🌷/ 50 stems|$165|2a93c01799d24c748453927fe3505676.jpeg
+daisies-in-a-basket|Daisies in a basket|$80|132253e37b0f4ce3b28b141ab11d6b7c.jpeg
+melissa-1|Gloria|$235|3347dd3cf00c4c439ae783a83661e427.jpeg
+luxe|Luxe|$535|b5ef48748b2d453caafee9cb7d9d6b07.jpeg
+desire|Desire|$125|9d9ff515864c4e3ea209ae0e7a1bf2b2.jpeg
+luma-1|Luma|$155|c3e047df7faf47f09207a0804663fd60.jpeg
+aurora|Aurora|$195|d4b53cc29ffa4c5387d53774922b024b.jpeg
+velvet-blush|Velvet Blush|$140|4ac357cc96ab421d823dd26a5c400adc.jpeg
+cloud-of-daisies|Cloud of Daisies|$170|e2389fc684cf43f892d4fce0081cd924.jpeg
+peach-sunset|Peach 🍑 sunset|$220|e9e38337fc274a02a4ff285d492e0751.jpeg
+the-soft-bloom|The Soft Bloom|$550|1c31895edda446159d6c279afc649188.jpeg
+petal-no-5|Petal No. 5|$255|295a1de669504335a3de3ca233edab4e.jpeg
+blush-edit|Blush Edit|$195|d4cc536d1dd147cc9172c5c7348c06cb.jpeg
+hello-kitty|Hello kitty|$335|dfb769e64f814000a406bd25824ab3f8.jpeg
+majesty|Majesty|$450|317da98cd0b2400d950335c1472dd8f5.jpeg
+prestige|Prestige|$450|abbfda8d48334b84a64e062080f6cebe.jpeg
+imperial|Imperial|$1,350|e9abe3a0f55e446f8b651f1ee94c4e9a.jpeg
+cvetteo|Cvetteo|$490|c62bd8334e21420abe80dcb549d1e5c3.jpeg
+almost-yours|"Almost Yours"|$425|95321b759d094b27bb0f9e1b8edbf3f3.jpeg
+garden-roses|Garden roses|From $150|edabd9574af6432e97e09e82d6c81de4.jpeg
+lover-s-mood|"Lover's Mood"|$215|fc663efe708f49fe876e2f7cfed66016.jpeg
+100-red-roses-in-a-basket|100 Red roses in a basket|$550|3996d9a67b41495e94fad43ae850f7ad.jpeg
+royal-amour|Royal Amour|$225|b3bbbfeb960a4ee6b1978dbaf2e24b9f.png
+red-roses-in-our-exclusive-signature-design|Red roses in our exclusive signature design|From $145|a55d7b5f43574af89780d244d4afe91b.png
+teddy-bear|Teddy bear 🧸|From $55|b50e19923f68420f9c1e6f9c1269bcc8.png
+signature-love|Signature Love 💕|$250|a0e2689e44c6486b98b302ad4106d89f.png
+royal-valentine|Royal Valentine 💌|$190|e635ce3bdb1c437db4dd028f9e54db71.png
+red-desire|Red desire ❤️|$295|e1e4ba6383de46ae9f0ce6c14f2d1fa4.png
+coconut-dream|Coconut 🥥 dream|$245|57004796fce649d9951f46eaf50eec58.png
+pink-promise-1|Sweet Embrace|$135|dead3927f8c842de9ef7503bfffcfdc1.png
+passion-bloom|Passion Bloom|$555|ea91bc61add54f118c4966144a335792.png
+white-roses|White roses|From $65|74480880996f4c5c96058524c4f906d4.jpeg
+red-roses|Red roses|From $65|37e901880406486f8d8b20e7b43e0f48.jpeg
+my-love|My Love|$445|048abfaf6cc24ef89ce5d3ba3b9f6efc.png
+ember|Forever Yours|$255|ca11da7ff8bc4f948f7f95aacae32bfc.png
+xxxl-basket|XXXL Basket|$880|cf6effbd4033471f9d5437df2a8b00b9.png
+starry-sky|Starry sky|$280|272ee1375cc140ae80d8afb26e3c6757.png
+magic-moment|Magic moment|$350|30bb234d116242b8903b58bce86c9aa9.png
+basket-with-hydrangea|«Basket with hydrangea»|$350|775eafb0913e4681a4e55fbc882f5774.png
+cvetteo-candle-1|Cvetteo Candle|$19.99|66606a09f1844f3f881a25e972abc1e7.png
