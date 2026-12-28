@@ -253,3 +253,4 @@
   .sub-chips{display:flex;flex-wrap:wrap;gap:8px}
   .sub-price{font-size:17px;font-weight:600}
   @media (min-width:1000px){.sub{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;margin-top:64px;padding-top:60px}}
+  @media (max-width:420px){.brand span{font-size:11px;letter-spacing:0}.top .wrap{gap:10px}}
