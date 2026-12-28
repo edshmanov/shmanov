@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Cvetteo | Luxury flowers, Naperville</title>
+<meta name="description" content="Design preview: Cvetteo, a Naperville flower studio. Luxury bouquets with same-day delivery.">
+<meta name="theme-color" content="#151416">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
+<style>
+  /* Cvetteo: the studio wall. Their bouquets are shot against a dark wall on an oak pedestal,
+     so the page is that wall and every photo sits on it like a piece on show. */
+  :root{
+    --wall:#151416; --curtain:#1e1c1f; --panel:#242125; --line:#383338;
+    --cream:#f5efe8; --muted:#aaa2a3; --wrap:#f6c9d6; --wrap-hi:#fbdde6; --ribbon:#e9668f; --oak:#b88c62; --oak-dk:#8d6843;
+    --display:"Prata","Times New Roman",serif; --text:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --gutter:20px; --max:1240px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--wall);color:var(--cream);font:400 16px/1.55 var(--text);-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button,input,select,textarea{font:inherit;color:inherit}
+  h1,h2,h3,p{margin:0}
+  h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+  :focus-visible{outline:2px solid var(--wrap);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+  .muted{color:var(--muted)}
+  [hidden]{display:none!important}
+
+  .preview{background:var(--wrap);color:#2a1820;font-size:13.5px;line-height:1.35;text-align:center;padding:8px 14px}
+  .preview a{font-weight:600}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 26px;border-radius:999px;border:1.5px solid transparent;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s}
+  .btn-wrap{background:var(--wrap);color:#24141b}
+  .btn-wrap:hover{background:var(--wrap-hi)}
+  .btn-line{border-color:#5b5358;background:transparent;color:var(--cream)}
+  .btn-line:hover{border-color:var(--cream)}
+  .btn[disabled]{opacity:.45;cursor:default}
+
+  /* header */
+  .top{position:sticky;top:0;z-index:30;background:rgba(21,20,22,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+  .brand b{font:400 27px/1 var(--display);letter-spacing:.01em}
+  .brand span{font-size:11.5px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+  .nav{display:none;gap:30px;font-size:15px}
+  .nav a{text-decoration:none;color:#d9d1cf}
+  .nav a:hover{color:#fff}
+  .bagbtn{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:8px 16px;border-radius:999px;border:1.5px solid #5b5358;background:transparent;font-weight:600;font-size:15px;cursor:pointer}
+  .bagbtn i{font-style:normal;min-width:22px;height:22px;border-radius:11px;background:var(--wrap);color:#24141b;font-size:13px;display:grid;place-items:center;padding:0 6px}
+
+  /* hero: one bouquet on show */
+  .hero{position:relative;overflow:hidden}
+  .hero-photo{position:relative;aspect-ratio:4/5;max-height:74vh;width:100%}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,20,22,.35) 0,rgba(21,20,22,0) 22%,rgba(21,20,22,0) 55%,var(--wall) 100%)}
+  .hero-copy{position:relative;margin-top:-92px;padding-bottom:44px}
+  .hero h1{font-size:clamp(40px,11.4vw,76px)}
+  .hero .lede{margin-top:16px;font-size:17.5px;color:#d5cdcb;max-width:30em}
+  .hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .plaque{position:absolute;left:var(--gutter);top:16px;z-index:2;font-size:13px;line-height:1.3;background:rgba(21,20,22,.62);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 12px;text-decoration:none}
+  .plaque b{display:block;font:400 17px/1.2 var(--display)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;padding:0;list-style:none;font-size:14.5px;color:var(--muted)}
+  .facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--oak);margin-right:9px;vertical-align:middle}
+
+  section{padding:56px 0}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+  .head h2{font-size:clamp(32px,8vw,52px)}
+  .head p{color:var(--muted);margin-top:8px;max-width:34em}
+
+  /* the runway: big pieces, each standing on its oak pedestal */
+  .runway{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--gutter) 18px;margin:0 calc(var(--gutter)*-1);scrollbar-width:none}
+  .runway::-webkit-scrollbar{display:none}
+  .piece{flex:0 0 76%;max-width:340px;scroll-snap-align:center;text-decoration:none;display:block}
+  .piece figure{margin:0;position:relative}
+  .piece img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px 3px 0 0}
+  .plinth{height:14px;margin:0 9%;background:linear-gradient(180deg,#caa077,var(--oak) 45%,var(--oak-dk));border-radius:0 0 2px 2px}
+  .plinth+.plinth{height:7px;margin:0 3%;background:linear-gradient(180deg,var(--oak),var(--oak-dk))}
+  .piece h3{font-size:25px;margin-top:16px}
+  .piece p{color:var(--muted);margin-top:3px}
+  .run-nav{display:none;gap:8px}
+  .run-nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid #5b5358;background:transparent;cursor:pointer;font-size:19px;line-height:1}
+  .run-nav button:hover{border-color:var(--cream)}
+
+  /* shop */
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px var(--gutter) 6px;margin:0 calc(var(--gutter)*-1) 8px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-size:14.5px;font-weight:500;cursor:pointer;white-space:nowrap}
+  .chip[aria-pressed="true"]{background:var(--cream);border-color:var(--cream);color:#1b1719}
+  .shopbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 16px;font-size:14.5px;color:var(--muted)}
+  .shopbar select{background:var(--curtain);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14.5px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+  .card{text-decoration:none;display:block;position:relative}
+  .card img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px;background:var(--curtain)}
+  .card h3{font:500 15.5px/1.3 var(--text);letter-spacing:0;margin-top:10px}
+  .card p{font-size:15px;color:var(--muted);margin-top:2px}
+  .card .tag{position:absolute;left:8px;top:8px;font-size:12px;font-weight:600;background:rgba(21,20,22,.78);border-radius:999px;padding:4px 10px}
+  .card.out img{opacity:.45}
+  .more{display:flex;justify-content:center;margin-top:30px}
+
+  /* flower dates */
+  .dates{background:var(--curtain);border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
+  .dates-grid{display:grid;gap:30px}
+  .dates h2{font-size:clamp(32px,8vw,52px)}
+  .dates .lede{color:#d5cdcb;margin-top:12px;max-width:30em}
+  .sms{margin-top:22px;max-width:330px;background:#2d2a2e;border-radius:18px 18px 18px 4px;padding:13px 16px;font-size:15px;line-height:1.45}
+  .sms small{display:block;color:var(--muted);font-size:12.5px;margin-bottom:4px}
+  .sms.me{margin:10px 0 0 60px;background:var(--wrap);color:#24141b;border-radius:18px 18px 4px 18px;max-width:150px}
+  .form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  label{display:grid;gap:6px;font-size:14px;font-weight:500;color:#cfc7c6}
+  input,select,textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:#1a181b;font-size:16px}
+  textarea{min-height:92px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--wrap)}
+  input[type=date]{color-scheme:dark}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .note{font-size:13px;color:var(--muted);line-height:1.45}
+  .ok{background:#20281f;border:1px solid #3f5a3c;color:#cfe6c9;border-radius:10px;padding:12px 14px;font-size:14.5px}
+  .err{color:#ffb4a8;font-size:14.5px}
+
+  /* how it works: a real sequence, so it is numbered */
+  .steps{display:grid;gap:22px;counter-reset:s;padding:0;margin:0;list-style:none}
+  .steps li{counter-increment:s;padding-top:16px;border-top:1px solid var(--line)}
+  .steps li::before{content:counter(s);font:400 30px/1 var(--display);color:var(--oak)}
+  .steps h3{font:600 17px/1.3 var(--text);letter-spacing:0;margin-top:8px}
+  .steps p{color:var(--muted);margin-top:4px;font-size:15px}
+
+  .custom{display:grid;gap:24px;align-items:center}
+  .custom img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+  .custom h2{font-size:clamp(32px,8vw,52px)}
+  .custom p{color:#d5cdcb;margin-top:12px;max-width:30em}
+  .custom .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:40px 0 110px;font-size:15px;color:var(--muted)}
+  .foot{display:grid;gap:26px}
+  .foot b{display:block;color:var(--cream);font-weight:600;margin-bottom:6px}
+  .foot a{text-decoration:none;display:block;padding:3px 0}
+  .foot a:hover{color:var(--cream)}
+
+  /* product view */
+  .sheet{position:fixed;inset:0;z-index:50;background:var(--wall);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .sheet-top{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 var(--gutter);background:rgba(21,20,22,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .back{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:6px 14px 6px 10px;border-radius:999px;border:1.5px solid #5b5358;background:transparent;font-weight:500;font-size:15px;cursor:pointer}
+  .p-photo{position:relative}
+  .p-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;max-height:78vh}
+  .p-body{padding:22px var(--gutter) 130px;max-width:560px;margin:0 auto}
+  .p-body h1{font-size:clamp(34px,9vw,50px)}
+  .p-price{font-size:21px;margin-top:8px}
+  .p-price small{font-size:13.5px;color:var(--muted);margin-left:8px}
+  .p-sec{margin-top:26px;display:grid;gap:14px}
+  .p-sec>b{font-size:14px;font-weight:600;color:#cfc7c6}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .seg button,.sizes button{min-height:52px;border-radius:12px;border:1.5px solid var(--line);background:transparent;font-weight:600;font-size:15.5px;cursor:pointer;padding:8px 10px;line-height:1.25}
+  .seg button small,.sizes button small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+  .seg button[aria-pressed="true"],.sizes button[aria-pressed="true"]{border-color:var(--wrap);background:rgba(246,201,214,.1)}
+  .sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .count{font-size:12.5px;color:var(--muted);text-align:right;margin-top:-8px}
+  .buybar{position:fixed;left:0;right:0;bottom:0;z-index:4;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:rgba(21,20,22,.95);border-top:1px solid var(--line)}
+  .buybar .btn{width:100%;max-width:520px;margin:0 auto;display:flex}
+
+  /* bag */
+  .scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6)}
+  .bag{position:fixed;right:0;top:0;bottom:0;z-index:61;width:min(440px,100%);background:var(--curtain);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+  .bag-top{display:flex;align-items:center;justify-content:space-between;padding:18px var(--gutter);border-bottom:1px solid var(--line)}
+  .bag-top h2{font-size:28px}
+  .x{width:42px;height:42px;border-radius:50%;border:1.5px solid #5b5358;background:transparent;font-size:20px;cursor:pointer;line-height:1}
+  .bag-list{flex:1;overflow-y:auto;padding:6px var(--gutter)}
+  .bag-item{display:grid;grid-template-columns:78px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .bag-item img{width:78px;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+  .bag-item h3{font:600 16px/1.3 var(--text);letter-spacing:0}
+  .bag-item p{font-size:13.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+  .bag-item button{background:none;border:0;color:var(--muted);text-decoration:underline;font-size:13.5px;cursor:pointer;padding:6px 0;margin-top:2px}
+  .bag-foot{padding:18px var(--gutter) calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:12px}
+  .bag-total{display:flex;justify-content:space-between;align-items:baseline;font-size:16px}
+  .bag-total b{font:400 30px/1 var(--display)}
+  .empty{padding:40px 0;color:var(--muted);text-align:center}
+
+  @media (min-width:720px){
+    :root{--gutter:32px}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 20px}
+    .piece{flex-basis:300px}
+    .steps{grid-template-columns:repeat(4,1fr)}
+    .foot{grid-template-columns:1.3fr 1fr 1fr}
+  }
+  @media (min-width:1000px){
+    :root{--gutter:40px}
+    .nav{display:flex}
+    .top .wrap{height:76px}
+    section{padding:84px 0}
+    .hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center;min-height:calc(100vh - 150px);padding-top:28px;padding-bottom:28px}
+    .hero-photo{order:2;aspect-ratio:3/4;max-height:calc(100vh - 170px);width:auto;justify-self:end;height:100%;-webkit-mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 62%,transparent 100%)}
+    .hero-photo::after{display:none}
+    .hero-copy{margin-top:0;padding-bottom:0}
+    .hero h1{font-size:clamp(56px,5.6vw,88px)}
+    .plaque{left:auto;right:6%;top:auto;bottom:9%}
+    .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 24px}
+    .run-nav{display:flex}
+    .dates-grid{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+    .custom{grid-template-columns:.8fr 1.2fr;gap:64px}
+    .sheet-in{display:grid;grid-template-columns:1fr 1fr;max-width:1240px;margin:0 auto}
+    .p-photo{position:sticky;top:58px;align-self:start;padding:24px 0 24px 40px}
+    .p-photo img{max-height:calc(100vh - 110px);border-radius:3px}
+    .p-body{padding:40px 40px 60px;margin:0}
+    .buybar{position:static;padding:0;border:0;background:none;margin-top:28px}
+    footer{padding-bottom:50px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="preview">Design preview for Cvetteo Flowers. To order today, use <a href="https://www.cvetteoflowers.com/">cvetteoflowers.com</a>.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Cvetteo</b><span>Naperville flower studio</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#gestures">Grand gestures</a>
+      <a href="#shop">All bouquets</a>
+      <a href="#dates">Flower dates</a>
+      <a href="#custom">Custom</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <button class="bagbtn" id="bagBtn" type="button" aria-label="Open your bag">Bag <i id="bagCount">0</i></button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-photo">
+        <img id="heroImg" alt="" fetchpriority="high">
+        <a class="plaque" id="heroPlaque" href="#"></a>
+      </div>
+      <div class="hero-copy">
+        <h1>Luxury flowers, delivered the same day.</h1>
+        <p class="lede">A Naperville flower studio since 2022. Signature bouquets and custom work for every occasion.</p>
+        <div class="acts">
+          <a class="btn btn-wrap" href="#shop">Shop bouquets</a>
+          <a class="btn btn-line" href="#custom">Order a custom bouquet</a>
+        </div>
+        <ul class="facts">
+          <li>Same-day delivery</li>
+          <li>Free pickup in Naperville</li>
+          <li>Your message on the card</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="gestures">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2>Grand gestures</h2>
+          <p>For the days when a dozen roses will not do.</p>
+        </div>
+        <div class="run-nav" aria-hidden="true"><button type="button" id="runPrev" tabindex="-1">&larr;</button><button type="button" id="runNext" tabindex="-1">&rarr;</button></div>
+      </div>
+      <div class="runway" id="runway"></div>
+    </div>
+  </section>
+
+  <section id="shop" style="padding-top:20px">
+    <div class="wrap">
+      <div class="head"><div><h2>All bouquets</h2></div></div>
+      <div class="chips" id="chips" role="group" aria-label="Filter bouquets"></div>
+      <div class="shopbar">
+        <span id="shopCount" aria-live="polite"></span>
+        <label style="display:block"><span class="sr" hidden>Sort</span>
+          <select id="sort" aria-label="Sort bouquets">
+            <option value="f">Featured</option>
+            <option value="lo">Price: low to high</option>
+            <option value="hi">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="more"><button class="btn btn-line" id="moreBtn" type="button">Show more bouquets</button></div>
+    </div>
+  </section>
+
+  <section class="dates" id="dates">
+    <div class="wrap dates-grid">
+      <div>
+        <h2>Flower dates</h2>
+        <p class="lede">Tell us the dates that matter: her birthday, your anniversary, or the same day every month. We text you a few days before, and your bouquet is ready when you are.</p>
+        <div class="sms"><small>Cvetteo, 3 days before</small>Hi Alex! Anna's birthday is Friday. Same bouquet as last year, or something new? Reply 1 or 2.</div>
+        <div class="sms me">1 👍</div>
+      </div>
+      <form class="form" id="dateForm" novalidate>
+        <label>Your name<input id="dName" autocomplete="name"></label>
+        <label>Mobile number<input id="dPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(630) 555-0123"></label>
+        <div class="two">
+          <label>Occasion
+            <select id="dOcc"><option>Birthday</option><option>Anniversary</option><option>Every month</option><option>Other</option></select>
+          </label>
+          <label>Date<input id="dDate" type="date"></label>
+        </div>
+        <p class="err" id="dErr" role="alert" hidden></p>
+        <button class="btn btn-wrap" type="submit">Remind me</button>
+        <p class="note">Preview: reminders are not switched on yet, so nothing is saved or sent from this page.</p>
+        <p class="ok" id="dOk" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><div><h2>How ordering works</h2></div></div>
+      <ol class="steps">
+        <li><h3>Pick a bouquet</h3><p>Every price is on the page. No surprises.</p></li>
+        <li><h3>Choose the day</h3><p>Same-day delivery, or free pickup at the studio.</p></li>
+        <li><h3>Write the card</h3><p>We print your message and tuck it in.</p></li>
+        <li><h3>Pay securely</h3><p>Card, Apple Pay or Google Pay, checked with your bank.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="custom" style="padding-top:20px">
+    <div class="wrap custom">
+      <img id="customImg" alt="" loading="lazy">
+      <div>
+        <h2>Something made just for them</h2>
+        <p>Custom bouquets for every occasion. Send a photo, a color or just a budget, and we will build it from what is freshest that day.</p>
+        <div class="acts">
+          <a class="btn btn-wrap" href="https://www.instagram.com/cvetteoflowers.chicago/" target="_blank" rel="noopener">Message us on Instagram</a>
+          <a class="btn btn-line" href="tel:+13124982759">Call Viktoriia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="visit">
+  <div class="wrap foot">
+    <div>
+      <b>Cvetteo Flowers</b>
+      <a href="https://maps.google.com/?q=1320+Illinois+Rte+59+Suite+118+Naperville+IL" target="_blank" rel="noopener">1320 Illinois Rte 59, Suite 118<br>Naperville, IL 60564</a>
+      <p style="margin-top:10px">Flower delivery in Illinois. Pickup at the studio is free.</p>
+    </div>
+    <div>
+      <b>Talk to us</b>
+      <a href="tel:+13124982759">312-498-2759, Viktoriia</a>
+      <a href="tel:+16307034416">630-703-4416, Mariya</a>
+      <a href="mailto:cvetteoflowers@gmail.com">cvetteoflowers@gmail.com</a>
+    </div>
+    <div>
+      <b>Follow</b>
+      <a href="https://www.instagram.com/cvetteoflowers.chicago/" target="_blank" rel="noopener">Instagram @cvetteoflowers.chicago</a>
+    </div>
+  </div>
+</footer>
+
+<!-- product view -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pName" hidden>
+  <div class="sheet-top">
+    <button class="back" type="button" id="pBack">&larr; Bouquets</button>
+    <button class="bagbtn" type="button" id="bagBtn2" aria-label="Open your bag">Bag <i id="bagCount2">0</i></button>
+  </div>
+  <div class="sheet-in">
+    <div class="p-photo"><img id="pImg" alt=""></div>
+    <form class="p-body" id="pForm" novalidate>
+      <h1 id="pName" tabindex="-1"></h1>
+      <p class="p-price"><span id="pPrice"></span><small>plus sales tax</small></p>
+
+      <div class="p-sec" id="pSizeSec" hidden><b>Size</b><div class="sizes" id="pSizes"></div></div>
+
+      <div class="p-sec">
+        <b>How would you like it?</b>
+        <div class="seg" id="pMethod">
+          <button type="button" data-m="delivery" aria-pressed="true">Delivery<small>Same-day available</small></button>
+          <button type="button" data-m="pickup" aria-pressed="false">Pickup<small>Free, Naperville studio</small></button>
+        </div>
+        <label><span id="pDateLabel">Delivery date</span><input id="pDate" type="date"></label>
+      </div>
+
+      <div class="p-sec" id="pRecSec">
+        <b>Who is it for?</b>
+        <div class="two">
+          <label>Recipient's name<input id="pRec" autocomplete="off"></label>
+          <label>Their phone<input id="pRecPhone" type="tel" inputmode="tel" autocomplete="off"></label>
+        </div>
+        <label>Delivery address<input id="pAddr" autocomplete="off" placeholder="Street, city, ZIP"></label>
+      </div>
+
+      <div class="p-sec">
+        <b>Card message <span class="muted" style="font-weight:400">(free, optional)</span></b>
+        <textarea id="pCard" maxlength="200" placeholder="Happy birthday, my love"></textarea>
+        <div class="count"><span id="pCardN">0</span>/200</div>
+      </div>
+
+      <p class="err" id="pErr" role="alert" hidden></p>
+      <div class="buybar"><button class="btn btn-wrap" type="submit" id="pAdd"></button></div>
+    </form>
+  </div>
+</div>
+
+<!-- bag -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="bag" id="bag" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+  <div class="bag-top"><h2 id="bagTitle" tabindex="-1">Your bag</h2><button class="x" type="button" id="bagClose" aria-label="Close bag">&times;</button></div>
+  <div class="bag-list" id="bagList"></div>
+  <div class="bag-foot" id="bagFoot">
+    <div class="bag-total"><span>Subtotal <span class="muted">(tax added at payment)</span></span><b id="bagSum"></b></div>
+    <button class="btn btn-wrap" type="button" id="payBtn">Continue to secure payment</button>
+    <p class="ok" id="payNote" role="status" hidden>This is a design preview, so payment stops here. On the live site this button opens card payment with bank verification (3D Secure), Apple Pay and Google Pay.</p>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var P = [{"s":"purple-hearts","n":"Purple Hearts","i":"00b29b7392be48d4ac49baf8b83be1cf.jpeg","c":[],"p":155},{"s":"purple-sunset","n":"Purple Sunset","i":"e18506a242a94e29b4abcc0175490563.jpeg","c":[],"p":120},{"s":"florence","n":"Florence","i":"a56951a05588485890fc7ed3c9581438.jpeg","c":[],"p":415},{"s":"paris","n":"Paris","i":"51b7ae6db8f14c989124bdcee10e2885.jpeg","c":[],"p":490},{"s":"my-darling","n":"My Darling","i":"ab2421a8909e4d429361ac5b278bac1b.jpeg","c":[],"p":149},{"s":"basket-with-hydrangea-1","n":"Basket with Hydrangea","i":"57389b56343e424db5f938bda7b70b3f.jpeg","c":["baskets"],"p":350},{"s":"the-romantic","n":"The Romantic","i":"05fe07bbfbd749d99b0eef280d7bf24e.jpeg","c":[],"p":347},{"s":"muse","n":"Muse","i":"62087cb9a62946ba9acfe20e0096a87c.jpeg","c":[],"p":139},{"s":"50-st-tulips","n":"50 Tulips","i":"b25cff41b66b417d968a3f76dd56f7e7.jpeg","c":["tulips"],"p":150},{"s":"100-sweet-pink-roses","n":"100 Sweet Pink Roses","i":"1d655836eca549bd8eeedd40dbbad88b.jpeg","c":["roses"],"p":490},{"s":"parisian-kiss","n":"Parisian Kiss","i":"ad69c16ee44d496ab38b1131e9616168.jpeg","c":[],"p":345},{"s":"la-vie-en-rose","n":"La Vie en Rose","i":"eacf3faa02fc43a7b2583900c2a0a36b.jpeg","c":[],"p":455},{"s":"100-double-tulips","n":"100 Double Tulips","i":"1e8889e6fa0c41b9aa08eda704c22eca.jpeg","c":["tulips"],"p":330},{"s":"50-double-tulips","n":"50 Double Tulips","i":"c926070aab1a4e7c9b3a94143b95f3ef.jpeg","c":["tulips"],"p":165},{"s":"morning-in-paris","n":"Morning in Paris","i":"0378bbe568054bc8be077702052508db.jpeg","c":[],"p":225},{"s":"cloud","n":"Cloud","i":"c0f32d16524b4b5eaaa7b00781421d6d.jpeg","c":[],"p":170},{"s":"whispering-petals","n":"Whispering Petals","i":"8029b4a24db140afad645eadf00300cb.jpeg","c":[],"p":175},{"s":"red-bloom","n":"Red Bloom","i":"f9d9f1bb5f8d4e73a38f92a9da21f61f.jpeg","c":[],"p":149},{"s":"moon-blossom","n":"Moon Blossom","i":"e8a836ea1ac741a5aff149e57fa2b16b.jpeg","c":[],"p":140},{"s":"love","n":"Love","i":"7769ab945c5643898279808c166d37af.jpeg","c":[],"p":205},{"s":"pink-promise","n":"Pink Promise","i":"fd46dd42a4ac402ab924b5a7c637d8ef.jpeg","c":[],"p":170},{"s":"peach-dream","n":"Peach Dream","i":"29aadd97545d474fbd1e6900ac92c49b.jpeg","c":[],"p":165},{"s":"pink-dream","n":"Pink Dream","i":"6c736b5aa47f4dd6a04c4322960579ac.jpeg","c":[],"p":90},{"s":"white-dream","n":"White Dream","i":"7052ffa1f6024854b0dfac1223d93664.jpeg","c":[],"p":110},{"s":"autumn-bouquet","n":"Autumn Bouquet","i":"157d653ef1fb423caff4f9f0cb665fd6.jpeg","c":[],"p":290},{"s":"autumn","n":"Autumn Basket","i":"8903f3868bbf411c86c59f81a412f37b.jpeg","c":["baskets"],"p":355},{"s":"50-garden-roses","n":"50 Garden Roses","i":"cd186f012efe40b78d473efa9934a1dd.jpeg","c":["roses"],"p":250},{"s":"willow","n":"Willow","i":"7fb5ea7247364348ba0fc75c4d5f501d.jpeg","c":[],"p":175},{"s":"cloud-nine","n":"Cloud Nine","i":"4f3f1e8f34d24e5ba4367c70459621a0.jpeg","c":[],"p":220},{"s":"first-kiss","n":"First Kiss","i":"6ce59b509dee4fa48c6eec8bf6b5c38d.jpeg","c":[],"p":215},{"s":"100-pink-and-red-roses","n":"100 Pink and Red Roses","i":"afb4950bf7a543f28f52753b6b6b3ae3.png","c":["roses"],"p":490},{"s":"100-white-and-red-roses","n":"100 White and Red Roses","i":"685aab28662e4f0eb621e1087ae2a632.jpeg","c":["roses"],"p":490},{"s":"100-red-roses","n":"100 Red Roses","i":"e9d74cbbb2904c05baa2a0cdbf509dda.jpeg","c":["roses"],"p":490},{"s":"limoncello","n":"Limoncello","i":"981bc06e2bcb461a9ceb3711817e083f.jpeg","c":[],"p":165},{"s":"a-sun-kiss","n":"A Sun Kiss","i":"5c96cd0b48d340a0b7328546d2ea4902.jpeg","c":[],"p":345},{"s":"fresh-tulips-50-stems","n":"Fresh Tulips, 50 Stems","i":"2a93c01799d24c748453927fe3505676.jpeg","c":["tulips"],"p":165},{"s":"daisies-in-a-basket","n":"Daisies in a Basket","i":"132253e37b0f4ce3b28b141ab11d6b7c.jpeg","c":["baskets"],"p":80},{"s":"melissa-1","n":"Gloria","i":"3347dd3cf00c4c439ae783a83661e427.jpeg","c":[],"p":235},{"s":"luxe","n":"Luxe","i":"b5ef48748b2d453caafee9cb7d9d6b07.jpeg","c":[],"p":535},{"s":"desire","n":"Desire","i":"9d9ff515864c4e3ea209ae0e7a1bf2b2.jpeg","c":[],"p":125},{"s":"luma-1","n":"Luma","i":"c3e047df7faf47f09207a0804663fd60.jpeg","c":[],"p":155},{"s":"aurora","n":"Aurora","i":"d4b53cc29ffa4c5387d53774922b024b.jpeg","c":[],"p":195},{"s":"velvet-blush","n":"Velvet Blush","i":"4ac357cc96ab421d823dd26a5c400adc.jpeg","c":[],"p":140},{"s":"cloud-of-daisies","n":"Cloud of Daisies","i":"e2389fc684cf43f892d4fce0081cd924.jpeg","c":[],"p":170},{"s":"peach-sunset","n":"Peach Sunset","i":"e9e38337fc274a02a4ff285d492e0751.jpeg","c":[],"p":220},{"s":"the-soft-bloom","n":"The Soft Bloom","i":"1c31895edda446159d6c279afc649188.jpeg","c":[],"p":550},{"s":"petal-no-5","n":"Petal No. 5","i":"295a1de669504335a3de3ca233edab4e.jpeg","c":[],"p":255},{"s":"blush-edit","n":"Blush Edit","i":"d4cc536d1dd147cc9172c5c7348c06cb.jpeg","c":[],"p":195},{"s":"hello-kitty","n":"Hello Kitty","i":"dfb769e64f814000a406bd25824ab3f8.jpeg","c":[],"p":335},{"s":"majesty","n":"Majesty","i":"317da98cd0b2400d950335c1472dd8f5.jpeg","c":[],"p":450},{"s":"prestige","n":"Prestige","i":"abbfda8d48334b84a64e062080f6cebe.jpeg","c":[],"p":450},{"s":"imperial","n":"Imperial","i":"e9abe3a0f55e446f8b651f1ee94c4e9a.jpeg","c":[],"p":1350},{"s":"cvetteo","n":"Cvetteo","i":"c62bd8334e21420abe80dcb549d1e5c3.jpeg","c":[],"p":490},{"s":"almost-yours","n":"Almost Yours","i":"95321b759d094b27bb0f9e1b8edbf3f3.jpeg","c":[],"p":425},{"s":"garden-roses","n":"Garden Roses","i":"edabd9574af6432e97e09e82d6c81de4.jpeg","c":["roses"],"v":[["25 stems",150],["50 stems",250]]},{"s":"lover-s-mood","n":"Lover's Mood","i":"fc663efe708f49fe876e2f7cfed66016.jpeg","c":[],"p":215},{"s":"100-red-roses-in-a-basket","n":"100 Red Roses in a Basket","i":"3996d9a67b41495e94fad43ae850f7ad.jpeg","c":["roses","baskets"],"p":550},{"s":"royal-amour","n":"Royal Amour","i":"b3bbbfeb960a4ee6b1978dbaf2e24b9f.png","c":[],"p":225},{"s":"red-roses-in-our-exclusive-signature-design","n":"Red Roses, Signature Design","i":"a55d7b5f43574af89780d244d4afe91b.png","c":["roses"],"v":[["25 stems",145],["50 stems",270]]},{"s":"signature-love","n":"Signature Love","i":"a0e2689e44c6486b98b302ad4106d89f.png","c":[],"p":250},{"s":"royal-valentine","n":"Royal Valentine","i":"e635ce3bdb1c437db4dd028f9e54db71.png","c":[],"p":190},{"s":"red-desire","n":"Red Desire","i":"e1e4ba6383de46ae9f0ce6c14f2d1fa4.png","c":[],"p":295},{"s":"coconut-dream","n":"Coconut Dream","i":"57004796fce649d9951f46eaf50eec58.png","c":[],"p":245},{"s":"pink-promise-1","n":"Sweet Embrace","i":"dead3927f8c842de9ef7503bfffcfdc1.png","c":[],"p":135},{"s":"passion-bloom","n":"Passion Bloom","i":"ea91bc61add54f118c4966144a335792.png","c":[],"p":555},{"s":"white-roses","n":"White Roses","i":"74480880996f4c5c96058524c4f906d4.jpeg","c":["roses"],"v":[["12 stems",65],["24 stems",120],["25 stems",125],["30 stems",150],["35 stems",175],["50 stems",250],["70 stems",350],["100 stems",500]]},{"s":"red-roses","n":"Red Roses","i":"37e901880406486f8d8b20e7b43e0f48.jpeg","c":["roses"],"v":[["12 stems",65],["24 stems",120],["25 stems",125],["30 stems",150],["35 stems",175],["50 stems",250],["70 stems",350],["100 stems",500]]},{"s":"my-love","n":"My Love","i":"048abfaf6cc24ef89ce5d3ba3b9f6efc.png","c":[],"p":445},{"s":"ember","n":"Forever Yours","i":"ca11da7ff8bc4f948f7f95aacae32bfc.png","c":[],"p":255},{"s":"xxxl-basket","n":"XXXL Basket","i":"cf6effbd4033471f9d5437df2a8b00b9.png","c":["baskets"],"p":880},{"s":"starry-sky","n":"Starry Sky","i":"272ee1375cc140ae80d8afb26e3c6757.png","c":[],"p":280},{"s":"magic-moment","n":"Magic Moment","i":"30bb234d116242b8903b58bce86c9aa9.png","c":[],"p":350},{"s":"basket-with-hydrangea","n":"Basket with Hydrangea","i":"775eafb0913e4681a4e55fbc882f5774.png","c":["baskets"],"p":350},{"s":"winter","n":"Winter","i":"1608a3bb2b4548d2942bfbfb8aa24af5.jpeg","c":["winter"],"p":90},{"s":"snow","n":"Snow","i":"099caa2754244d8abe86670e8bfe082f.jpeg","c":["winter"],"p":120},{"s":"the-grinch","n":"The Grinch","i":"be3bb7ca12c2410dae29e2314fcf8411.jpeg","c":["winter"],"p":160},{"s":"christmas-time","n":"Christmas Time","i":"dc1b25ab29c046c39ce874373451814d.jpeg","c":["winter"],"p":155},{"s":"evergreen-forest","n":"Evergreen Forest","i":"b95601129fff40f9aa87bb82ad2fd3f2.jpeg","c":["winter"],"p":225},{"s":"teddy-bear","n":"Teddy Bear","i":"b50e19923f68420f9c1e6f9c1269bcc8.png","c":["gifts"],"v":[["Small",55],["Medium",90],["Large",155]]},{"s":"cvetteo-candle-1","n":"Cvetteo Candle","i":"66606a09f1844f3f881a25e972abc1e7.png","c":["gifts"],"p":19.99},{"s":"apple-cider","n":"Apple Cider","i":"07a9673afa2948269f6ed2aafa75e6f7.jpeg","c":[],"o":1,"p":0}];
+  var RUN = ["la-vie-en-rose", "florence", "100-red-roses", "passion-bloom", "luxe", "xxxl-basket", "majesty", "imperial"];
+  var HERO = "paris";
+  var CUSTOM = "almost-yours";
+  var BY = {}; P.forEach(function(p){ BY[p.s] = p; });
+
+  function $(id){ return document.getElementById(id); }
+  function img(p, w, h){ var d = p.i.lastIndexOf('.'); return 'https://static.wixstatic.com/media/f8f9be_' + p.i.slice(0, d) + '~mv2' + p.i.slice(d) + '/v1/fill/w_' + w + ',h_' + h + ',al_c,q_85,enc_auto/cvetteo.jpg'; }
+  function money(n){ return '$' + Number(n).toLocaleString('en-US', {maximumFractionDigits: 2}); }
+  function priceText(p){ return p.o ? 'Sold out' : (p.v ? 'From ' + money(p.v[0][1]) : money(p.p)); }
+  function minPrice(p){ return p.v ? p.v[0][1] : p.p; }
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function today(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function niceDate(s){ var m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (!m) return s; return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}); }
+
+  // hero + custom photo
+  var hp = BY[HERO];
+  $('heroImg').src = img(hp, 1100, 1375); $('heroImg').alt = hp.n + ' bouquet by Cvetteo';
+  $('heroPlaque').href = '#b=' + hp.s; $('heroPlaque').innerHTML = ''; $('heroPlaque').appendChild(el('b', '', hp.n)); $('heroPlaque').appendChild(document.createTextNode(priceText(hp)));
+  $('customImg').src = img(BY[CUSTOM], 800, 1000); $('customImg').alt = 'A custom Cvetteo bouquet';
+
+  // runway
+  RUN.forEach(function(s){
+    var p = BY[s]; if (!p) return;
+    var a = el('a', 'piece'); a.href = '#b=' + p.s;
+    var f = el('figure'); var im = el('img'); im.src = img(p, 680, 907); im.alt = p.n + ' bouquet'; im.loading = 'lazy'; im.width = 680; im.height = 907;
+    f.appendChild(im); a.appendChild(f); a.appendChild(el('div', 'plinth')); a.appendChild(el('div', 'plinth'));
+    a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p)));
+    $('runway').appendChild(a);
+  });
+  function runBy(dir){ var r = $('runway'); r.scrollBy({left: dir * 320, behavior: 'smooth'}); }
+  $('runPrev').addEventListener('click', function(){ runBy(-1); });
+  $('runNext').addEventListener('click', function(){ runBy(1); });
+
+  // shop
+  var FILTERS = [
+    ['all', 'All', function(){ return true; }],
+    ['u150', 'Under $150', function(p){ return minPrice(p) < 150; }],
+    ['150', '$150 to $300', function(p){ return minPrice(p) >= 150 && minPrice(p) < 300; }],
+    ['300', '$300 to $500', function(p){ return minPrice(p) >= 300 && minPrice(p) < 500; }],
+    ['500', '$500 and up', function(p){ return minPrice(p) >= 500; }],
+    ['roses', 'Roses', function(p){ return p.c.indexOf('roses') > -1; }],
+    ['tulips', 'Tulips', function(p){ return p.c.indexOf('tulips') > -1; }],
+    ['baskets', 'Baskets', function(p){ return p.c.indexOf('baskets') > -1; }],
+    ['winter', 'Winter', function(p){ return p.c.indexOf('winter') > -1; }],
+    ['gifts', 'Gifts', function(p){ return p.c.indexOf('gifts') > -1; }]
+  ];
+  var filter = 'all', shown = 12, STEP = 12;
+  FILTERS.forEach(function(f){
+    var b = el('button', 'chip', f[1]); b.type = 'button'; b.dataset.f = f[0]; b.setAttribute('aria-pressed', f[0] === 'all' ? 'true' : 'false');
+    $('chips').appendChild(b);
+  });
+  $('chips').addEventListener('click', function(e){
+    var b = e.target.closest('.chip'); if (!b) return;
+    filter = b.dataset.f; shown = STEP;
+    [].forEach.call($('chips').children, function(c){ c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+    renderGrid();
+  });
+  $('sort').addEventListener('change', renderGrid);
+  $('moreBtn').addEventListener('click', function(){ shown += STEP; renderGrid(); });
+  function renderGrid(){
+    var fn = FILTERS.filter(function(f){ return f[0] === filter; })[0][2];
+    var list = P.filter(fn), s = $('sort').value;
+    if (s === 'lo') list = list.slice().sort(function(a, b){ return minPrice(a) - minPrice(b); });
+    if (s === 'hi') list = list.slice().sort(function(a, b){ return minPrice(b) - minPrice(a); });
+    if (s !== 'f') list = list.filter(function(p){ return !p.o; }).concat(list.filter(function(p){ return p.o; }));
+    var g = $('grid'); g.textContent = '';
+    list.slice(0, shown).forEach(function(p){
+      var a = el('a', 'card' + (p.o ? ' out' : '')); a.href = '#b=' + p.s;
+      var im = el('img'); im.loading = 'lazy'; im.width = 480; im.height = 640; im.alt = p.n + ' bouquet';
+      im.src = img(p, 480, 640); im.srcset = img(p, 480, 640) + ' 480w, ' + img(p, 720, 960) + ' 720w'; im.sizes = '(min-width:1000px) 280px, (min-width:720px) 31vw, 46vw';
+      a.appendChild(im); if (p.o) a.appendChild(el('span', 'tag', 'Sold out'));
+      a.appendChild(el('h3', '', p.n)); a.appendChild(el('p', '', priceText(p)));
+      g.appendChild(a);
+    });
+    $('shopCount').textContent = list.length + ' to choose from';
+    $('moreBtn').parentNode.hidden = shown >= list.length;
+  }
+  renderGrid();
+
+  // bag (kept in this browser only)
+  var bag = [];
+  try { bag = JSON.parse(localStorage.getItem('cvetteo_bag') || '[]') || []; } catch (e) { bag = []; }
+  bag = bag.filter(function(b){ return b && BY[b.s]; });
+  function saveBag(){ try { localStorage.setItem('cvetteo_bag', JSON.stringify(bag)); } catch (e) {} }
+  function renderBag(){
+    $('bagCount').textContent = bag.length; $('bagCount2').textContent = bag.length;
+    var l = $('bagList'); l.textContent = '';
+    if (!bag.length){ l.appendChild(el('p', 'empty', 'Your bag is empty. Pick a bouquet to start.')); $('bagFoot').hidden = true; return; }
+    $('bagFoot').hidden = false;
+    var sum = 0;
+    bag.forEach(function(b, i){
+      var p = BY[b.s]; sum += b.price;
+      var row = el('div', 'bag-item'); var im = el('img'); im.src = img(p, 160, 213); im.alt = '';
+      var mid = el('div'); mid.appendChild(el('h3', '', p.n + (b.size ? ', ' + b.size : '')));
+      mid.appendChild(el('p', '', (b.m === 'pickup' ? 'Pickup, ' : 'Delivery, ') + niceDate(b.date) + (b.rec ? ' · for ' + b.rec : '')));
+      if (b.card) mid.appendChild(el('p', '', '“' + b.card + '”'));
+      var rm = el('button', '', 'Remove'); rm.type = 'button'; rm.dataset.i = i; mid.appendChild(rm);
+      row.appendChild(im); row.appendChild(mid); row.appendChild(el('div', '', money(b.price)));
+      l.appendChild(row);
+    });
+    $('bagSum').textContent = money(sum);
+  }
+  $('bagList').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-i]'); if (!b) return;
+    bag.splice(+b.dataset.i, 1); saveBag(); renderBag(); $('payNote').hidden = true;
+  });
+  var lastFocus = null;
+  function openBag(){ lastFocus = document.activeElement; $('payNote').hidden = true; renderBag(); $('scrim').hidden = false; $('bag').hidden = false; $('bagTitle').focus(); }
+  function closeBag(){ $('scrim').hidden = true; $('bag').hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+  $('bagBtn').addEventListener('click', openBag); $('bagBtn2').addEventListener('click', openBag);
+  $('bagClose').addEventListener('click', closeBag); $('scrim').addEventListener('click', closeBag);
+  $('payBtn').addEventListener('click', function(){ $('payNote').hidden = false; });
+  renderBag();
+
+  // product view, driven by the address (#b=slug) so links and the back button work
+  var cur = null, method = 'delivery', size = null, scrollY0 = 0;
+  function setMethod(m){
+    method = m;
+    [].forEach.call($('pMethod').children, function(b){ b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'); });
+    $('pDateLabel').textContent = m === 'pickup' ? 'Pickup date' : 'Delivery date';
+    $('pRecSec').hidden = m === 'pickup';
+  }
+  function curPrice(){ return cur.v ? cur.v[size][1] : cur.p; }
+  function setAdd(){ $('pAdd').textContent = cur.o ? 'Sold out' : 'Add to bag · ' + money(curPrice()); $('pAdd').disabled = !!cur.o; $('pPrice').textContent = cur.o ? 'Sold out' : money(curPrice()); }
+  function openProduct(p){
+    var wasOpen = !$('sheet').hidden;
+    cur = p; size = p.v ? 0 : null;
+    $('pImg').src = img(p, 1100, 1467); $('pImg').alt = p.n + ' bouquet';
+    $('pName').textContent = p.n;
+    $('pSizeSec').hidden = !p.v; $('pSizes').textContent = '';
+    if (p.v) p.v.forEach(function(v, i){
+      var b = el('button', '', v[0]); b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.appendChild(el('small', '', money(v[1]))); $('pSizes').appendChild(b);
+    });
+    $('pDate').min = today(); if (!$('pDate').value || $('pDate').value < today()) $('pDate').value = today();
+    $('pErr').hidden = true; setMethod(method); setAdd();
+    if (!wasOpen){ scrollY0 = window.scrollY; $('sheet').hidden = false; document.body.style.overflow = 'hidden'; }
+    $('sheet').scrollTop = 0; $('pName').focus({preventScroll: true});
+    document.title = p.n + ' | Cvetteo';
+  }
+  function closeProduct(){
+    if ($('sheet').hidden) return;
+    $('sheet').hidden = true; document.body.style.overflow = ''; if (scrollY0 > 0) window.scrollTo({top: scrollY0, behavior: 'instant'}); cur = null;
+    document.title = 'Cvetteo | Luxury flowers, Naperville';
+  }
+  function route(){
+    var m = location.hash.match(/^#b=([\w-]+)/);
+    if (m && BY[m[1]]) openProduct(BY[m[1]]); else closeProduct();
+  }
+  window.addEventListener('hashchange', route);
+  $('pBack').addEventListener('click', function(){ location.hash = '#shop'; });
+  $('pMethod').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) setMethod(b.dataset.m); });
+  $('pSizes').addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b) return; size = +b.dataset.i;
+    [].forEach.call($('pSizes').children, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); setAdd();
+  });
+  $('pCard').addEventListener('input', function(){ $('pCardN').textContent = this.value.length; });
+  function digits(v){ var d = String(v || '').replace(/\D/g, ''); return d.length === 11 && d.charAt(0) === '1' ? d.slice(1) : d; }
+  $('pForm').addEventListener('submit', function(e){
+    e.preventDefault(); if (!cur || cur.o) return;
+    var err = $('pErr'); err.hidden = true;
+    function fail(t, f){ err.textContent = t; err.hidden = false; f.focus(); }
+    if (!$('pDate').value || $('pDate').value < today()) return fail('Pick a date from today on.', $('pDate'));
+    if (method === 'delivery'){
+      if (!$('pRec').value.trim()) return fail('Add the recipient’s name.', $('pRec'));
+      if (digits($('pRecPhone').value).length !== 10) return fail('Add a 10-digit phone for the recipient, so the driver can reach them.', $('pRecPhone'));
+      if ($('pAddr').value.trim().length < 8) return fail('Add the delivery address.', $('pAddr'));
+    }
+    bag.push({s: cur.s, size: cur.v ? cur.v[size][0] : '', price: curPrice(), m: method, date: $('pDate').value,
+              rec: method === 'delivery' ? $('pRec').value.trim() : '', card: $('pCard').value.trim()});
+    saveBag(); renderBag(); openBag();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    if (!$('bag').hidden) closeBag(); else if (!$('sheet').hidden) location.hash = '#shop';
+  });
+
+  // flower dates (preview only: nothing leaves the page)
+  $('dateForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var err = $('dErr'), ok = $('dOk'); err.hidden = true; ok.hidden = true;
+    if (!$('dName').value.trim()){ err.textContent = 'Add your name.'; err.hidden = false; $('dName').focus(); return; }
+    if (digits($('dPhone').value).length !== 10){ err.textContent = 'Add a 10-digit mobile number.'; err.hidden = false; $('dPhone').focus(); return; }
+    if (!$('dDate').value){ err.textContent = 'Pick the date.'; err.hidden = false; $('dDate').focus(); return; }
+    var occ = $('dOcc').value;
+    ok.textContent = 'On the live site, ' + $('dName').value.trim().split(' ')[0] + ' would get a text 3 days before ' + (occ === 'Every month' ? 'the ' + (+$('dDate').value.slice(8)) + ' of each month' : niceDate($('dDate').value)) + '. Nothing was saved in this preview.';
+    ok.hidden = false;
+  });
+
+  route();
+})();
+</script>
+</body>
+</html>
