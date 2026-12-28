@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "all-time-trees-santa-fe",
+  "template": "c",
+  "state": "TX",
+  "source": "Google Maps: lawn care in Santa Fe, TX",
+  "name": "All Time Trees and Lawn Care",
+  "brand": "All Time Trees and Lawn Care",
+  "tagline": "Tree Removal & Lawn Care",
+  "city": "Santa Fe",
+  "zip": "77517",
+  "area": "Santa Fe, Hitchcock, Dickinson and nearby",
+  "address": "3801 Cark St, Santa Fe, TX 77517",
+  "phone": "832-226-8365",
+  "rating": 5.0,
+  "reviews": 73,
+  "owner": "Taylor",
+  "email": "tmw2142@hotmail.com",
+  "kicker": "Tree work in Santa Fe",
+  "headline": "Big trees down in tight spots, and the mess hauled off.",
+  "sub": "Taylor and his crew take down dead and storm-hit trees, grind stumps and clear overgrown land around Santa Fe.",
+  "services_lede": "Tree removal and land clearing, cleaned up when the job is done.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Dead, rotting and lightning-struck trees taken down safely, even close to the house."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Limbs cut back and trees trimmed after storms and high winds."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump grinding",
+      "title": "Stumps and leveling",
+      "text": "Stumps ground and the ground leveled."
+    },
+    {
+      "key": "mulch",
+      "chip": "Land clearing",
+      "title": "Brush and land clearing",
+      "text": "Overgrown brush, bamboo and wooded areas cleared, and the wood chipped."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Their cleanup was such a great job as well & i have a nice pile of mulch for my garden."
+    },
+    {
+      "text": "They are reliable, honest and operate with integrity."
+    },
+    {
+      "text": "Super fast and did a great job at a great price! They even chipped the wood that was cut and hauled everything away."
+    }
+  ],
+  "about_title": "Taylor runs it",
+  "about": [
+    "All Time Trees and Lawn Care works out of Cark Street in Santa Fe.",
+    "Customers mention clear communication from estimate to finish, careful work near houses and a raked, clean yard."
+  ],
+  "big_number": "73",
+  "big_number_label": "Google reviews, 5.0 average"
+}

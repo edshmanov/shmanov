@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "deer-park-arbor-specialist",
+  "template": "d",
+  "state": "TX",
+  "source": "Google Maps: lawn care in Deer Park, TX",
+  "name": "Deer Park Arbor Specialist",
+  "brand": "Deer Park Arbor Specialist",
+  "tagline": "Tree Service",
+  "city": "Deer Park",
+  "zip": "77536",
+  "area": "Deer Park, Pasadena, La Porte and nearby",
+  "address": "7414 Elbridge Ln, Deer Park, TX 77536",
+  "phone": "281-479-0224",
+  "rating": 4.8,
+  "reviews": 45,
+  "owner": "Mark",
+  "email": "dparbor2001@gmail.com",
+  "kicker": "Tree service in Deer Park",
+  "headline": "When a tree lands on the roof, they come the same day.",
+  "sub": "Mark and his crew trim and remove trees, pull storm-fallen trees off houses and clean up around Deer Park.",
+  "services_lede": "Tree work for storm days and every other day.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree removal",
+      "title": "Tree removal",
+      "text": "Large trees taken down, including ones that need a crane."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Storm cleanup",
+      "title": "Storm damage",
+      "text": "Fallen trees removed from roofs, and the roof tarped before the crew leaves."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming",
+      "text": "Trees trimmed back and shaped over the roofline."
+    },
+    {
+      "key": "sod",
+      "chip": "Sod",
+      "title": "Sod after the job",
+      "text": "Fresh sod laid where trees came out."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They worked all day, secured our roof with tarps from the damage before they left that evening."
+    },
+    {
+      "text": "Mark and his team have done multiple projects on my property with precision and excellence."
+    },
+    {
+      "text": "They went out of their way to remove all debris even cleaning up our neighbors yard."
+    }
+  ],
+  "about_title": "Mark runs it",
+  "about": [
+    "Deer Park Arbor Specialist works out of Elbridge Lane in Deer Park.",
+    "Customers mention fast response after storms, fair prices and crews that work until the job is done."
+  ],
+  "big_number": "45",
+  "big_number_label": "Google reviews, 4.8 average"
+}

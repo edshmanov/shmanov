@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "plm-lawn-maintenance-crosby",
+  "template": "b",
+  "state": "TX",
+  "source": "Google Maps: lawn care in Crosby, TX",
+  "name": "PLM Lawn Maintenance",
+  "brand": "PLM Lawn Maintenance",
+  "tagline": "Lawn Care",
+  "city": "Crosby",
+  "zip": "77532",
+  "area": "Crosby, Huffman and nearby",
+  "address": "909 Sundown Meadow, Crosby, TX 77532",
+  "phone": "713-927-4563",
+  "rating": 5.0,
+  "reviews": 21,
+  "owner": "Edgar",
+  "email": "pulido28.ep@gmail.com",
+  "kicker": "Lawn care in Crosby",
+  "headline": "Overgrown yards turned around, right on time.",
+  "sub": "Edgar and his team mow, trim and clean up lawns around Crosby, from small yards to an acre or more.",
+  "services_lede": "Regular mowing and one-time cleanups for overgrown yards.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Weekly mowing for yards of every size, including acre lots."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard cleanup",
+      "title": "Overgrown yard cleanup",
+      "text": "Tall grass and weeds cut back and the yard tidied up."
+    },
+    {
+      "key": "trim",
+      "chip": "Trimming",
+      "title": "Trimming and edging",
+      "text": "Edges and details done with every visit."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "They arrived on time, were professional, and did a FANTASTIC job for a reasonable price."
+    },
+    {
+      "text": "They totally transformed the look of my yard and it makes my whole house look 20 years younger."
+    },
+    {
+      "text": "Edgar and his team are amazing! They’re always super responsive, and very professional."
+    }
+  ],
+  "about_title": "Edgar runs it",
+  "about": [
+    "PLM Lawn Maintenance works out of Sundown Meadow in Crosby.",
+    "Customers mention quick replies, on-time visits and fair prices."
+  ],
+  "big_number": "21",
+  "big_number_label": "Google reviews, 5.0 average"
+}

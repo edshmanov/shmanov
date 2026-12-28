@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "ebers-landscape-tree-dickinson",
+  "template": "e",
+  "state": "TX",
+  "source": "Google Maps: lawn care in Dickinson, TX",
+  "name": "Eber's Landscape & Tree Service",
+  "brand": "Eber's Landscape & Tree Service",
+  "tagline": "Lawn, Landscape & Tree Service",
+  "city": "Dickinson",
+  "zip": "77539",
+  "area": "Dickinson, League City and nearby",
+  "address": "2919 Landing Edge Ln, Dickinson, TX 77539",
+  "phone": "281-738-0016",
+  "rating": 4.3,
+  "reviews": 18,
+  "owner": "Eber",
+  "email": "eberjeynner.3@gmail.com",
+  "kicker": "Lawn and tree care in Dickinson",
+  "headline": "Quote the same evening, the job done right after.",
+  "sub": "Eber and his crew mow lawns, prune trees and handle yard projects around Dickinson.",
+  "services_lede": "Lawn care, tree pruning and yard projects from one crew.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Regular mowing and yard care, year after year."
+    },
+    {
+      "key": "trees",
+      "chip": "Tree pruning",
+      "title": "Tree pruning",
+      "text": "Overgrown trees pruned back off the roof and windows so grass can grow again."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Yard projects",
+      "title": "Yard projects",
+      "text": "Big properties cleaned up and things moved around."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "I called their number in the early afternoon and Eber was able to come out and give us a quote that very evening."
+    },
+    {
+      "text": "Very reliable, communicative & reasonable prices."
+    },
+    {
+      "text": "Professional workers in lawn care. They have done a great job with my lawn for the past 4 years."
+    }
+  ],
+  "about_title": "Eber runs it",
+  "about": [
+    "Eber's Landscape & Tree Service works out of Landing Edge Lane in Dickinson.",
+    "Customers mention quick quotes, reasonable prices and clean yards after tree work."
+  ],
+  "big_number": "18",
+  "big_number_label": "Google reviews, 4.3 average"
+}

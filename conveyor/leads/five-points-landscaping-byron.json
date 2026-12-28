@@ -1,0 +1,73 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "five-points-landscaping-byron",
+  "template": "b",
+  "state": "GA",
+  "source": "Google Maps: lawn care in Byron, GA",
+  "name": "Five Points Landscaping & Lawn Care",
+  "brand": "Five Points Landscaping",
+  "tagline": "Landscaping & Lawn Care",
+  "city": "Byron",
+  "zip": "31008",
+  "area": "Byron, Warner Robins, Perry and nearby",
+  "address": "365 Ruben Rd, Byron, GA 31008",
+  "phone": "478-352-9664",
+  "rating": 4.7,
+  "reviews": 13,
+  "owner": "Jonah",
+  "email": "5pointslandscaping@gmail.com",
+  "kicker": "Lawn care in Byron",
+  "headline": "Shows up early, asks if you're happy before he leaves.",
+  "sub": "Jonah mows and cleans up yards, trims bushes, lays pine straw and fixes sprinkler leaks around Byron.",
+  "services_lede": "Yard care from someone who checks the work with you.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Lawn care",
+      "title": "Lawn care",
+      "text": "Mowing and yard care on a schedule you can count on."
+    },
+    {
+      "key": "mulch",
+      "chip": "Pine straw",
+      "title": "Beds and pine straw",
+      "text": "Old leaves cleared out of flower beds and fresh pine straw put down."
+    },
+    {
+      "key": "trim",
+      "chip": "Bush trimming",
+      "title": "Bush trimming and cleanup",
+      "text": "Bushes trimmed and the yard cleaned up."
+    },
+    {
+      "key": "irrigation",
+      "chip": "Sprinkler leaks",
+      "title": "Sprinkler repair",
+      "text": "Leaks in the irrigation system found and fixed."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Arrived early for appointment, communicated when to expect him and encouraged feedback and approval of service prior to leaving."
+    },
+    {
+      "text": "Jonah is amazing and my yard looks great! He was very responsive and dependable."
+    },
+    {
+      "text": "Works very hard and loves what he does. He's very fair in pricing."
+    }
+  ],
+  "about_title": "Jonah runs it",
+  "about": [
+    "Five Points Landscaping & Lawn Care works out of Ruben Road in Byron.",
+    "Customers mention early arrivals, clear communication and fair prices."
+  ],
+  "big_number": "13",
+  "big_number_label": "Google reviews, 4.7 average"
+}

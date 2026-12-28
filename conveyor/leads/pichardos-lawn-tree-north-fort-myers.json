@@ -1,0 +1,74 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "pichardos-lawn-tree-north-fort-myers",
+  "template": "b",
+  "state": "FL",
+  "source": "Google Maps: lawn care in North Fort Myers, FL",
+  "name": "Pichardo's Lawn & Tree Care",
+  "brand": "Pichardo's Lawn & Tree Care",
+  "tagline": "Tree Trimming & Landscaping",
+  "city": "North Fort Myers",
+  "zip": "33917",
+  "area": "North Fort Myers, Cape Coral and nearby",
+  "address": "2042 Buddy Ln, North Fort Myers, FL 33917",
+  "phone": "239-834-1640",
+  "rating": 4.9,
+  "reviews": 81,
+  "owner": "Felix",
+  "email": "pichardoslawntreecaellc@aol.com",
+  "kicker": "Tree and palm care in North Fort Myers",
+  "headline": "Palms trimmed right, and the yard left spotless.",
+  "sub": "Felix and his crew trim palms and trees, take down storm-damaged ones, grind stumps and redo beds around North Fort Myers.",
+  "services_lede": "Tree, palm and yard work, with the cleanup included.",
+  "services": [
+    {
+      "key": "trees",
+      "chip": "Tree trimming",
+      "title": "Tree trimming and removal",
+      "text": "Oaks and other trees trimmed back or taken down, including hurricane-damaged ones."
+    },
+    {
+      "key": "trim",
+      "layer": "trees",
+      "chip": "Palm trimming",
+      "title": "Palm trimming",
+      "text": "Coconut, Bismarck and Christmas palms trimmed so they still look like palms."
+    },
+    {
+      "key": "cleanup",
+      "chip": "Stump grinding",
+      "title": "Stumps and cleanup",
+      "text": "Stumps ground, debris chipped and everything hauled away."
+    },
+    {
+      "key": "design",
+      "chip": "Beds and plants",
+      "title": "Beds, rock and planting",
+      "text": "Old mulch swapped for rock, new plants and palms put in."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "It was important to me that my palm trees look like palm trees after being trimmed. I did not want a hurricane cut and they listened!!!"
+    },
+    {
+      "text": "Felix is a go-getter and he backs up what he promises."
+    },
+    {
+      "text": "They had someone at my house the same day to provide a reasonable estimate and then completed the work within a few days as promised."
+    }
+  ],
+  "about_title": "Felix runs it",
+  "about": [
+    "Pichardo's Lawn & Tree Care works out of Buddy Lane in North Fort Myers.",
+    "Customers mention same-day estimates, fair prices and a clean yard when the crew leaves."
+  ],
+  "big_number": "81",
+  "big_number_label": "Google reviews, 4.9 average"
+}

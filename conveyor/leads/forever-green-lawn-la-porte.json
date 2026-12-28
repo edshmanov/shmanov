@@ -1,0 +1,67 @@
+{
+  "niche": "lawn",
+  "status": "draft",
+  "found": "2026-12-28",
+  "email_source": "Facebook page contact info",
+  "channel": "email draft 2026-12-28",
+  "facebook": true,
+  "website_check": "No website on Google Maps; web search finds only directory listings",
+  "slug": "forever-green-lawn-la-porte",
+  "template": "c",
+  "state": "TX",
+  "source": "Google Maps: lawn care in La Porte, TX",
+  "name": "Forever Green Lawn Care",
+  "brand": "Forever Green Lawn Care",
+  "tagline": "Lawn Care & Landscaping",
+  "city": "La Porte",
+  "zip": "77571",
+  "area": "La Porte, Shoreacres and nearby",
+  "address": "10850 W Mulberry Dr, La Porte, TX 77571",
+  "phone": "832-398-1555",
+  "rating": 4.7,
+  "reviews": 17,
+  "owner": "Rory",
+  "email": "roryg77573@gmail.com",
+  "kicker": "Lawn care in La Porte",
+  "headline": "On time, fair price, and the whole yard looked after.",
+  "sub": "Rory and his team mow lawns, trim shrubs and trees and take care of landscaping around La Porte, for homes and HOAs.",
+  "services_lede": "Lawn and landscape care for homes and neighborhoods.",
+  "services": [
+    {
+      "key": "mow",
+      "chip": "Mowing",
+      "title": "Lawn mowing",
+      "text": "Regular mowing on the schedule you agree on."
+    },
+    {
+      "key": "trim",
+      "chip": "Shrub trimming",
+      "title": "Shrub and tree trimming",
+      "text": "Shrubs and trees kept trimmed with the yard."
+    },
+    {
+      "key": "design",
+      "chip": "Landscaping",
+      "title": "Landscaping projects",
+      "text": "Special yard projects beyond the weekly cut."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Rory and his team take care of our HOA every month.  Outstanding work, pricing and communication."
+    },
+    {
+      "text": "Great work at a fair price. Good communicators. They work hard and fast."
+    },
+    {
+      "text": "I was in need of lawn service and he responded quickly. He's kept to the schedule we agreed to and does a great job!"
+    }
+  ],
+  "about_title": "Rory runs it",
+  "about": [
+    "Forever Green Lawn Care works out of West Mulberry Drive in La Porte.",
+    "Customers mention quick replies, fair pricing and work for homes and HOAs."
+  ],
+  "big_number": "17",
+  "big_number_label": "Google reviews, 4.7 average"
+}
